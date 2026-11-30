@@ -4,6 +4,8 @@
 
 ## 2026-11-30　第一章试玩修订与文档变更
 
+本轮慢走与十字光图解、挎包材质补页已按[人读 Word 统一版式](TechnicalArt/人读Word文档统一版式规范.md)复核并调整。图解改用编号标题、两列检查表和带来源的居中图注，材质补页统一标题、表格和页码。原版归档于 TechnicalArt/deprecated。执行单、交接与知识库沿用项目 Markdown 规范。
+
 | 文件 | 本次改动 |
 | --- | --- |
 | [试玩图解](TechnicalArt/妮芙慢走与十字光试玩修订_2026-11-30.docx) · [工作站执行单](CommandForAgentToInitialRun/2026-11-30_Walk_240_Rotating_White_Cross_Unity.md) · [标注原图](ForDesignScreenShot/2026-11-30_for-walk-speed-and-glint/README.md) | Word 图解交代看片重点；执行单指定慢走 2.40、白线随星芒旋转和高墙实测，附原始标注。 |
