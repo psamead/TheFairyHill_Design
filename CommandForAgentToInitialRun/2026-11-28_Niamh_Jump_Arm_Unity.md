@@ -1,5 +1,7 @@
 # 妮芙跳跃手型、金色结纹框与小挎包圣物页
 
+**已回报 · 历史执行单。** Unity 工程 Docs/Niamh_Jump_Arm_Unity_Review.md 已到；负责人返修请转[本轮执行单](2026-11-28_Village_Entry_Jump_Satchel_HUD_Unity.md)。下方 F 绑定及摆臂范围为上一版。
+
 2026-11-28。上一轮菜单、字幕、村庄音乐的工作站回报已收到，见 Unity 工程 Docs/Chapter1_Playtest_2026-11-28_Unity_Review.md。本文件是本轮三项修改的唯一执行入口，已放入共享队列，待 Haoxi-RTX 工作站实施与实机验证。先读工程 AGENTS.md 并检查现有修改。
 
 ## 1. 跳跃手型：拇指在前

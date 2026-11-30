@@ -1,5 +1,9 @@
 # HANDOFF — 《妖精丘陵 The Fairy Hills》
 
+**2026-11-30 · 当前交接**　默认跑 5.60 和落地 0.20 秒恢复已有实录，慢走目标由 2.55 改为 2.40。高墙手调已存入场景与布局。收工作站墙顶脚底、两层十字同转的原速证据、报告及远端 SHA，负责人确认后移交故事幻灯片。[试玩图解](TechnicalArt/妮芙慢走与十字光试玩修订_2026-11-30.docx) · [工作站执行单](CommandForAgentToInitialRun/2026-11-30_Walk_240_Rotating_White_Cross_Unity.md) · [标注原图](ForDesignScreenShot/2026-11-30_for-walk-speed-and-glint/README.md)
+
+**2026-11-28 · 最新试玩返修**　上一轮跳跃、细框与背包已收到工作站报告。负责人本轮要求村庄淡入时站稳、起跳后摆与落地前摆、G 开包与红墙前 Q 教学，以及褐皮与绿布试装。见[唯一执行单](CommandForAgentToInitialRun/2026-11-28_Village_Entry_Jump_Satchel_HUD_Unity.md)、[交互原型](TechnicalArt/Satchel_v1/index.html)和[材质选图补页](TechnicalArt/Satchel_Materials_2026-11-28.docx)。工作站本轮待回报。以下日期相同的早期记录保留当时状态。
+
 ## 2026-11-28　实机基线与下一轮接手
 
 工作站已复测主菜单淡变、BG01 / OP01 / OP02 / OP03 字幕与村庄音乐。菜单 0.5 秒淡出，BG01 用 1 秒淡入。村庄音乐由 LevelBootstrap 在揭幕时启动并渐入至 0.50。OP01 与 OP02 部分行尾略过手绘红框，实机保留字号和换行，位置与听感待负责人确认。[实机回报](ForDesignScreenShot/2026-11-28_for-chapter1-playtest/Chapter1_Playtest_2026-11-28_Unity_Review.md)

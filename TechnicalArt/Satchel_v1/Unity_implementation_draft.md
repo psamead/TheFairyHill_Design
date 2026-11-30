@@ -1,5 +1,7 @@
 # 妮芙的小挎包 · 圣物页实施草稿（设计中）
 
+**现行返修**　见[工作站执行单](../../CommandForAgentToInitialRun/2026-11-28_Village_Entry_Jump_Satchel_HUD_Unity.md)。本草稿下文 F 键和材质段落属于首版。
+
 2026-11-28 已并入[工作站正式任务](../../CommandForAgentToInitialRun/2026-11-28_Niamh_Jump_Arm_Unity.md)。以下保留设计草稿。
 
 

@@ -1,6 +1,10 @@
 # 妖精丘陵 · 背包系统（妮芙的小挎包）设计 v1（2026-10-26）
 
-## 2026-11-28　森林拾取解锁与 F 键教学（现行）
+## 2026-11-28　拾取、开包与红墙教学（现行）
+
+首次拾取显示 “Iron Cross found. Press G to open your satchel.”，顶部在 E Interact 后增加 G Satchel。自由游戏中 G 开关，Esc 与 Close 可关包。持物进入红墙前指定区域才显示 Q Iron Pulse 并提示 “Press Q to release Iron Pulse.”；有效 Q 启动首次破障，演出全程锁定。褐皮 U3 和绿布 U4 已在[网页原型](TechnicalArt/Satchel_v1/index.html)试装。Unity 返修与验收见[当前任务](CommandForAgentToInitialRun/2026-11-28_Village_Entry_Jump_Satchel_HUD_Unity.md)。
+
+## 2026-11-28　森林拾取解锁与 F 键教学（前一版实机记录）
 
 第一章第二段森林中首次取得铁十字架后，小挎包才解锁。拾取前隐藏入口，按 F 无效。首次拾取显示 “Iron Cross found. Press F to open your satchel.”，由玩家按 F 打开，重按 F 收回。持有状态随本次游玩跨场景保留；主菜单、设置、序章、加载与剧情锁定期间均禁开。新游戏重新等待拾取。
 

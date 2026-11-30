@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>妮芙 · 落地恢复试调</title>
+<style>
+*{box-sizing:border-box}body{max-width:1150px;margin:40px auto;padding:0 20px;background:#1c2622;color:#f3ead6;font:16px/1.55 "Microsoft YaHei",sans-serif}
+h1{font-size:26px;margin:0}p{margin:8px 0 16px}.strip{display:flex;gap:8px;overflow-x:auto}figure{margin:0;min-width:150px;flex:1}
+.stage{height:255px;background:linear-gradient(to bottom,#b9bba9 0 92%,#646d56 92%);position:relative;overflow:hidden}
+.puppet{width:327px;height:699px;position:absolute;left:50%;bottom:8%;transform:translateX(-50%) scale(.32);transform-origin:50% 100%}
+.puppet img,.upper{position:absolute;inset:0;width:100%;height:100%}.upper{transform-origin:187px 532px}
+figcaption{padding:7px 0;color:#eddfb8}button{font:inherit;cursor:pointer;padding:.45em 1em;background:#eddcb5;color:#223b30;border:0;border-radius:3px}
+#live{max-width:340px;margin:12px 0}.far{filter:brightness(.86);transform:translateX(-9px)}.near{transform:translateX(4px)}
+</style>
+<h1>妮芙 · 落地恢复试调</h1><p>从触地到可以走动共 0.20 秒。分段图可对照脚底位置和上身高度。</p>
+<div class="strip" id="strip"></div>
+<div id="live"></div><button id="play" disabled>原速重播落地</button>
+<script>
+const source="../../TechArtAsset/Characters/Niamh/Motion_v8/parts/";
+const poses=[
+  {name:"B1 触地",t:0,height:1,angle:7},
+  {name:"B2 轻压",t:50,height:.98,angle:5},
+  {name:"B3 回弹到原高",t:100,height:1,angle:2},
+  {name:"B4 站稳",t:150,height:1,angle:0},
+  {name:"B5 可走动",t:200,height:1,angle:0}
+];
+function transform(p){return "rotate("+p.angle+"deg) scaleY("+p.height+")"}
+function part(parent,name,cls=""){const im=document.createElement("img");im.src=source+name+".png";im.alt="";im.className=cls;parent.append(im)}
+function figure(parent,p,label){
+  const fig=document.createElement("figure"),stage=document.createElement("div"),body=document.createElement("div"),upper=document.createElement("div");
+  stage.className="stage";body.className="puppet";upper.className="upper";
+  for(const cls of ["far","near"]){part(body,"leg",cls);part(body,"boot",cls)}
+  for(const name of ["hair_back","body","arm","head"]){part(upper,name)}
+  upper.style.transform=transform(p);body.append(upper);stage.append(body);fig.append(stage);
+  const cap=document.createElement("figcaption");cap.textContent=label;fig.append(cap);parent.append(fig);return upper;
+}
+const strip=document.getElementById("strip");
+for(const p of poses){figure(strip,p,p.name+" · "+(p.t/1000).toFixed(2)+" 秒")}
+const actor=figure(document.getElementById("live"),poses[0],"原速 · 无方向输入");
+const play=document.getElementById("play");
+window.addEventListener("load",()=>{play.disabled=!Array.from(document.images).every(im=>im.naturalWidth>0)});
+play.onclick=()=>{
+  for(const anim of actor.getAnimations())anim.cancel();
+  actor.animate(poses.map(p=>({offset:p.t/200,transform:transform(p),easing:"ease-in-out"})),{duration:200,fill:"forwards"});
+};
+</script></html>

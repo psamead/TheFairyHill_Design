@@ -2,6 +2,15 @@
 
 # DESIGN_CHANGES：设定变更记录与流程
 
+## 2026-11-30　第一章试玩修订与文档变更
+
+| 文件 | 本次改动 |
+| --- | --- |
+| [试玩图解](TechnicalArt/妮芙慢走与十字光试玩修订_2026-11-30.docx) · [工作站执行单](CommandForAgentToInitialRun/2026-11-30_Walk_240_Rotating_White_Cross_Unity.md) · [标注原图](ForDesignScreenShot/2026-11-30_for-walk-speed-and-glint/README.md) | Word 图解交代看片重点；执行单指定慢走 2.40、白线随星芒旋转和高墙实测，附原始标注。 |
+| README.md、README.zh-CN.md、截图与任务索引 | 串联前轮实录、本轮目标和现行工作站任务。 |
+| handoff.md、STORYBOARD_RESUME.md | 记录两端推送分工、工作站回报位置与下一对话开启条件。 |
+| TechnicalArt/LESSONS_SCENE_PIPELINE.md、共享 Obsidian 的 TheFairyHill2D 项目索引及试玩笔记 | 增补步频与支撑脚对照、碰撞框保存与实机分开验证、多层星芒旋转的核对方法。 |
+
 ## 1. 为什么要有这份文件
 
 故事框架（本对话项）定下的设定会影响后面的美术和开发，但做的过程中也可能发现需要修改。这份文件让两边都能看到：**改了什么、为什么改、影响到哪些文件、改完没有**。旧设定不会被直接删掉，都能在这里和 `deprecated/` 中找回来。

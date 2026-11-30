@@ -1,0 +1,26 @@
+[
+  {
+    "original": "psamead_Seamless_material_texture_edge-to-edge_dark_walnut-brow_84fe1412-4bf8-4c56-964b-55143baf3502.png",
+    "archived": "Satchel_Leather_MJ_r01_U2_v1.png",
+    "sha256": "E6B3A77FCF98A49B26E77190C708A13458742E97B52467CA1DAC9AD921496784",
+    "dimensions": "2048x2048"
+  },
+  {
+    "original": "psamead_Seamless_material_texture_edge-to-edge_dark_walnut-brow_d83abaee-ebd2-4be3-a0d6-d7b765021f77.png",
+    "archived": "Satchel_Leather_MJ_r01_U3_v1.png",
+    "sha256": "9A3580786362F070537B5408AC1E262F2C734E12C598EFE2B0D77A610D780C7F",
+    "dimensions": "2048x2048"
+  },
+  {
+    "original": "psamead_Seamless_material_texture_edge-to-edge_tightly_woven_li_d80c57ab-bbf9-456b-8c55-828a74818508.png",
+    "archived": "Satchel_Linen_MJ_r01_U1_v1.png",
+    "sha256": "AC09531CF5CFB7237D0B3854E3FB455C6B6DA971993021E7CDD67673CF094C6D",
+    "dimensions": "2048x2048"
+  },
+  {
+    "original": "psamead_Seamless_material_texture_edge-to-edge_tightly_woven_li_f7771d2c-8cab-4a76-8e94-712103e9f2df.png",
+    "archived": "Satchel_Linen_MJ_r01_U4_v1.png",
+    "sha256": "49A9B748F0C464619FB16971B209C86EFBFF6BC397159F18E250440B8232E758",
+    "dimensions": "2048x2048"
+  }
+]

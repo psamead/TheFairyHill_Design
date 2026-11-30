@@ -1,5 +1,9 @@
 # The Fairy Hills · Design Repository
 
+**2026-11-30 · Current playtest handoff.** Default run and the four-point impact glint are in the workstation build. This pass covers Shift walk at 2.40, synchronized white rays and footing on the owner-adjusted tall wall. [试玩图解](TechnicalArt/妮芙慢走与十字光试玩修订_2026-11-30.docx) · [工作站执行单](CommandForAgentToInitialRun/2026-11-30_Walk_240_Rotating_White_Cross_Unity.md) · [标注原图](ForDesignScreenShot/2026-11-30_for-walk-speed-and-glint/README.md)
+
+**2026-11-28 · 最新试玩返修**　上一轮跳跃、细框与背包已收到工作站报告。负责人本轮要求村庄淡入时站稳、起跳后摆与落地前摆、G 开包与红墙前 Q 教学，以及褐皮与绿布试装。见[唯一执行单](CommandForAgentToInitialRun/2026-11-28_Village_Entry_Jump_Satchel_HUD_Unity.md)、[交互原型](TechnicalArt/Satchel_v1/index.html)和[材质选图补页](TechnicalArt/Satchel_Materials_2026-11-28.docx)。工作站本轮待回报。以下日期相同的早期记录保留当时状态。
+
 **2026-11-28 · 第一章试玩与小挎包**　[人读图解](TechnicalArt/妖精丘陵_第一章试玩与小挎包图解_2026-11-28.docx) · [工作站实机回报](ForDesignScreenShot/2026-11-28_for-chapter1-playtest/Chapter1_Playtest_2026-11-28_Unity_Review.md) · [下一批 Unity 执行单](CommandForAgentToInitialRun/2026-11-28_Niamh_Jump_Arm_Unity.md)。入口淡变、四页字幕和村庄音乐已在 Editor 复测。跳跃手型、同款细金框和小挎包待工作站回报。
 
 **2026-11-26 · 小挎包圣物页首轮可审阅**　[拾取前后交互原型](TechnicalArt/Satchel_v1/index.html) · [两页 Word 图解](TechnicalArt/妮芙的小挎包_圣物页首轮图解_2026-11-26.docx)。设计端已核对两种窗口的浏览器交互。此处 Word 为 11 月 26 日首轮试排，现行设计见上方 11 月 28 日图解。

@@ -1,5 +1,19 @@
 # ForDesignScreenShot · 设计核对截图
 
+2026-11-30 · [命中白色十字同步旋转与高石墙手调碰撞框](2026-11-30_for-walk-speed-and-glint/README.md)。
+
+2026-11-30 · [默认跑、步行脚感与十字光爆点、脉冲、张缩标注](2026-11-30_for-default-run-and-cross-pulse/README.md)。
+
+2026-11-30 · [妮芙落地回弹、首次破障发射节奏与幸运草光晕参考](2026-11-30_for-jump-landing-and-pulse-timing/README.md)，已纳入[本轮 Unity 任务](../CommandForAgentToInitialRun/2026-11-30_Landing_and_Iron_Pulse_Glow_Unity.md)。
+
+2026-11-30 · [首次破障光束的持续动态](2026-11-30_for-iron-pulse-motion/README.md)，附实机宽束、粒子参考与 0:59 视频链接。
+
+2026-11-28 · [首次破障光束的细束、宽束与配色标注](2026-11-28_for-iron-pulse-beam/README.md)，已合入[跳跃与光束 Unity 任务](../CommandForAgentToInitialRun/2026-11-28_Niamh_Jump_Body_Iron_Pulse_Beam_Unity.md)。
+
+2026-11-28 · [妮芙跳跃的躯干与腿部返修标注](2026-11-28_for-niamh-jump-body/README.md)，与光束同轮实施。
+
+2026-11-28 · [入村淡入、跳跃摆臂、森林 HUD 与背包材质标注](2026-11-28_for-village-jump-and-forest-hud/README.md)。
+
 2026-11-28 · [小挎包金色接缝、HUD 外框与森林拾取教学](2026-11-28_for-satchel-unlock/README.md)。
 
 2026-11-28 · [小挎包与 Settings 金色结纹框反馈](2026-11-28_for-celtic-frame/README.md)。
