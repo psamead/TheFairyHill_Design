@@ -2,6 +2,8 @@
 
 ## 2026-11-28　拾取、开包与红墙教学（现行）
 
+**后续工作站回报**　前段隐藏并禁用 G，拾取后 G 开包并暂停。进入红墙前教学区才解锁 Q。褐皮 U3 与绿布 U4 已接入并核对两种分辨率，最终纹理对比仍待负责人确认。[实录、截图与验证范围](ForDesignScreenShot/2026-11-28_for-village-jump-and-forest-hud/README.md#工作站回报)
+
 首次拾取显示 “Iron Cross found. Press G to open your satchel.”，顶部在 E Interact 后增加 G Satchel。自由游戏中 G 开关，Esc 与 Close 可关包。持物进入红墙前指定区域才显示 Q Iron Pulse 并提示 “Press Q to release Iron Pulse.”；有效 Q 启动首次破障，演出全程锁定。褐皮 U3 和绿布 U4 已在[网页原型](TechnicalArt/Satchel_v1/index.html)试装。Unity 返修与验收见[当前任务](CommandForAgentToInitialRun/2026-11-28_Village_Entry_Jump_Satchel_HUD_Unity.md)。
 
 ## 2026-11-28　森林拾取解锁与 F 键教学（前一版实机记录）

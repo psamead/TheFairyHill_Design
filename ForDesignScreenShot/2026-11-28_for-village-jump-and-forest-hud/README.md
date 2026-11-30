@@ -12,3 +12,13 @@
 | codex-clipboard-0cf40f61-798c-4e9b-8158-6aeae1763bfa.png | [07](07_jump_phases_markup.png) | 五阶段手臂摆向 |
 
 [工作站任务](../../CommandForAgentToInitialRun/2026-11-28_Village_Entry_Jump_Satchel_HUD_Unity.md)
+
+## 工作站回报
+
+2026-11-28，Unity 6000.3.24f1，工作区基线 `7bf4160`。工作站经正常关卡入口使用脚本键鼠事件录制。常规与跳过路线均核对淡入可见帧；G/Q 及贴图在 720p、1080p 核对，局部边界检查有临时定位。最终材质观感和实体输入体验待确认。原始报告在 Unity `Docs/Village_Jump_Satchel_HUD_Review.md`。
+
+| 原件 | 12 月 1 日补归档 |
+| --- | --- |
+| `Village_entry_normal.mp4` | [08 · 常规入村原速](08_village_entry_normal.mp4)，第一帧可见时已站稳 |
+| `Forest_pickup_to_strike.mp4` | [09 · 拾取、G 挎包和 Q 教学原速](09_forest_pickup_to_strike.mp4) |
+| `Relics_1920.png` | [10 · 褐皮 U3 与绿布 U4 的 1080p Game View](10_relics_1080p.png) |

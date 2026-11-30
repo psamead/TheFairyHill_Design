@@ -16,3 +16,10 @@
 3. **用正常速度验收。** 从墙前按 Q，录下细束、展宽、全宽持续、收束到开路。另从全宽持续阶段取相隔约半秒的三帧，应能辨认光丝和亮纹位置的变化。墙上命中烟与火星按现有节奏衔接，实际命中满三秒进入湮灭，通路开放后交还控制。
 
 [上一轮工作站实机报告](<//haoxi-rtx/C/Users/Administrator/Documents/UnityProject/TheFairyHill2D/Docs/Niamh_Jump_Body_Iron_Pulse_Beam_Review.md>)
+
+## 工作站回报
+
+2026-11-30，Unity 6000.3.24f1。工作站看过参考的 0:59，再用菜单入口和脚本键盘输入走到森林红墙复测。原始报告在 Unity `Docs/Iron_Pulse_Particle_Motion_Review.md`。这段是连续光丝的第一轮，之后另有预闪和命中星芒修订。
+
+- [03 · 全幅原速有声录像](03_first_iron_pulse_realtime.mp4)，原文件 `First_Iron_Pulse_Real_Time.mp4`，1920 × 1080、24 fps。0.500 秒按 Q，0.708 秒命中，3.708 秒开始湮灭。
+- [04 · 全宽三帧对照](04_full_width_comparison.jpg)，原文件 `Full_width_comparison.jpg`。固定落点比较光丝的位置。两份文件于 12 月 1 日按原件归档。

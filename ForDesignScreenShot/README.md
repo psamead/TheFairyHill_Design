@@ -1,5 +1,13 @@
 # ForDesignScreenShot · 设计核对截图
 
+2026-12-01 · [R05 白十字尖端、旋转脉动标注与验收实录](2026-12-01_for-white-cross-pulse-r05/README.md)。
+
+2026-12-01 · [R04 大小命中闪光的白十字轮廓与角度参考](2026-12-01_for-impact-cross-r04/README.md)。
+
+2026-12-01 · [红墙命中点白色十字四臂与旋转标注](2026-12-01_for-impact-white-cross-r03/README.md)。
+
+2026-12-01 · [第 1 轮走跳、持续跑跳与高墙](2026-12-01_for-run-landing-r01/README.md) · [第 2 轮松键落地三种余速](2026-12-01_for-released-run-landing-r02/README.md)。两轮原始报告、录像和 GIF 按轮保存。
+
 2026-11-30 · [命中白色十字同步旋转与高石墙手调碰撞框](2026-11-30_for-walk-speed-and-glint/README.md)。
 
 2026-11-30 · [默认跑、步行脚感与十字光爆点、脉冲、张缩标注](2026-11-30_for-default-run-and-cross-pulse/README.md)。

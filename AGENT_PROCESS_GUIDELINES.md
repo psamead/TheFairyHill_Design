@@ -1,6 +1,6 @@
 # Agent 设计开发过程与准则
 
-**Unity 派单规则**　每轮以一份正文为执行入口，追加意见回填该单。模板和维护方法见[任务单索引](CommandForAgentToInitialRun/README.md#一轮工作一个执行入口)。
+**Unity 派单规则**　每轮以一份正文为执行入口。派发前可合并草稿补充；已派发后的实质修改和试玩返修优先独立编号，保留旧任务和回报，由索引串联各轮。模板和维护方法见[任务单索引](CommandForAgentToInitialRun/README.md#一轮工作一个执行入口)。
 
 **2026-11-24 · 设计端与 Unity 工作站分工**　设计端在 CommandForAgentToInitialRun 登记任务，写明已临时落到工程的修改、尚待执行的增量和回报路径。Unity 工作站 Codex 在自己的工程接单、实施、实机检查并回报；设计端收回证据并维护设计仓库。
 

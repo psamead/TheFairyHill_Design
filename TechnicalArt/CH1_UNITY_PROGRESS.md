@@ -1,10 +1,20 @@
 # Chapter 1 Unity Progress — S1 Village and Forest Path
 
+## 2026-12-01　首次破障 R05 已验收
+
+从 R03 补齐四臂、R04 增加同心错开的白十字，试到 R05 的收尖与 0.80 秒循环伸缩。工作站通过正常流程的脚本输入验证，最终 Console 为 0 错误、0 警告。负责人确认此版本收尾。工作站 Git 归档交由独立收尾单跟进。[实现与时间码](FIRST_IRON_PULSE_IMPACT_2026-12-01.md) · [实机归档](../ForDesignScreenShot/2026-12-01_for-white-cross-pulse-r05/README.md)
+
+## 2026-12-01　妮芙跑跳两轮实测
+
+首轮在村庄与森林确认默认跑 5.60、Shift 慢走 2.30 单位/秒。村庄实测走跳落地 0.20 秒接走、持续跑跳缓冲接跑，以及高墙落地后出边转 Fall。第 2 轮在村庄同一段铺路复测，空中不同松键时机对应原地站稳、两次支撑和四次支撑。编译通过，工作站最终 Console 为 0 个错误、4 个警告。测试采用脚本驱动的 Unity 键盘事件。
+
+负责人确认持续跑跳衔接，审阅第 2 轮后决定暂收尾。工作站当前 checkout 的跑跳改动仍在工作区。[现行实现与边界](NIAMH_RUN_JUMP_2026-12-01.md) · [首轮报告与录像](../ForDesignScreenShot/2026-12-01_for-run-landing-r01/README.md) · [第 2 轮报告与录像](../ForDesignScreenShot/2026-12-01_for-released-run-landing-r02/README.md)
+
 ## 2026-11-28　第一章工作站回报
 
 从 MainMenu 用鼠标自然播放与键盘跳过均跑到村庄，两种分辨率的四页字幕无溢出。村庄音乐只启动一次，从零淡入 0.50，修后录屏保留恢复操作后超过 11 秒的稳定音量。工作站用 Unity Editor 的 EventSystem 与注入键盘输入复测，实际键盘体验、制作版和负责人验收仍待核对。[归档回报与有声证据](../ForDesignScreenShot/2026-11-28_for-chapter1-playtest/Chapter1_Playtest_2026-11-28_Unity_Review.md)
 
-跳跃拇指在前、同款细金框与森林拾取解锁的圣物页待实机回报。[当前任务](../CommandForAgentToInitialRun/2026-11-28_Niamh_Jump_Arm_Unity.md)
+同日后续工作站回报已收。入村淡入首帧已站稳，小挎包切换为 G，红墙前教学触发后才启用 Q。两种分辨率已查，最终材质观感待负责人确认。早期手型和后续落地各轮另有实施记录。[入村及挎包实录](../ForDesignScreenShot/2026-11-28_for-village-jump-and-forest-hud/README.md) · [动作接续](NIAMH_RUN_JUMP_2026-12-01.md) · [早期任务](../CommandForAgentToInitialRun/2026-11-28_Niamh_Jump_Arm_Unity.md)
 
 2026-11-24 · 五页故事、试排 A 与 v9 已接入真实工程。运行时与开场重建工具离线编译通过；目标 Editor 实播和负责人试玩待验。[Unity 实施回报](<//haoxi-rtx/C/Users/Administrator/Documents/UnityProject/TheFairyHill2D/Docs/Opening_Five_Scenes_v9_Unity_Handoff.md>)
 

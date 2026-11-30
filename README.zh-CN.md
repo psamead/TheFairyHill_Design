@@ -1,8 +1,14 @@
 # 妖精丘陵 The Fairy Hills · 设计仓库
 
+**2026-12-01 · 首次破障十字光 R05 已确认**　[人读图解](TechnicalArt/首次破障十字光_开发与验收_2026-12-01.docx) · [Agent 开发记录](TechnicalArt/FIRST_IRON_PULSE_IMPACT_2026-12-01.md) · [首次发射前故事幻灯片的接续入口](STORYBOARD_RESUME.md)。
+
+**2026-12-01 · 第一章早期开发回顾**　按试玩顺序串联 10 月底至 11 月底的场景、声音、开场、挎包和十字光。[人读 Word](TechnicalArt/妖精丘陵_第一章早期开发回顾_2026-12-01.docx) · [Agent 与实机档案](TechnicalArt/CH1_DEVELOPMENT_ARCHIVE_2026-12-01.md)
+
+**2026-12-01 · 妮芙跑跳暂告一段落。** 工作站已实测默认跑 5.60、Shift 慢走 2.30 单位/秒，并按触地余速调过松键收势。负责人确认持续跑跳衔接，审阅第 2 轮后暂收尾。[人读图解](TechnicalArt/妮芙走跑跳与落地_试玩总结_2026-12-01.docx) · [Agent 接续](TechnicalArt/NIAMH_RUN_JUMP_2026-12-01.md) · [三段原速 GIF](ForDesignScreenShot/2026-12-01_for-released-run-landing-r02/README.md)
+
 **2026-11-30 · 本轮试玩**　跳跃基本认可。上一轮实录慢走 2.55；本轮改为 2.40，核对墙顶站立与命中白色十字同步旋转。[试玩图解](TechnicalArt/妮芙慢走与十字光试玩修订_2026-11-30.docx) · [工作站执行单](CommandForAgentToInitialRun/2026-11-30_Walk_240_Rotating_White_Cross_Unity.md) · [标注原图](ForDesignScreenShot/2026-11-30_for-walk-speed-and-glint/README.md)
 
-**2026-11-28 · 最新试玩返修**　上一轮跳跃、细框与背包已收到工作站报告。负责人本轮要求村庄淡入时站稳、起跳后摆与落地前摆、G 开包与红墙前 Q 教学，以及褐皮与绿布试装。见[唯一执行单](CommandForAgentToInitialRun/2026-11-28_Village_Entry_Jump_Satchel_HUD_Unity.md)、[交互原型](TechnicalArt/Satchel_v1/index.html)和[材质选图补页](TechnicalArt/Satchel_Materials_2026-11-28.docx)。工作站本轮待回报。以下日期相同的早期记录保留当时状态。
+**2026-11-28 · 入村与森林试玩返修**　上一轮跳跃、细框与背包已收到工作站报告。负责人本轮要求村庄淡入时站稳、起跳后摆与落地前摆、G 开包与红墙前 Q 教学，以及褐皮与绿布试装。见[唯一执行单](CommandForAgentToInitialRun/2026-11-28_Village_Entry_Jump_Satchel_HUD_Unity.md)、[交互原型](TechnicalArt/Satchel_v1/index.html)和[材质选图补页](TechnicalArt/Satchel_Materials_2026-11-28.docx)。工作站已回报，见[入村、G 挎包与红墙教学实录](ForDesignScreenShot/2026-11-28_for-village-jump-and-forest-hud/README.md)。同日旧记录保留对应轮次的状态。
 
 **2026-11-28 · 第一章试玩与小挎包**　[人读图解](TechnicalArt/妖精丘陵_第一章试玩与小挎包图解_2026-11-28.docx) · [工作站实机回报](ForDesignScreenShot/2026-11-28_for-chapter1-playtest/Chapter1_Playtest_2026-11-28_Unity_Review.md) · [下一批 Unity 执行单](CommandForAgentToInitialRun/2026-11-28_Niamh_Jump_Arm_Unity.md)。入口淡变、四页字幕和村庄音乐已在 Editor 复测。跳跃手型、同款细金框和小挎包待工作站回报。
 

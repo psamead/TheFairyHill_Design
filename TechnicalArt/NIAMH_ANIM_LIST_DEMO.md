@@ -1,5 +1,7 @@
 # 妮芙 · Demo 动作清单（草案 v1，2026-10-26）
 
+> **2026-12-01 跑跳实装**　走、跑、跳及落地衔接以[Unity 接续说明](NIAMH_RUN_JUMP_2026-12-01.md)的工作站实测为准。
+
 > 依据：第一章灰盒布局 v1（`CH1_SCENE_PLAN.md`、`TechArtAsset/Scenes/<Scene>/<Scene>_layout_v1.json`）中实际出现的操作，逐项对照技术美术方案 §4.2 的动作表删减。
 > **状态：草案**。场景出图完成、灰盒在 Unity 里试玩过之后再定稿；定稿后作为拆件（`NIAMH_RIG_PARTS.md`）与骨骼动画的依据。
 

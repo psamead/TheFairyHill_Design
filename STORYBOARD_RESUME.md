@@ -1,8 +1,12 @@
 # 妖精丘陵：新对话接续入口
 
-**2026-11-30 · 接续条件**　当前先收工作站 Docs/Walk_240_Rotating_White_Cross_Review.md、原速录像和 Unity 推送 SHA。负责人确认通过后另开对话，把故事幻灯片加入十字架发光段落；如需返修，留在当前对话。[试玩图解](TechnicalArt/妮芙慢走与十字光试玩修订_2026-11-30.docx) · [工作站执行单](CommandForAgentToInitialRun/2026-11-30_Walk_240_Rotating_White_Cross_Unity.md) · [标注原图](ForDesignScreenShot/2026-11-30_for-walk-speed-and-glint/README.md)
+**2026-12-01 · 下一项为首次发射十字光之前的故事幻灯片**　负责人已确认 R05。先读[总交接](handoff.md)、[十字光开发记录和接入边界](TechnicalArt/FIRST_IRON_PULSE_IMPACT_2026-12-01.md)、[现有五镜规格](TechnicalArt/OPENING_FIVE_SCENES_2026-11-24.md)和[旁白 B 的原稿依据](TechnicalArt/OPENING_STORY_B_2026-11-24.md)。核对现行故事原稿与森林拾取、Q 教学、出射及恢复操作的真实顺序，接续编写故事节拍与分镜。首次发射前的插入帧、页数和素材随新稿确定。[各阶段的四类记录](TechnicalArt/CH1_DEVELOPMENT_ARCHIVE_2026-12-01.md)
 
-**2026-11-28 · 最新试玩返修**　上一轮跳跃、细框与背包已收到工作站报告。负责人本轮要求村庄淡入时站稳、起跳后摆与落地前摆、G 开包与红墙前 Q 教学，以及褐皮与绿布试装。见[唯一执行单](CommandForAgentToInitialRun/2026-11-28_Village_Entry_Jump_Satchel_HUD_Unity.md)、[交互原型](TechnicalArt/Satchel_v1/index.html)和[材质选图补页](TechnicalArt/Satchel_Materials_2026-11-28.docx)。工作站本轮待回报。以下日期相同的早期记录保留当时状态。
+**2026-12-01 · 跑跳试调暂告一段落。** 先查[总交接](handoff.md#2026-12-01-妮芙跑跳接续)和[现行跑跳说明](TechnicalArt/NIAMH_RUN_JUMP_2026-12-01.md)。两轮工作站实录均已归档，工作站的跑跳代码与 2.30 场景参数仍在工作区。下一项故事设计沿用既有接续条件，获明确指示后从十字架发光段落的幻灯片开始。
+
+**2026-11-30 · 当轮接续记录**　当时先收工作站原速录像和 Unity 推送 SHA，故事制作从负责人确认后的新对话接续。现行入口见上方 2026-12-01。[试玩图解](TechnicalArt/妮芙慢走与十字光试玩修订_2026-11-30.docx) · [工作站执行单](CommandForAgentToInitialRun/2026-11-30_Walk_240_Rotating_White_Cross_Unity.md) · [标注原图](ForDesignScreenShot/2026-11-30_for-walk-speed-and-glint/README.md)
+
+**2026-11-28 · 入村与森林试玩返修**　上一轮跳跃、细框与背包已收到工作站报告。负责人本轮要求村庄淡入时站稳、起跳后摆与落地前摆、G 开包与红墙前 Q 教学，以及褐皮与绿布试装。见[唯一执行单](CommandForAgentToInitialRun/2026-11-28_Village_Entry_Jump_Satchel_HUD_Unity.md)、[交互原型](TechnicalArt/Satchel_v1/index.html)和[材质选图补页](TechnicalArt/Satchel_Materials_2026-11-28.docx)。工作站已回报，见[入村、G 挎包与红墙教学实录](ForDesignScreenShot/2026-11-28_for-village-jump-and-forest-hud/README.md)。同日旧记录保留对应轮次的状态。
 
 **2026-11-28 · 第一章试玩与小挎包**　[人读图解](TechnicalArt/妖精丘陵_第一章试玩与小挎包图解_2026-11-28.docx) · [工作站实机回报](ForDesignScreenShot/2026-11-28_for-chapter1-playtest/Chapter1_Playtest_2026-11-28_Unity_Review.md) · [下一批 Unity 执行单](CommandForAgentToInitialRun/2026-11-28_Niamh_Jump_Arm_Unity.md)。入口淡变、四页字幕和村庄音乐已在 Editor 复测。跳跃手型、同款细金框和小挎包待工作站回报。
 

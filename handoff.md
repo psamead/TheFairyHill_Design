@@ -1,8 +1,22 @@
 # HANDOFF — 《妖精丘陵 The Fairy Hills》
 
+**2026-12-01 · R05 已确认，接续发射前故事幻灯片**　大小命中闪光的四条白臂已收尖，与金芒同心转动，每 0.80 秒伸缩一次。该版本作为故事接入的实机基线。新对话先定首次发射前的故事和镜头，再安排同一次 Q 出射的衔接。Unity 的验收归档与 Git 推送交工作站，远端 SHA 待回填。[实录与报告](ForDesignScreenShot/2026-12-01_for-white-cross-pulse-r05/README.md#工作站回报) · [技术记录](TechnicalArt/FIRST_IRON_PULSE_IMPACT_2026-12-01.md) · [工作站收尾单](CommandForAgentToInitialRun/2026-12-01_R05_White_Cross_Closeout_Unity.md) · [新对话接续](STORYBOARD_RESUME.md)
+
+**2026-12-01 · 早期开发回查**　从 [第一章早期开发档案](TechnicalArt/CH1_DEVELOPMENT_ARCHIVE_2026-12-01.md) 查主菜单、早期村庄和森林、表面声音、五镜开场、挎包与首次破障各版的 Word、技术规格和实机证据。设计端整理原图、回顾与知识库，工作站保留 Unity 原始回报和运行证据。
+
+**2026-12-01 · 白十字返修已回报**　工作站在 Unity `Docs/Impact_White_Cross_R03_Review.md` 记录四臂补全、同心旋转与编译结果。负责人看片确认后，从十字架发光段接续故事幻灯片。[全幅原速与局部 GIF](ForDesignScreenShot/2026-12-01_for-impact-white-cross-r03/README.md) · [执行单](CommandForAgentToInitialRun/2026-12-01_R03_Impact_White_Cross_Unity.md)
+
+## 2026-12-01 妮芙跑跳接续
+
+跑跳两轮已回报。负责人确认持续按跑的触地衔接，审阅松键收势后决定暂告一段落。设计端保存[人读图解](TechnicalArt/妮芙走跑跳与落地_试玩总结_2026-12-01.docx)、[Agent 实施说明](TechnicalArt/NIAMH_RUN_JUMP_2026-12-01.md)和两轮证据。Unity 端保留实际运行代码、常驻场景参数与原始回报。工作站 checkout 的 HEAD 和本地 origin/main 跟踪引用为 `d1fdc70`，跑跳改动仍在工作区。接手实现前核对工作区与提交版本。
+
+跑跳当前无待执行任务。第 1、2 轮的任务、回报与录屏分别归档。故事幻灯片作为后续独立工作，待负责人明确启动，再从十字架发光段落接续。[早期跳跃姿态与落地回弹记录](TechnicalArt/NIAMH_RUN_JUMP_2026-12-01.md#4-此前的跳跃姿态与落地开发) · [任务索引](CommandForAgentToInitialRun/README.md) · [首轮证据](ForDesignScreenShot/2026-12-01_for-run-landing-r01/README.md) · [第 2 轮证据](ForDesignScreenShot/2026-12-01_for-released-run-landing-r02/README.md)
+
+11 月 28–30 日的手型、摆臂、全身姿态与回弹可从开发图解回看，继续制作时按 Agent 接续说明第 4 节查各轮实机回报。[早期跳跃开发图解](TechnicalArt/妮芙早期跳跃动作_开发图解_2026-12-01.docx)
+
 **2026-11-30 · 当前交接**　默认跑 5.60 和落地 0.20 秒恢复已有实录，慢走目标由 2.55 改为 2.40。高墙手调已存入场景与布局。收工作站墙顶脚底、两层十字同转的原速证据、报告及远端 SHA，负责人确认后移交故事幻灯片。[试玩图解](TechnicalArt/妮芙慢走与十字光试玩修订_2026-11-30.docx) · [工作站执行单](CommandForAgentToInitialRun/2026-11-30_Walk_240_Rotating_White_Cross_Unity.md) · [标注原图](ForDesignScreenShot/2026-11-30_for-walk-speed-and-glint/README.md)
 
-**2026-11-28 · 最新试玩返修**　上一轮跳跃、细框与背包已收到工作站报告。负责人本轮要求村庄淡入时站稳、起跳后摆与落地前摆、G 开包与红墙前 Q 教学，以及褐皮与绿布试装。见[唯一执行单](CommandForAgentToInitialRun/2026-11-28_Village_Entry_Jump_Satchel_HUD_Unity.md)、[交互原型](TechnicalArt/Satchel_v1/index.html)和[材质选图补页](TechnicalArt/Satchel_Materials_2026-11-28.docx)。工作站本轮待回报。以下日期相同的早期记录保留当时状态。
+**2026-11-28 · 入村与森林试玩返修**　上一轮跳跃、细框与背包已收到工作站报告。负责人本轮要求村庄淡入时站稳、起跳后摆与落地前摆、G 开包与红墙前 Q 教学，以及褐皮与绿布试装。见[唯一执行单](CommandForAgentToInitialRun/2026-11-28_Village_Entry_Jump_Satchel_HUD_Unity.md)、[交互原型](TechnicalArt/Satchel_v1/index.html)和[材质选图补页](TechnicalArt/Satchel_Materials_2026-11-28.docx)。工作站已回报，见[入村、G 挎包与红墙教学实录](ForDesignScreenShot/2026-11-28_for-village-jump-and-forest-hud/README.md)。同日旧记录保留对应轮次的状态。
 
 ## 2026-11-28　实机基线与下一轮接手
 
