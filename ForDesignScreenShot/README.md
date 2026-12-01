@@ -1,5 +1,9 @@
 # ForDesignScreenShot · 设计核对截图
 
+**2026-12-02 · 森林入口三镜已完成**　村门进入后在独立 Scene 播放林口、小径与树后披肩，随后淡回森林。负责人已确认本轮完成。 [人读验收图解](../TechnicalArt/森林入口三镜_设计与试玩验收_2026-12-02.docx) · [实机归档](2026-12-02_for-forest-entry-accepted/README.md) · [幻灯片制作规则](../TechnicalArt/SLIDESHOW_PRODUCTION_RULES.md)。
+
+2026-12-01 · [入林过场机位参考](2026-12-01_for-forest-entry-reference/README.md)。
+
 2026-12-01 · [R05 白十字尖端、旋转脉动标注与验收实录](2026-12-01_for-white-cross-pulse-r05/README.md)。
 
 2026-12-01 · [R04 大小命中闪光的白十字轮廓与角度参考](2026-12-01_for-impact-cross-r04/README.md)。

@@ -1,5 +1,7 @@
 # Chapter 1 Unity Progress — S1 Village and Forest Path
 
+**2026-12-02 · 森林入口三镜已完成**　村门进入后在独立 Scene 播放林口、小径与树后披肩，随后淡回森林。负责人已确认本轮完成。 [人读验收图解](森林入口三镜_设计与试玩验收_2026-12-02.docx) · [实机归档](../ForDesignScreenShot/2026-12-02_for-forest-entry-accepted/README.md) · [幻灯片制作规则](SLIDESHOW_PRODUCTION_RULES.md)。
+
 ## 2026-12-01　首次破障 R05 已验收
 
 从 R03 补齐四臂、R04 增加同心错开的白十字，试到 R05 的收尖与 0.80 秒循环伸缩。工作站通过正常流程的脚本输入验证，最终 Console 为 0 错误、0 警告。负责人确认此版本收尾。工作站 Git 归档交由独立收尾单跟进。[实现与时间码](FIRST_IRON_PULSE_IMPACT_2026-12-01.md) · [实机归档](../ForDesignScreenShot/2026-12-01_for-white-cross-pulse-r05/README.md)

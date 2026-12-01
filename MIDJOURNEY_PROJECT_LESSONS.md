@@ -1,5 +1,12 @@
 # Midjourney prompting — lessons from Lantern Keeper and Fairy Hills
 
+## 2026-12-02　入林分镜的提示词与合成经验
+
+- 先确定每镜的叙事信息。林口远景只交代小径没入林中，林内侧向镜交代光线变暗，奥伊芯的披肩和靴跟负责指向追赶方向。
+- 把草图的结构写成可画的关系，例如从开阔草地看林缘，小径从近处沿地面收进两组树冠之间。首轮白底线稿试法留下大片白底和连片树冠。第三轮集中解决镜位，用游戏森林和 OP03 提供色调与笔触，保留无人物的远景候选。
+- 有身份连续性和遮挡要求时，让 MJ 提供环境候选。第二镜 U3 可用作底图，人物用 OP03 已知的奥伊芯跑姿分层合成。树干蒙版控制披肩和靴跟，另存手修 v2 与无字导出，实机字幕由 TMP 绘制。
+- 每轮记录准备词、实际提交消息与候选。回图能确认选中格位时写 U1/U3，未取得实际模型、参数或 job ID 的部分保留待核。 [原提示词和回图](MJ_ref/Slideshow/Forest_Entry_v1/README.md)。
+
 ## 2026-11-28　局部手型与界面标注的写法
 
 先写观察方向、相对位置与修改范围。例如 “With Niamh facing screen right, place the short thumb on the leading, upper-right edge of the visible hand. Keep the shoulder angle, sleeve and forearm aligned to the source.” 原手绘层锁定身份和袖口，红线只定义拇指位置，腕部放大图核对接缝。界面编辑同样写到目标层和位置，例如六处接缝的小金圆与框内绿底。本轮以离线试排核对，这段英文供下次编辑时参考，未提交到 Midjourney。 [手型](ForDesignScreenShot/2026-11-28_for-jump-arm/02_thumb_forward_markup.png) · [界面](ForDesignScreenShot/2026-11-28_for-satchel-unlock/README.md)
@@ -137,4 +144,3 @@ Do not present a newly composed template as an original tested prompt. Read the 
 ## 2026-11-23 OP03 表演选图
 
 双人整图套 OP01 风格时，花冠、靴色和领跑位置发生互换。单人试验用 OP01 裁图作角色参考，整幅 OP01 作风格参考。妮芙第二轮 U1 的张口抬手符合叫停，U3 更像跟跑。奥伊芯局部重绘披肩丢了肩头布面，眼内选区太小被 MJ 拒绝，随后在合成图层修正。选表演先核对剧情，再按单人设定校衣装。
-

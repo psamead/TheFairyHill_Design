@@ -1,5 +1,7 @@
 # MJ_ref 图片资产清单（ASSETS）
 
+**2026-12-02 · 入林三镜已完成**　选定林口 r03 U3、林内 r01 U1（交付裁框）与奥伊芯树后披肩手修 v2。[来源、选图及分层](Slideshow/Forest_Entry_v1/README.md) · [三张无字运行图](../TechnicalArt/unity_drop/2026-12-01_Forest_Entry_v6/Assets/_Project/Art/Storyboards/Forest_Entry) · [实机归档](../ForDesignScreenShot/2026-12-02_for-forest-entry-accepted/README.md)。
+
 ## 2026-11-28　小挎包材质
 
 新增 4 张 2048² MJ 下载原图。褐皮 U3、绿布 U4 已制成 1024² 游戏试装贴图，褐皮 U2 与绿布 U1 备选。[归档及提示词](UI/Satchel_2026-11-28/README.md) · [下载原名及 SHA-256](UI/Satchel_2026-11-28/generation_record.json) · [附录 B 与 Prompt 集第 7 章补页](../TechnicalArt/Satchel_Materials_2026-11-28.docx)。

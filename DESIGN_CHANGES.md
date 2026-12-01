@@ -41,6 +41,7 @@
 
 | 日期 | 变更 | 原因 / 来源 | 影响的文件 | 状态 |
 |---|---|---|---|---|
+| 2026-12-02 | 森林入口增加三镜过场，确立每段故事独立 Scene 与序章统一字幕规则 | 负责人实机反馈及最终确认 | [幻灯片制作规则](TechnicalArt/SLIDESHOW_PRODUCTION_RULES.md) · [实机归档](ForDesignScreenShot/2026-12-02_for-forest-entry-accepted/README.md) | 已实施、实测和确认 |
 | 2026-11-19 | 采用黄昏草坡双人画作为游戏内故事插画的画风基准，存档单人分层合成与描摹方法 | 负责人选定实机开场截图所示的风格 | TechnicalArt/STORYBOARD_KNOWLEDGE_BASE.md、ART_HANDOFF.md、STORYBOARD_RESUME.md、Opening_v1 制作与生成记录 | 画风基准已确认，制作方法已归档 |
 | 2026-11-19 | 开场由三张扩展为五张的建议，在OP01前加入村庄、丘陵传说两张环境画，约33秒含章节卡 | 负责人询问人物出场前的背景铺垫；Agent拟定两张方案与英文字幕 | 待确认后同步开场制作单、人读交接、知识库、resume和序列数据；草案见 MJ_ref/Slideshow/Opening_v1/Background_Proposal_2026-11-19/proposal.json | 序列与字幕仍为提案；BG01/BG02 候选已于 2026-11-20 归档，详见本轮进度汇总 |
 | 2026-11-17 | 妮芙十字架采用两个动作：胸前用于小怪、小障碍、小剧情；举起用于剧情大光线、湮灭大型障碍。不再制作第三个动作 | 用户明确确认并完成第二稿 | NIAMH_ANIM_LIST_DEMO、规则、知识库、双动作人读说明、Cross_Actions 资产 | 设计与资产整理完成；动画、光束 VFX、Unity 未完成 |

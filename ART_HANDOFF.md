@@ -1,5 +1,7 @@
 <!-- 美术交接文件：给新对话（美术宣传 + 技术美术）、Codex 和日后追踪用。2026-10-12 由故事框架对话拆出。 -->
 
+**2026-12-02 · 森林入口三镜已完成**　村门进入后在独立 Scene 播放林口、小径与树后披肩，随后淡回森林。负责人已确认本轮完成。 [人读验收图解](TechnicalArt/森林入口三镜_设计与试玩验收_2026-12-02.docx) · [实机归档](ForDesignScreenShot/2026-12-02_for-forest-entry-accepted/README.md) · [幻灯片制作规则](TechnicalArt/SLIDESHOW_PRODUCTION_RULES.md)。
+
 ## 2026-11-28　圣物页与跳跃手型
 
 圣物页复用森林十字架，绿内衬收在 HUD 细金框内。去掉虚线，圣物格六处拼接点以实心金圆收口。Settings 等同款结纹框缩细边条与角花。妮芙跳跃按红线局部翻折手腕，短拇指朝前，腕部试排仍需修顺边线与明暗。[人读图解](TechnicalArt/妖精丘陵_第一章试玩与小挎包图解_2026-11-28.docx) · [Unity 执行单](CommandForAgentToInitialRun/2026-11-28_Niamh_Jump_Arm_Unity.md)

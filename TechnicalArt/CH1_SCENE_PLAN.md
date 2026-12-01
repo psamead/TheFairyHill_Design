@@ -62,6 +62,8 @@ hand-painted storybook illustration, soft watercolor and gouache texture, gentle
 
 ### 3.2 森林小径（`S1b_ForestPath`）
 
+2026-12-02。村门进入森林时，先在独立 Ch1_S1b_ForestEntryStory 展示林口、小径与奥伊芯披肩。三镜各完整展示 4 秒，镜间交叉淡化 0.4 秒。自然播完或 Esc 跳过后淡回森林入口，恢复操作，玩家随后探索与拾取铁十字。[人读验收图解](森林入口三镜_设计与试玩验收_2026-12-02.docx) · [实机归档](../ForDesignScreenShot/2026-12-02_for-forest-entry-accepted/README.md)。
+
 > **照明定稿（2026-11-04）**：Deepnest 式暗场，妮芙身上暖光照亮周围约 5u，远景暗蓝、前景黑剪影。参考图 `TechnicalArt/mock/FOREST_LIGHTING_TARGET_warm.jpg`，参数见 `CH1_UNITY_REVISION_v3_fix.md` B2。
 
 - **节拍**：0–26u 跑步段，缓坡和树根（FOREST_A）；①x≈30 走跳小沟 1.4u；之后 10u 平地助跑；x≈42 跑跳大沟 2.6u（FOREST_B 的地面缺口）；②x≈49 荆棘丛下捡到家传铁十字（挂绳断了）；紧接着 x≈52 一堵受控荆棘墙挡路 → 第一次用冷光，荆棘冒黑烟退开（玩家第一次看到「被控制的东西怕铁」）；③出口去 S2。

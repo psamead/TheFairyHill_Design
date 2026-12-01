@@ -1,5 +1,7 @@
 # The Fairy Hills · Design Repository
 
+**2026-12-02 · 森林入口三镜已完成**　村门进入后在独立 Scene 播放林口、小径与树后披肩，随后淡回森林。负责人已确认本轮完成。 [人读验收图解](TechnicalArt/森林入口三镜_设计与试玩验收_2026-12-02.docx) · [实机归档](ForDesignScreenShot/2026-12-02_for-forest-entry-accepted/README.md) · [幻灯片制作规则](TechnicalArt/SLIDESHOW_PRODUCTION_RULES.md)。
+
 **2026-12-01 · First Iron Pulse R05 approved.** [Illustrated review](TechnicalArt/首次破障十字光_开发与验收_2026-12-01.docx) · [Implementation record](TechnicalArt/FIRST_IRON_PULSE_IMPACT_2026-12-01.md) · [Story slideshow before the first shot](STORYBOARD_RESUME.md).
 
 **2026-12-01 · Chapter I development archive.** [Illustrated review](TechnicalArt/妖精丘陵_第一章早期开发回顾_2026-12-01.docx) · [Technical records and evidence](TechnicalArt/CH1_DEVELOPMENT_ARCHIVE_2026-12-01.md).

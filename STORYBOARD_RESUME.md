@@ -1,5 +1,11 @@
 # 妖精丘陵：新对话接续入口
 
+**2026-12-02 · 森林入口三镜已完成**　村门进入后在独立 Scene 播放林口、小径与树后披肩，随后淡回森林。负责人已确认本轮完成。 [人读验收图解](TechnicalArt/森林入口三镜_设计与试玩验收_2026-12-02.docx) · [实机归档](ForDesignScreenShot/2026-12-02_for-forest-entry-accepted/README.md) · [幻灯片制作规则](TechnicalArt/SLIDESHOW_PRODUCTION_RULES.md)。
+
+**2026-12-01 · 入林三镜已出 Unity 接入前 GIF**　[按开场实录调整字幕行距的 v6 试看片](MJ_ref/Slideshow/Forest_Entry_v1/Forest_Entry_slideshow_soft_fade_preview_v6.gif) 按林口 U3、林内 U1、树后披肩手修 v2 播放。[分层稿、无字幕导出与取景记录](MJ_ref/Slideshow/Forest_Entry_v1/README.md)。待负责人看样。
+
+**2026-12-01 · 村庄进入森林的过场出图稿**　[两镜英文字幕、MJ Discord 提示词与实机林色参照](MJ_ref/Slideshow/Forest_Entry_v1/README.md)。位置在森林入口，先于拾取。已确认先看草地上的林口远景，再切入林内，妮芙可选入画。林口远景第三轮四宫格已收，建议放大左下 U3。后接林内首轮 U1。
+
 **2026-12-01 · 下一项为首次发射十字光之前的故事幻灯片**　负责人已确认 R05。先读[总交接](handoff.md)、[十字光开发记录和接入边界](TechnicalArt/FIRST_IRON_PULSE_IMPACT_2026-12-01.md)、[现有五镜规格](TechnicalArt/OPENING_FIVE_SCENES_2026-11-24.md)和[旁白 B 的原稿依据](TechnicalArt/OPENING_STORY_B_2026-11-24.md)。核对现行故事原稿与森林拾取、Q 教学、出射及恢复操作的真实顺序，接续编写故事节拍与分镜。首次发射前的插入帧、页数和素材随新稿确定。[各阶段的四类记录](TechnicalArt/CH1_DEVELOPMENT_ARCHIVE_2026-12-01.md)
 
 **2026-12-01 · 跑跳试调暂告一段落。** 先查[总交接](handoff.md#2026-12-01-妮芙跑跳接续)和[现行跑跳说明](TechnicalArt/NIAMH_RUN_JUMP_2026-12-01.md)。两轮工作站实录均已归档，工作站的跑跳代码与 2.30 场景参数仍在工作区。下一项故事设计沿用既有接续条件，获明确指示后从十字架发光段落的幻灯片开始。

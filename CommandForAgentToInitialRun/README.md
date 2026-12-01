@@ -1,5 +1,7 @@
 # Agent 任务单索引与写法
 
+**2026-12-02 · 森林入口三镜已完成**　村门进入后在独立 Scene 播放林口、小径与树后披肩，随后淡回森林。负责人已确认本轮完成。 [已完成的执行单](2026-12-02_Forest_Entry_Slideshow_Scene_Unity.md)。 [人读验收图解](../TechnicalArt/森林入口三镜_设计与试玩验收_2026-12-02.docx) · [实机归档](../ForDesignScreenShot/2026-12-02_for-forest-entry-accepted/README.md) · [幻灯片制作规则](../TechnicalArt/SLIDESHOW_PRODUCTION_RULES.md)。
+
 回查 10 月底至 11 月底的任务时，先用[第一章早期开发档案](../TechnicalArt/CH1_DEVELOPMENT_ARCHIVE_2026-12-01.md)定位该轮的图解、实现、回报和知识库。
 
 **2026-12-01 · 第 5 轮负责人已确认**　[原实施单](2026-12-01_R05_White_Cross_Pulse_Unity.md) · [原速录像、局部 GIF 与工作站报告](../ForDesignScreenShot/2026-12-01_for-white-cross-pulse-r05/README.md#工作站回报)。工作站当前入口为 [归档与 Unity Git 推送](2026-12-01_R05_White_Cross_Closeout_Unity.md)。

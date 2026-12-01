@@ -1,5 +1,7 @@
 # HANDOFF — 《妖精丘陵 The Fairy Hills》
 
+**2026-12-02 · 森林入口三镜已完成**　村门进入后在独立 Scene 播放林口、小径与树后披肩，随后淡回森林。负责人已确认本轮完成。 后续每段故事使用独立 Scene，复用序章字幕、提示和淡化。 [人读验收图解](TechnicalArt/森林入口三镜_设计与试玩验收_2026-12-02.docx) · [实机归档](ForDesignScreenShot/2026-12-02_for-forest-entry-accepted/README.md) · [幻灯片制作规则](TechnicalArt/SLIDESHOW_PRODUCTION_RULES.md)。
+
 **2026-12-01 · R05 已确认，接续发射前故事幻灯片**　大小命中闪光的四条白臂已收尖，与金芒同心转动，每 0.80 秒伸缩一次。该版本作为故事接入的实机基线。新对话先定首次发射前的故事和镜头，再安排同一次 Q 出射的衔接。Unity 的验收归档与 Git 推送交工作站，远端 SHA 待回填。[实录与报告](ForDesignScreenShot/2026-12-01_for-white-cross-pulse-r05/README.md#工作站回报) · [技术记录](TechnicalArt/FIRST_IRON_PULSE_IMPACT_2026-12-01.md) · [工作站收尾单](CommandForAgentToInitialRun/2026-12-01_R05_White_Cross_Closeout_Unity.md) · [新对话接续](STORYBOARD_RESUME.md)
 
 **2026-12-01 · 早期开发回查**　从 [第一章早期开发档案](TechnicalArt/CH1_DEVELOPMENT_ARCHIVE_2026-12-01.md) 查主菜单、早期村庄和森林、表面声音、五镜开场、挎包与首次破障各版的 Word、技术规格和实机证据。设计端整理原图、回顾与知识库，工作站保留 Unity 原始回报和运行证据。
