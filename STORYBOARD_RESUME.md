@@ -1,10 +1,16 @@
 # 妖精丘陵：新对话接续入口
 
+**2026-12-03 · 首次十字光的四页回忆**　四张正式故事画已在工作站走通自然播放、翻页和跳过。返场举手时机、FP03 提示对比度与 FP01 文本框仍待负责人看样。[制作与试玩图解](TechnicalArt/铁十字回忆四镜_制作与试玩图解_2026-12-03.docx) · [镜序、来源与工作站结论](TechnicalArt/IRON_PULSE_FOUR_PAGES_2026-12-03.md)。
+
+**2026-12-03 · Iron Pulse 四页回忆已接入 Unity**　白场后依次播放托付、断绳、胸前发光、森林破障。离线编译通过，工作站试玩待回报。[镜序、字幕与本轮核验](CommandForAgentToInitialRun/2026-12-03_Iron_Pulse_Four_Pages_Unity.md)。
+
 **2026-12-02 · 森林入口三镜已完成**　村门进入后在独立 Scene 播放林口、小径与树后披肩，随后淡回森林。负责人已确认本轮完成。 [人读验收图解](TechnicalArt/森林入口三镜_设计与试玩验收_2026-12-02.docx) · [实机归档](ForDesignScreenShot/2026-12-02_for-forest-entry-accepted/README.md) · [幻灯片制作规则](TechnicalArt/SLIDESHOW_PRODUCTION_RULES.md)。
 
 **2026-12-01 · 入林三镜已出 Unity 接入前 GIF**　[按开场实录调整字幕行距的 v6 试看片](MJ_ref/Slideshow/Forest_Entry_v1/Forest_Entry_slideshow_soft_fade_preview_v6.gif) 按林口 U3、林内 U1、树后披肩手修 v2 播放。[分层稿、无字幕导出与取景记录](MJ_ref/Slideshow/Forest_Entry_v1/README.md)。待负责人看样。
 
 **2026-12-01 · 村庄进入森林的过场出图稿**　[两镜英文字幕、MJ Discord 提示词与实机林色参照](MJ_ref/Slideshow/Forest_Entry_v1/README.md)。位置在森林入口，先于拾取。已确认先看草地上的林口远景，再切入林内，妮芙可选入画。林口远景第三轮四宫格已收，建议放大左下 U3。后接林内首轮 U1。
+
+**2026-12-01 · 首次十字光前两页故事试装 v1**　托付与断绳的两页英文草案已接入共享 Unity 工程，离线编译通过，实机待工作站复核。[分镜与原稿依据](TechnicalArt/FIRST_IRON_PULSE_STORY_2026-12-01.md) · [可操作预览](TechnicalArt/First_Iron_Pulse_Story_v1/index.html) · [工作站核验单](CommandForAgentToInitialRun/2026-12-01_First_Iron_Pulse_Story_Unity.md)。S3 发卡旁「第一次发光」的措辞待负责人决定。
 
 **2026-12-01 · 下一项为首次发射十字光之前的故事幻灯片**　负责人已确认 R05。先读[总交接](handoff.md)、[十字光开发记录和接入边界](TechnicalArt/FIRST_IRON_PULSE_IMPACT_2026-12-01.md)、[现有五镜规格](TechnicalArt/OPENING_FIVE_SCENES_2026-11-24.md)和[旁白 B 的原稿依据](TechnicalArt/OPENING_STORY_B_2026-11-24.md)。核对现行故事原稿与森林拾取、Q 教学、出射及恢复操作的真实顺序，接续编写故事节拍与分镜。首次发射前的插入帧、页数和素材随新稿确定。[各阶段的四类记录](TechnicalArt/CH1_DEVELOPMENT_ARCHIVE_2026-12-01.md)
 

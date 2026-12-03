@@ -1,6 +1,12 @@
 # Chapter 1 Unity Progress — S1 Village and Forest Path
 
+**2026-12-03 · 首次十字光回忆**　工作站核对两种分辨率、三种退场路径和白场末帧。实机揭白时有短暂垂手，FP03 提示偏淡，FP01 文本框有溢出标记。[工作站报告与原速录像](../ForDesignScreenShot/2026-12-03_for-iron-pulse-four-pages/README.md)。
+
 **2026-12-02 · 森林入口三镜已完成**　村门进入后在独立 Scene 播放林口、小径与树后披肩，随后淡回森林。负责人已确认本轮完成。 [人读验收图解](森林入口三镜_设计与试玩验收_2026-12-02.docx) · [实机归档](../ForDesignScreenShot/2026-12-02_for-forest-entry-accepted/README.md) · [幻灯片制作规则](SLIDESHOW_PRODUCTION_RULES.md)。
+
+## 2026-12-01　首次出射前故事两页试装
+
+共享 Unity 工程已接通有效 Q → 举高 → 托付、断绳两页 → 回到同一次首发。离线编译和独立预览检查已通过。Editor 自然播放、跳过和 R05 效果回归由工作站验证。[设计、出处与证据](FIRST_IRON_PULSE_STORY_2026-12-01.md) · [本轮实机核验单](../CommandForAgentToInitialRun/2026-12-01_First_Iron_Pulse_Story_Unity.md)
 
 ## 2026-12-01　首次破障 R05 已验收
 

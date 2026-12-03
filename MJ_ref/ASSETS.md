@@ -1,5 +1,7 @@
 # MJ_ref 图片资产清单（ASSETS）
 
+**首次铁十字光四镜**　[选定底图、可编辑原稿、手绘透明层与各轮提示词](Slideshow/Iron_Pulse_Memory_v1/README.md)。
+
 **2026-12-02 · 入林三镜已完成**　选定林口 r03 U3、林内 r01 U1（交付裁框）与奥伊芯树后披肩手修 v2。[来源、选图及分层](Slideshow/Forest_Entry_v1/README.md) · [三张无字运行图](../TechnicalArt/unity_drop/2026-12-01_Forest_Entry_v6/Assets/_Project/Art/Storyboards/Forest_Entry) · [实机归档](../ForDesignScreenShot/2026-12-02_for-forest-entry-accepted/README.md)。
 
 ## 2026-11-28　小挎包材质

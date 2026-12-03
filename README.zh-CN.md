@@ -1,5 +1,7 @@
 # 妖精丘陵 The Fairy Hills · 设计仓库
 
+**2026-12-03 · 首次十字光的四页回忆**　四张正式故事画已在工作站走通自然播放、翻页和跳过。返场举手时机、FP03 提示对比度与 FP01 文本框仍待负责人看样。[制作与试玩图解](TechnicalArt/铁十字回忆四镜_制作与试玩图解_2026-12-03.docx) · [镜序、来源与工作站结论](TechnicalArt/IRON_PULSE_FOUR_PAGES_2026-12-03.md)。
+
 **2026-12-01 · 首次破障十字光 R05 已确认**　[人读图解](TechnicalArt/首次破障十字光_开发与验收_2026-12-01.docx) · [Agent 开发记录](TechnicalArt/FIRST_IRON_PULSE_IMPACT_2026-12-01.md) · [首次发射前故事幻灯片的接续入口](STORYBOARD_RESUME.md)。
 
 **2026-12-01 · 第一章早期开发回顾**　按试玩顺序串联 10 月底至 11 月底的场景、声音、开场、挎包和十字光。[人读 Word](TechnicalArt/妖精丘陵_第一章早期开发回顾_2026-12-01.docx) · [Agent 与实机档案](TechnicalArt/CH1_DEVELOPMENT_ARCHIVE_2026-12-01.md)

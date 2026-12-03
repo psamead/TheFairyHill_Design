@@ -1,0 +1,8 @@
+FP03 · 胸前铁十字发光 · Discord r02 准备稿
+
+负责人确认手与胸前衣物同时入画。草图定构图，道具原图定形，FP02 定暮色与笔触。上传对应单图，用 Discord 图片链接替换下列占位符。
+LAYOUT_URL = FP03_owner_glow_layout_r02.png
+CROSS_URL = ../../../TechArtAsset/Scenes/S1b_ForestPath/props/F_prop_cross_src.png
+FP02_URL = FP02_U3_fallen_cross_composite_v2.png
+
+LAYOUT_URL CROSS_URL Tight close-up of Niamh holding her small iron cross at her chest. Her cupped palm supports the pendant from below. We see the pads of her fingers behind the iron, a fold of ivory linen at her chest, and the edge of her deep green cloak. The crop ends just below her chin. The cross sits slightly left of centre, its face turned toward us, its long arm pointing down. Pale gold light wells up in the round trefoil at the crossing. A fine four-point glint catches the worn rim. Warm reflected light picks out her fingertips and the nearest fold of linen. The dark iron arms and red and green bindings are still distinct. Cool dusk shadows, fine ink outlines, hand-painted storybook colour. --sref FP02_URL --ar 16:9 --no lettering, border, beam

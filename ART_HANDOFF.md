@@ -1,5 +1,7 @@
 <!-- 美术交接文件：给新对话（美术宣传 + 技术美术）、Codex 和日后追踪用。2026-10-12 由故事框架对话拆出。 -->
 
+**2026-12-03 · 铁十字回忆美术交接**　FP01 v4、FP02 v2、FP03 胸前光 v2 和 FP04 森林破障 v1 已接入。九张运行时图片包含四张底图、两套星芒与断弧，以及一张共用光环。[原件与历史版本](MJ_ref/Slideshow/Iron_Pulse_Memory_v1/README.md) · [制作与试玩图解](TechnicalArt/铁十字回忆四镜_制作与试玩图解_2026-12-03.docx) · [镜序、来源与工作站结论](TechnicalArt/IRON_PULSE_FOUR_PAGES_2026-12-03.md)。
+
 **2026-12-02 · 森林入口三镜已完成**　村门进入后在独立 Scene 播放林口、小径与树后披肩，随后淡回森林。负责人已确认本轮完成。 [人读验收图解](TechnicalArt/森林入口三镜_设计与试玩验收_2026-12-02.docx) · [实机归档](ForDesignScreenShot/2026-12-02_for-forest-entry-accepted/README.md) · [幻灯片制作规则](TechnicalArt/SLIDESHOW_PRODUCTION_RULES.md)。
 
 ## 2026-11-28　圣物页与跳跃手型

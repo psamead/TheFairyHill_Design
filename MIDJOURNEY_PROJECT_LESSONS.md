@@ -1,5 +1,11 @@
 # Midjourney prompting — lessons from Lantern Keeper and Fairy Hills
 
+## 2026-12-03　胸前发光与双手举十字
+
+FP03 的手部写法连续两轮没能形成握持。胸前这一镜只需让玩家认出铁十字，改为挂在衣料上，把提示词集中在暗色端部、暖白留光和衣褶的淡金反光。r09 的原句 “let the ink line fade out where the light is strongest” 描述了亮面如何吃掉轮廓，正好与平涂风格配合。[r09 完整准备词](MJ_ref/Slideshow/Iron_Pulse_Memory_v1/FP03_glow_r09_discord_ready.txt)。
+
+FP04 的举起动作要辨认出两只手。用 “Her round head with pale blonde hair is wider than her narrow shoulders” 限定儿童头肩比例，再描述手腕相遇的位置与弯肘。U1 和 U3 分别解决手势与消散背景，按十字交点对齐后才定人物大小。保留草图、风格参考、三段可粘贴原词、对应回图和手画蓝线。Discord 准备词与截图能够支持选图理由，后台参数需以 Bot 回执为据。[三次完整准备词与对应回图](MJ_ref/Slideshow/Iron_Pulse_Memory_v1/FP04_selection/README.md)。
+
 ## 2026-12-02　入林分镜的提示词与合成经验
 
 - 先确定每镜的叙事信息。林口远景只交代小径没入林中，林内侧向镜交代光线变暗，奥伊芯的披肩和靴跟负责指向追赶方向。

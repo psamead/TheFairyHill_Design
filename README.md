@@ -1,5 +1,7 @@
 # The Fairy Hills · Design Repository
 
+**2026-12-03 · 首次十字光的四页回忆**　四张正式故事画已在工作站走通自然播放、翻页和跳过。返场举手时机、FP03 提示对比度与 FP01 文本框仍待负责人看样。[制作与试玩图解](TechnicalArt/铁十字回忆四镜_制作与试玩图解_2026-12-03.docx) · [镜序、来源与工作站结论](TechnicalArt/IRON_PULSE_FOUR_PAGES_2026-12-03.md)。
+
 **2026-12-02 · 森林入口三镜已完成**　村门进入后在独立 Scene 播放林口、小径与树后披肩，随后淡回森林。负责人已确认本轮完成。 [人读验收图解](TechnicalArt/森林入口三镜_设计与试玩验收_2026-12-02.docx) · [实机归档](ForDesignScreenShot/2026-12-02_for-forest-entry-accepted/README.md) · [幻灯片制作规则](TechnicalArt/SLIDESHOW_PRODUCTION_RULES.md)。
 
 **2026-12-01 · First Iron Pulse R05 approved.** [Illustrated review](TechnicalArt/首次破障十字光_开发与验收_2026-12-01.docx) · [Implementation record](TechnicalArt/FIRST_IRON_PULSE_IMPACT_2026-12-01.md) · [Story slideshow before the first shot](STORYBOARD_RESUME.md).

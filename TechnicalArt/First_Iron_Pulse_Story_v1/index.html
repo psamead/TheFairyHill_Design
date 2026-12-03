@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>First Iron Pulse story preview</title>
+<style>
+  :root { color-scheme: dark; font: 16px system-ui, sans-serif; color: #eee4c9; background: #171817; }
+  @font-face { font-family: Fondamento; src: url("../fonts/Fondamento-Regular.ttf"); }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  main { width: min(100% - 2rem, 80rem); margin: 1.5rem auto; }
+  h1 { font: 1.4rem Georgia, serif; margin: 0 0 .75rem; }
+  #stage { position: relative; overflow: hidden; aspect-ratio: 16 / 9; container-type: inline-size; background: #000; }
+  video, .page, .page img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .page { transition: opacity .32s linear; opacity: 0; pointer-events: none; }
+  .page.shown { opacity: 1; }
+  .caption { position: absolute; margin: 0; font: 1.98cqw/1.25 Fondamento, Georgia, serif; color: #efe3c2;
+    text-shadow: 0 .09em .08em #0c1015, 0 0 .27em #0c1015; }
+  #first .caption { left: 6.5%; top: 86.6%; }
+  #second .caption { left: 56%; top: 37%; }
+  #navigation { position: absolute; bottom: 2.6%; right: 2.8%; margin: 0; color: #efe3c2;
+    font: 1.04cqw Georgia, serif; text-shadow: 0 1px 2px #000; }
+  .controls { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-top: .8rem; }
+  button { font: inherit; color: inherit; background: #282921; border: 1px solid #75694c; border-radius: .25rem; padding: .4rem .65rem; }
+  button:focus-visible { outline: 2px solid #dfc770; }
+  button:disabled { opacity: .48; }
+  #status { margin: 0 0 0 .3rem; font-size: .88rem; color: #d1c8b4; }
+</style>
+</head>
+<body>
+<main>
+  <h1>First Iron Pulse story preview</h1>
+  <div id="stage" aria-label="Story preview and approved R05 footage">
+    <video id="forest" playsinline preload="auto" aria-label="Approved R05 forest recording"
+      src="../../ForDesignScreenShot/2026-12-01_for-white-cross-pulse-r05/02_forest_realtime.mp4"></video>
+    <section id="first" class="page" aria-label="The heirloom" aria-hidden="true">
+      <img src="../../MJ_ref/Slideshow/Opening_v1/OP01_MJ_r04_U4_upscale_candidate_v1.png" alt="">
+      <p class="caption">The iron cross was a family heirloom.<br>Niamh had asked Oisín to keep it safe.</p>
+    </section>
+    <section id="second" class="page" aria-label="The broken cord" aria-hidden="true">
+      <img src="../../MJ_ref/Slideshow/Opening_v1/OP03_running_to_trees_2026-11-22/OP03_U1_duo_layout_v6.png" alt="">
+      <p class="caption">The cord Oisín had woven was torn.<br>She had come this way.</p>
+    </section>
+    <p id="navigation" hidden>ANY KEY — NEXT · ESC — SKIP</p>
+  </div>
+  <div class="controls">
+    <button id="start" type="button">Preview (Q)</button>
+    <button id="next" type="button" disabled>Next</button>
+    <button id="skip" type="button" disabled>Skip (Esc)</button>
+    <p id="status" role="status">Two story pages followed by the approved R05 recording.</p>
+  </div>
+</main>
+<script>
+  const forest = document.querySelector("#forest");
+  const pages = [...document.querySelectorAll(".page")];
+  const start = document.querySelector("#start");
+  const next = document.querySelector("#next");
+  const skip = document.querySelector("#skip");
+  const status = document.querySelector("#status");
+  const navigation = document.querySelector("#navigation");
+  const referenceStart = 6.575;
+  const durations = [4500, 4000];
+  let current = -1;
+  let timer;
+
+  function showPage(index) {
+    current = index;
+    pages.forEach((page, pageIndex) => {
+      page.classList.toggle("shown", pageIndex === index);
+      page.setAttribute("aria-hidden", String(pageIndex !== index));
+    });
+    navigation.hidden = index < 0;
+    next.disabled = skip.disabled = index < 0;
+    start.disabled = index >= 0;
+  }
+
+  function playPage(index) {
+    clearTimeout(timer);
+    showPage(index);
+    status.textContent = `Page ${index + 1} of ${pages.length}`;
+    timer = setTimeout(advance, durations[index]);
+  }
+
+  function begin() {
+    if (current >= 0) return;
+    forest.pause();
+    if (forest.readyState) forest.currentTime = referenceStart;
+    playPage(0);
+  }
+
+  function resume() {
+    if (current < 0) return;
+    clearTimeout(timer);
+    showPage(-1);
+    status.textContent = "Approved R05 recording · first shot and wall dissolution";
+    if (forest.readyState) forest.currentTime = referenceStart;
+    forest.play().catch(() => {
+      forest.controls = true;
+      status.textContent = "Press Play on the recording to view the approved R05 shot.";
+    });
+  }
+
+  function advance() {
+    if (current < 0) return;
+    if (current + 1 < pages.length) playPage(current + 1);
+    else resume();
+  }
+
+  forest.addEventListener("loadedmetadata", () => { forest.currentTime = referenceStart; });
+  forest.addEventListener("ended", () => { status.textContent = "R05 recording complete. Press Q to replay the preview."; });
+  start.addEventListener("click", begin);
+  next.addEventListener("click", advance);
+  skip.addEventListener("click", resume);
+  window.addEventListener("keydown", event => {
+    if (event.repeat || event.altKey || event.ctrlKey || event.metaKey || event.key === "Tab") return;
+    if (current < 0 && event.key.toLowerCase() === "q") {
+      event.preventDefault();
+      begin();
+    } else if (current >= 0) {
+      event.preventDefault();
+      if (event.key === "Escape") resume();
+      else advance();
+    }
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+Iron Pulse · FP03 / FP04 · Discord r01 · 准备稿
+
+上传单图，然后在 /imagine 的 prompt 栏替换链接。
+FP02_URL = FP02_U3_fallen_cross_composite_v2.png（FP03 的连续构图，FP04 的林色与笔触）
+POSE_URL = ../../../TechArtAsset/Characters/Niamh/Cross_Actions/current/Niamh_cross_raised_story_v1.png（FP04 的妮芙举手姿势、衣装和朝向）
+
+FP03 · 十字架发光
+FP02_URL Ground-level close-up in a blue dusk forest. A small iron cross lies diagonally on moss beside a curled pale leaf, its broken cord tucked under the leaf. A pinprick of pale gold shines from the little trefoil medallion at its centre. A slender four-point glint catches the worn metal rim. Warm light grazes the underside of the leaf, revealing its veins, and picks out just a few tips of moss. The four iron arms and the red and green thread bindings are clearly visible. The right third falls into deep woodland shadow. Hand-painted storybook illustration, fine ink contours. --ar 16:9 --no lettering, border, people, beam
+
+FP04 · 妮芙举起十字架发射光线
+POSE_URL Side view in a blue dusk forest. On the left, Niamh, a young blonde girl in a deep green cloak over a plain ivory linen dress, plants her boots and faces right. Her bent arm lifts a small iron cross just above her brow. Her fingers hold its lower stem; the trefoil centre is visible above her knuckles. From that exact point a single straight beam shoots across the picture and strikes a wall of tangled red thorns on the right. A pale gold core, brilliant white light and a thin cool-blue fringe; the struck twigs catch the light. Her eye follows the beam. Quiet dark ground below. Fine ink contours and broad painted shadows, Irish storybook illustration. --sref FP02_URL --ar 16:9 --no lettering, border, staff, sword

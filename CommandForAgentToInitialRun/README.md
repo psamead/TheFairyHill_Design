@@ -1,8 +1,18 @@
 # Agent 任务单索引与写法
 
+**2026-12-03 · 工作站已回报四页核验**　[执行原单](2026-12-03_Iron_Pulse_Four_Pages_Unity.md) · [实录和待看位置](../ForDesignScreenShot/2026-12-03_for-iron-pulse-four-pages/README.md)。负责人反馈待收。
+
+**2026-12-03 · 首次十字光白场后的四页已接入**　[本轮工作站试玩单](2026-12-03_Iron_Pulse_Four_Pages_Unity.md)。
+
+[Iron Pulse 入场 R02 · v7 已实施，负责人已验收](2026-12-02_Iron_Pulse_White_Transition_R02_Unity.md)
+
+[Iron Pulse 回忆入场白光 v6 · 工作站已回报](2026-12-02_Iron_Pulse_White_Transition_Unity.md)
+
 **2026-12-02 · 森林入口三镜已完成**　村门进入后在独立 Scene 播放林口、小径与树后披肩，随后淡回森林。负责人已确认本轮完成。 [已完成的执行单](2026-12-02_Forest_Entry_Slideshow_Scene_Unity.md)。 [人读验收图解](../TechnicalArt/森林入口三镜_设计与试玩验收_2026-12-02.docx) · [实机归档](../ForDesignScreenShot/2026-12-02_for-forest-entry-accepted/README.md) · [幻灯片制作规则](../TechnicalArt/SLIDESHOW_PRODUCTION_RULES.md)。
 
 回查 10 月底至 11 月底的任务时，先用[第一章早期开发档案](../TechnicalArt/CH1_DEVELOPMENT_ARCHIVE_2026-12-01.md)定位该轮的图解、实现、回报和知识库。
+
+**2026-12-01 · 首次十字光前故事试装 v1**　[本轮工作站实机核验](2026-12-01_First_Iron_Pulse_Story_Unity.md) · [两页分镜与预览](../TechnicalArt/FIRST_IRON_PULSE_STORY_2026-12-01.md)。共享工程已接入并通过离线编译。R05 归档仍用原收尾单。
 
 **2026-12-01 · 第 5 轮负责人已确认**　[原实施单](2026-12-01_R05_White_Cross_Pulse_Unity.md) · [原速录像、局部 GIF 与工作站报告](../ForDesignScreenShot/2026-12-01_for-white-cross-pulse-r05/README.md#工作站回报)。工作站当前入口为 [归档与 Unity Git 推送](2026-12-01_R05_White_Cross_Closeout_Unity.md)。
 

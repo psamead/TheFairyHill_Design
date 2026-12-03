@@ -92,3 +92,16 @@ TechArtAsset/Audio/Opening/*.wav filter=lfs diff=lfs merge=lfs -text
 StoryDesign/*_开场五镜增补.docx filter=lfs diff=lfs merge=lfs -text
 MJ_ref/Slideshow/Opening_v1/OP02_listening_2026-11-20/*.psd filter=lfs diff=lfs merge=lfs -text
 MJ_ref/Slideshow/Opening_v1/Opening_backgrounds_2026-11-24/*.png filter=lfs diff=lfs merge=lfs -text
+
+# Iron Pulse memory artwork, editable masters and review evidence
+MJ_ref/Slideshow/Iron_Pulse_Memory_v1/**/*.mp4 filter=lfs diff=lfs merge=lfs -text
+MJ_ref/Slideshow/Iron_Pulse_Memory_v1/**/*.pdn filter=lfs diff=lfs merge=lfs -text
+MJ_ref/Slideshow/Iron_Pulse_Memory_v1/**/*.png filter=lfs diff=lfs merge=lfs -text
+MJ_ref/Slideshow/Iron_Pulse_Memory_v1/**/*.psd filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-03_for-iron-pulse-four-pages/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-03_for-iron-pulse-four-pages/**/*.mp4 filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-01_for-first-iron-pulse-story-v1/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-01_for-first-iron-pulse-story-v1/**/*.png filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-02_for-iron-pulse-white-transition-r02/**/*.png filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/First_Iron_Pulse_Story_v1/**/*.gif filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/*_制作与试玩图解_2026-12-03.docx filter=lfs diff=lfs merge=lfs -text

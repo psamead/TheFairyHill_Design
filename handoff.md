@@ -1,6 +1,10 @@
 # HANDOFF — 《妖精丘陵 The Fairy Hills》
 
+**2026-12-03 · 首次十字光的四页回忆**　四张正式故事画已在工作站走通自然播放、翻页和跳过。返场举手时机、FP03 提示对比度与 FP01 文本框仍待负责人看样。 设计端已归档分层原件、提示词与实录。工作站已回报[当前任务单](CommandForAgentToInitialRun/2026-12-03_Iron_Pulse_Four_Pages_Unity.md)。下轮等负责人看过自然录像 21.16–21.43 秒及两种分辨率的提示对照后再定。[制作与试玩图解](TechnicalArt/铁十字回忆四镜_制作与试玩图解_2026-12-03.docx) · [镜序、来源与工作站结论](TechnicalArt/IRON_PULSE_FOUR_PAGES_2026-12-03.md)。
+
 **2026-12-02 · 森林入口三镜已完成**　村门进入后在独立 Scene 播放林口、小径与树后披肩，随后淡回森林。负责人已确认本轮完成。 后续每段故事使用独立 Scene，复用序章字幕、提示和淡化。 [人读验收图解](TechnicalArt/森林入口三镜_设计与试玩验收_2026-12-02.docx) · [实机归档](ForDesignScreenShot/2026-12-02_for-forest-entry-accepted/README.md) · [幻灯片制作规则](TechnicalArt/SLIDESHOW_PRODUCTION_RULES.md)。
+
+**2026-12-01 · 首次十字光前故事 v1 已试装**　有效 Q 后先举高，播放托付与断绳两页，再续同一次首发。自然结束及跳过的实机验证待工作站。[分镜与出处](TechnicalArt/FIRST_IRON_PULSE_STORY_2026-12-01.md) · [预览](TechnicalArt/First_Iron_Pulse_Story_v1/index.html) · [核验单](CommandForAgentToInitialRun/2026-12-01_First_Iron_Pulse_Story_Unity.md)
 
 **2026-12-01 · R05 已确认，接续发射前故事幻灯片**　大小命中闪光的四条白臂已收尖，与金芒同心转动，每 0.80 秒伸缩一次。该版本作为故事接入的实机基线。新对话先定首次发射前的故事和镜头，再安排同一次 Q 出射的衔接。Unity 的验收归档与 Git 推送交工作站，远端 SHA 待回填。[实录与报告](ForDesignScreenShot/2026-12-01_for-white-cross-pulse-r05/README.md#工作站回报) · [技术记录](TechnicalArt/FIRST_IRON_PULSE_IMPACT_2026-12-01.md) · [工作站收尾单](CommandForAgentToInitialRun/2026-12-01_R05_White_Cross_Closeout_Unity.md) · [新对话接续](STORYBOARD_RESUME.md)
 
