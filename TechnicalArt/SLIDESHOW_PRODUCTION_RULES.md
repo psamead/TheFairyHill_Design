@@ -1,5 +1,7 @@
 # 故事幻灯片制作规则
 
+**2026-12-04 · 浅底字幕与玩法 HUD**　用深色墨字时，可按镜头设独立字面材质，在笔画与角色线稿相交处检查细金边。同一段落对齐开场常用字号后，再按人物间净空决定有依据的局部例外。进出故事时逐帧检查图标、光晕和数字是否一起隐藏，并分别记录场景卸载与角色恢复移动的时刻。[七页落点与实测](STORY_CAPTIONS_AND_SHAMROCK_HUD_2026-12-04.md)。
+
 2026-12-02 · 入林三镜完成，作为制作与实机核验的实例。[实机归档](../ForDesignScreenShot/2026-12-02_for-forest-entry-accepted/README.md) · [人读验收图解](森林入口三镜_设计与试玩验收_2026-12-02.docx)。
 
 2026-12-02 · 负责人指定第一章序章 OP02 的实机效果为新故事页的文字基准。以[两张负责人截图](../ForDesignScreenShot/2026-12-02_for-forest-entry-caption-style/README.md)和工程 OpeningSequencePlayer 的序章路径对版。

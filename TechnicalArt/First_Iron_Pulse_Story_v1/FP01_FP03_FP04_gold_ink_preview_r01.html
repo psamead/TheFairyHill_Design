@@ -1,0 +1,28 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>铁十字回忆 · 字幕试色</title>
+<style>
+@font-face{font-family:Fondamento;src:url('../fonts/Fondamento-Regular.ttf')}*{box-sizing:border-box}body{margin:0;background:#20201e;color:#f9f1db;font:15px system-ui,sans-serif}main{max-width:1440px;margin:auto;padding:20px}nav{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:12px}select{background:#32322e;color:inherit;border:1px solid #80796c;border-radius:4px;padding:6px 8px}canvas{display:block;width:100%;height:auto}#sheet{display:none}body.sheet main{display:none}body.sheet #sheet{display:block;width:960px;height:816px}
+</style>
+<main><nav><select id="scene" aria-label="镜头"><option>FP01 · 托付</option><option>FP03 · 胸前发光</option><option>FP04 · 森林破障</option></select>
+<select id="style" aria-label="字幕试色"><option>暖金字心 · 细黑边</option><option>深色字心 · 金边（对照）</option></select></nav><canvas id="full" width="1920" height="1080"></canvas></main><canvas id="sheet" width="960" height="816"></canvas>
+<script>
+const sheetOnly=location.hash==='#sheet';if(sheetOnly) document.body.className='sheet';
+const art='../../MJ_ref/Slideshow/Iron_Pulse_Memory_v1/';
+const scenes=[
+ {file:'FP01_U3_cross_entrusted_composite_v4.png',size:28,dark:'#5A392B',align:'center',lines:[[960,426,'The iron cross was'],[960,464,'a family heirloom. Niamh'],[960,502,'had asked Oisín to keep it safe.']],crop:[480,310]},
+ {file:'FP03_U1_chest_glow_composite_v1.png',size:36,dark:'#655642',align:'center',lines:[[893,948,'The iron cross began to glow.']],crop:[470,808]},
+ {file:'FP04_U3_U1_forest_release_burst_v1.png',size:34,dark:'#1F2629',align:'left',lines:[[695,428,'In its light,'],[1093,428,'the thorn fell away.']],crop:[600,336]}
+];
+const full=document.querySelector('#full'), sheet=document.querySelector('#sheet'), scene=document.querySelector('#scene'), style=document.querySelector('#style');
+function render(page,old){
+ const ctx=full.getContext('2d');ctx.drawImage(page.image,0,0,1920,1080);
+ ctx.font=page.size+'px Fondamento';ctx.textAlign=page.align;ctx.lineJoin='round';ctx.strokeStyle=old?'#F5CF80':'#101010';ctx.fillStyle=old?page.dark:'#F5CF80';ctx.lineWidth=old?1.4:2;
+ for(const [x,y,line] of page.lines){ctx.strokeText(line,x,y);ctx.fillText(line,x,y);}
+}
+async function boot(){
+ await Promise.all([document.fonts.load('36px Fondamento'),...scenes.map(async s=>{s.image=new Image();s.image.src=art+s.file;await s.image.decode()})]);
+ if(sheetOnly){const c=sheet.getContext('2d');for(const [index,s] of scenes.entries()){render(s,false);c.drawImage(full,...s.crop,960,272,0,index*272,960,272);if(index){c.fillStyle='#26241e';c.fillRect(0,index*272,960,2)}}}
+ else{const refresh=()=>render(scenes[scene.selectedIndex],style.selectedIndex===1);scene.onchange=style.onchange=refresh;refresh()}
+ document.title='字幕预览已就绪';
+}
+boot().catch(e=>document.body.innerText=String(e))
+</script></html>

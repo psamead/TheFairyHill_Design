@@ -105,3 +105,6 @@ ForDesignScreenShot/2026-12-01_for-first-iron-pulse-story-v1/**/*.png filter=lfs
 ForDesignScreenShot/2026-12-02_for-iron-pulse-white-transition-r02/**/*.png filter=lfs diff=lfs merge=lfs -text
 TechnicalArt/First_Iron_Pulse_Story_v1/**/*.gif filter=lfs diff=lfs merge=lfs -text
 TechnicalArt/*_制作与试玩图解_2026-12-03.docx filter=lfs diff=lfs merge=lfs -text
+
+# Story caption and shamrock HUD workstation recordings
+ForDesignScreenShot/2026-12-04_for-story-captions-r03-and-shamrock-hud/*.mp4 filter=lfs diff=lfs merge=lfs -text

@@ -1,5 +1,13 @@
 # ForDesignScreenShot · 设计核对截图
 
+2026-12-04 · 三轮归档现已并入工作站实录。[四镜构图 R02](2026-12-04_for-iron-pulse-caption-r02/Workstation_review.md) · [七页字幕与 HUD R03](2026-12-04_for-story-captions-r03-and-shamrock-hud/Workstation_review.md) · [数字位置与大小 R04](2026-12-04_for-shamrock-number-r04/Workstation_review.md)。
+
+2026-12-04 · [幸运草计数 R04 位置标注及三镜字幕试色结论](2026-12-04_for-shamrock-number-r04/README.md)。
+
+2026-12-04 · [七页字幕、幸运草 HUD 位置与光晕参考](2026-12-04_for-story-captions-r03-and-shamrock-hud/README.md)。
+
+2026-12-04 · [四镜字幕构图反馈、原始标注与 R02 排版预览](2026-12-04_for-iron-pulse-caption-r02/README.md)。
+
 2026-12-03 · [首次十字光四页的三条实机路线、字幕与返场帧](2026-12-03_for-iron-pulse-four-pages/README.md)。
 
 2026-12-02 · [首次十字光回忆入场 R02 已验收，转场参考图归档](2026-12-02_for-iron-pulse-white-transition-r02/README.md)。

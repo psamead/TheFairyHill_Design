@@ -20,3 +20,5 @@
 在实际工程刷新并查看 Console，经森林首次有效 Q 播放四页。对照 [FP03 v2](../MJ_ref/Slideshow/Iron_Pulse_Memory_v1/FP03_fullscreen_pulse_v2/FP03_U1_fullscreen_white_v2.mp4) 和 [FP04 v1](../MJ_ref/Slideshow/Iron_Pulse_Memory_v1/FP04_fullscreen_pulse_v1/FP04_U3_U1_fullscreen_white_v1.mp4) 核对星芒贴住十字中心、正圆越框、背景清晰和末帧纯白。在 720p、1080p 检查两行字幕及右下操作提示。在自然播完、按键翻过末页和镜间 Esc 三条路径核对只续接一次原有出射，荆棘消散后恢复操作。将实录、分辨率、Console 结果及异常写入 Unity 工程 `Docs/First_Iron_Pulse_Story_2026-12-01.md` 的本轮记录。
 
 2026-12-03 后续记录：四页已在 Unity 工作站完成核验，负责人评价待收。[实录与观察](../ForDesignScreenShot/2026-12-03_for-iron-pulse-four-pages/README.md)。
+
+2026-12-04。负责人已给出四张字幕标注。下一轮请执行[字幕 R02 实机复核](2026-12-04_Iron_Pulse_Caption_R02_PlayMode.md)。

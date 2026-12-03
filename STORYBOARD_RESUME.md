@@ -1,5 +1,13 @@
 # 妖精丘陵：新对话接续入口
 
+**2026-12-04 · R04 工作站已回报**　森林 18 落入标记，入林 9 → 返场 9 → 拾取 10。等待负责人看两张原图。下列轮次条目保留当时状态。[R04 的村庄 1 与森林 18](ForDesignScreenShot/2026-12-04_for-shamrock-number-r04/README.md) · [制作记录与证据](TechnicalArt/STORY_CAPTIONS_AND_SHAMROCK_HUD_2026-12-04.md)。
+
+**2026-12-04 · R03 实机已回报，字幕沿用深色字心与细金边**　幸运草计数数字的 R04 水平偏移和字号已接入并离线编译。[位置标注与试色结论](ForDesignScreenShot/2026-12-04_for-shamrock-number-r04/README.md) · [工作站试玩入口](CommandForAgentToInitialRun/2026-12-04_Shamrock_HUD_Number_R04_Unity.md)。
+
+**2026-12-04 · 字幕 R03 与玩法幸运草计数**　托付三行，三页深色字幕试金边，断绳和入林三镜按开场 36 排版。村庄与森林玩法新增发光幸运草和实时累计数，幻灯片时隐藏。运行时与 Editor 离线编译通过，待实机复核。[工作站任务](CommandForAgentToInitialRun/2026-12-04_Story_Captions_R03_and_Shamrock_HUD_Unity.md)。
+
+**2026-12-04 · 铁十字四镜字幕 R02**　已按负责人四张标注调整 Unity 字幕。托付页在两人中间，断绳页稍上移，发光页按道具与肤色配字，破障页文字分居光柱两边。离线编译通过，待工作站看样。[四张标注与排版对照](ForDesignScreenShot/2026-12-04_for-iron-pulse-caption-r02/README.md)。
+
 **2026-12-03 · 首次十字光的四页回忆**　四张正式故事画已在工作站走通自然播放、翻页和跳过。返场举手时机、FP03 提示对比度与 FP01 文本框仍待负责人看样。[制作与试玩图解](TechnicalArt/铁十字回忆四镜_制作与试玩图解_2026-12-03.docx) · [镜序、来源与工作站结论](TechnicalArt/IRON_PULSE_FOUR_PAGES_2026-12-03.md)。
 
 **2026-12-03 · Iron Pulse 四页回忆已接入 Unity**　白场后依次播放托付、断绳、胸前发光、森林破障。离线编译通过，工作站试玩待回报。[镜序、字幕与本轮核验](CommandForAgentToInitialRun/2026-12-03_Iron_Pulse_Four_Pages_Unity.md)。

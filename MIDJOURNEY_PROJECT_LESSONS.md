@@ -1,5 +1,11 @@
 # Midjourney prompting — lessons from Lantern Keeper and Fairy Hills
 
+## 2026-12-04　把试玩标注写成可核对的修改说明
+
+这一轮比较的是字幕材质与位置，使用原画和离线排版，没有提交新的 MJ 生成词。写视觉任务时先标明哪张图提供位置、哪张提供字色、哪一版提供底图。托付页以两人的头发和下方的手为边界；破障页用十字光柱作为分句参照。要求试色时固定字号、断行与位置，一次改字心和边缘的配色关系。记录负责人最后选择哪一版。
+
+可复用英文措辞（任务草稿）：“Center the three caption lines in the clear sky between the girls. Leave space on both sides of the text and keep the cross between their hands visible below.” 若画作已有独立字幕层，把这些信息交排版人员或 Unity 实作即可。[试色与最终选择](ForDesignScreenShot/2026-12-04_for-shamrock-number-r04/README.md) · [已有生成词与选图](MJ_ref/Slideshow/Iron_Pulse_Memory_v1/FP04_selection/README.md)。
+
 ## 2026-12-03　胸前发光与双手举十字
 
 FP03 的手部写法连续两轮没能形成握持。胸前这一镜只需让玩家认出铁十字，改为挂在衣料上，把提示词集中在暗色端部、暖白留光和衣褶的淡金反光。r09 的原句 “let the ink line fade out where the light is strongest” 描述了亮面如何吃掉轮廓，正好与平涂风格配合。[r09 完整准备词](MJ_ref/Slideshow/Iron_Pulse_Memory_v1/FP03_glow_r09_discord_ready.txt)。
