@@ -1,6 +1,6 @@
 # Story captions R03 and gameplay shamrock HUD
 
-Archive note · The three full MP4 recordings are available in the shared R03 evidence directory. The Git edition includes the original stills, the recording filenames and their checksums.
+Archive note · The three full MP4 recordings are available in the shared R03 evidence directory. The Git edition includes the original stills and the three recordings via Git LFS. The archive index lists their checksums.
 
 4 December 2026. Runtime and Editor assemblies compiled offline using this project's Unity 6000.3.24f1 compiler and Bee references. Workstation Play Mode review of this revision is pending.
 
@@ -30,7 +30,7 @@ The dark captions on FP01, FP03 and FP04 used the warm gold outline (#F5CF80, ma
 
 The opening had no counter. At the start of village control, the clover and count appeared below the left-side controls. On the natural run, a 2.57 s stationary observation covered a full halo cycle. Its rendered alpha ranged from 0.600 to 0.850 while the digit stayed at 0. The yellow-green pulse was subtle on the bright village wall and more apparent against the dark forest. The outlined digits remained readable on both backgrounds. [Opening](18_playmode_opening.png) · [Village at 0](19_playmode_village_start.png) · [Village at 1](20_playmode_village_1.png) · [Village at 2](21_playmode_village_2.png)
 
-Both routes collected additional shamrocks along the path. Each observed pickup increased the displayed number by one and matched GameState.ShamrockCount. The icon, halo and number disappeared together before the forest-entry slides. Village through first forest pickup · 26.8 s (`28_playmode_village_to_forest.mp4`)
+Both routes collected additional shamrocks along the path. Each observed pickup increased the displayed number by one and matched GameState.ShamrockCount. The icon, halo and number disappeared together before the forest-entry slides. Village through first forest pickup · 26.8 s ([28_playmode_village_to_forest.mp4](28_playmode_village_to_forest.mp4))
 
 | Fresh run | Village, start to exit | Forest return from entry slides | First forest pickup | Before Q | After memory / after control returned |
 | --- | --- | --- | --- | --- | --- |
@@ -45,8 +45,8 @@ Both entrances reached full-screen white. Each capture contained two consecutive
 
 | Route | Recording | First frame sampled after unload | After movement unlocked |
 | --- | --- | --- | --- |
-| Natural | 30.1 s recording (`29_playmode_natural_return.mp4`) | [16 during strike](24_playmode_natural_reveal.png) | [16 in gameplay](25_playmode_natural_return.png) |
-| Esc | 13.4 s recording (`30_playmode_esc_return.mp4`) | [13 during strike](26_playmode_skip_reveal.png) | [13 in gameplay](27_playmode_skip_return.png) |
+| Natural | 30.1 s recording ([29_playmode_natural_return.mp4](29_playmode_natural_return.mp4)) | [16 during strike](24_playmode_natural_reveal.png) | [16 in gameplay](25_playmode_natural_return.png) |
+| Esc | 13.4 s recording ([30_playmode_esc_return.mp4](30_playmode_esc_return.mp4)) | [13 during strike](26_playmode_skip_reveal.png) | [13 in gameplay](27_playmode_skip_return.png) |
 
 ### Console and review status
 

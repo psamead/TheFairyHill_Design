@@ -1,6 +1,6 @@
 # Agent 任务单索引与写法
 
-**2026-12-04 · 实机已回报**　[幸运草计数数字 R04](2026-12-04_Shamrock_HUD_Number_R04_Unity.md)。村庄 1、森林 18 和入林显隐均已核对。[R04 实测](../ForDesignScreenShot/2026-12-04_for-shamrock-number-r04/Workstation_review.md)，待负责人看样。
+**2026-12-04 · 实机已回报**　[幸运草计数数字 R04](2026-12-04_Shamrock_HUD_Number_R04_Unity.md)。村庄 1、森林 18 和入林显隐均已核对。[R04 实测](../ForDesignScreenShot/2026-12-04_for-shamrock-number-r04/Workstation_review.md)。负责人已确认本轮通过。
 
 **2026-12-04 · R03 已回报**　[字幕与幸运草玩法计数器](2026-12-04_Story_Captions_R03_and_Shamrock_HUD_Unity.md)已完成工作站两条路线的实机检查，负责人选定三镜沿用深色字心和细金边。
 

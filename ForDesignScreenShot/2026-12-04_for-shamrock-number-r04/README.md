@@ -2,7 +2,7 @@
 
 负责人原名 1.PNG 至 4.PNG 对应 01 至 04。05、06 来自调整后的工作站 Game View，可直接和 01 的红框对照。
 
-工作站实测森林 18 落在红框内，村庄 1 清楚，最终视觉确认待负责人。[工作站回报](Workstation_review.md)。
+工作站实测森林 18 落在红框内，村庄 1 清楚，负责人已确认数字位置和大小，沿用当前效果。[工作站回报](Workstation_review.md)。
 
 2026-12-04。负责人在[森林画面](01_shamrock_number_target.png)中以数字 18 右侧的红框标出新落点，并要求字号略大。执行值和实机回报位置见[工作站任务单](../../CommandForAgentToInitialRun/2026-12-04_Shamrock_HUD_Number_R04_Unity.md)。
 

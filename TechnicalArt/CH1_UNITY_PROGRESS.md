@@ -1,6 +1,6 @@
 # Chapter 1 Unity Progress — S1 Village and Forest Path
 
-**2026-12-04 · R02 至 R04**　工作站核过七页字幕、玩法拾取与过场显隐，R04 的数字在 1080p 走通明暗两场景。首次 Q 回忆卸载后到解锁移动之间约 6 秒的 HUD 显示时机，留给负责人决定。[技术记录](STORY_CAPTIONS_AND_SHAMROCK_HUD_2026-12-04.md)。
+**2026-12-04 · R02 至 R04**　工作站核过七页字幕、玩法拾取与过场显隐，R04 的数字在 1080p 走通明暗两场景。首次 Q 回忆卸载后到解锁移动之间约 6 秒的 HUD 显示时机，记入历史观察。负责人已确认本轮效果，按当前表现收尾。[技术记录](STORY_CAPTIONS_AND_SHAMROCK_HUD_2026-12-04.md)。
 
 **2026-12-03 · 首次十字光回忆**　工作站核对两种分辨率、三种退场路径和白场末帧。实机揭白时有短暂垂手，FP03 提示偏淡，FP01 文本框有溢出标记。[工作站报告与原速录像](../ForDesignScreenShot/2026-12-03_for-iron-pulse-four-pages/README.md)。
 

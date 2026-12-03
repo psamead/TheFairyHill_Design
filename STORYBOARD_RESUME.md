@@ -1,6 +1,14 @@
 # 妖精丘陵：新对话接续入口
 
-**2026-12-04 · R04 工作站已回报**　森林 18 落入标记，入林 9 → 返场 9 → 拾取 10。等待负责人看两张原图。下列轮次条目保留当时状态。[R04 的村庄 1 与森林 18](ForDesignScreenShot/2026-12-04_for-shamrock-number-r04/README.md) · [制作记录与证据](TechnicalArt/STORY_CAPTIONS_AND_SHAMROCK_HUD_2026-12-04.md)。
+## 新对话从森林破障之后接续
+
+《妖精丘陵》是爱尔兰神话题材的手绘 2D 横版探索 demo。当前已走通主菜单、序章、黄昏村庄、入林三镜、森林探索、拾回家传铁十字，以及首次 Q 触发回忆和破障。七页字幕、幸运草 HUD 与三段工作站录像已归档，负责人已确认本轮收尾。
+
+接手先读仓库上层 AGENTS.md，再读本目录 [README](README.md)、[制作规则](AGENT_PROCESS_GUIDELINES.md)、[项目背景](CLAUDE_CONTEXT_2026-11-18.md) 和 [总交接](handoff.md)。用 [demo 实施计划](DEMO_IMPLEMENTATION_PLAN.md)、[第一章场景计划](TechnicalArt/CH1_SCENE_PLAN.md)、[故事设定](STORY_BIBLE.md) 对照 Unity 的场景和实际出口。下一候选是从消散的红墙走向 S2 古墓入口，跟随奥伊芯的脚印，查看三螺旋石，再接青光门洞。S2 属于设计计划；12 月 4 日查看 Unity 的 Assets/Scenes 时，最新可玩森林段为 Ch1_S1b_ForestPath，目录里尚无 S2 场景。先梳理已有素材和缺口，再向负责人提出最小可玩段落。
+
+设计端维护原画、负责人手修稿、试玩图解与任务。Unity 工作站实施并在 Play Mode 回传。保留用户手修版本；注明准备、接入、实机及负责人确认各自的依据。英语用于游戏内文字。派单时把目标、范围、验收与回报放在同一任务单。
+
+**2026-12-04 · R04 负责人已验收**　森林 18 落入标记，入林 9 → 返场 9 → 拾取 10。负责人确认沿用当前效果。下列轮次条目保留当时状态。[R04 的村庄 1 与森林 18](ForDesignScreenShot/2026-12-04_for-shamrock-number-r04/README.md) · [制作记录与证据](TechnicalArt/STORY_CAPTIONS_AND_SHAMROCK_HUD_2026-12-04.md)。
 
 **2026-12-04 · R03 实机已回报，字幕沿用深色字心与细金边**　幸运草计数数字的 R04 水平偏移和字号已接入并离线编译。[位置标注与试色结论](ForDesignScreenShot/2026-12-04_for-shamrock-number-r04/README.md) · [工作站试玩入口](CommandForAgentToInitialRun/2026-12-04_Shamrock_HUD_Number_R04_Unity.md)。
 
