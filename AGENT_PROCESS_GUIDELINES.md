@@ -78,7 +78,9 @@ Midjourney 日常生图和迭代优先在 Discord 的 Midjourney Bot 私聊进�
 
 给网络电脑 Codex 等 Agent 的任务单保留在本仓库 `CommandForAgentToInitialRun/`，由对方从共享目录直接读取，不再复制任务单进对方工程。这是负责人本日明确的工作方式。游戏素材仍按 `TechnicalArt/UNITY_AGENT_RULES.md` 复制，实际运行报告写在 Unity 工程 `Docs/`；任务可读、进程启动、运行结果和推送分别记录。
 
-### 图像合成工具选用（2026-11-17）
+### 图像合成工具选用（2026-12-04 更新）
+
+**Agent 优先使用 PhotoCraft CLI** 进行分层、合成、修图和导出。本机 CLI 位于 `C:\photocraft-0.5.0\photocraft-cli.exe`。仅当 PhotoCraft 未安装、无法运行或无法完成当前操作时，Agent 才改用 Photoshop 等合适工具。Photoshop 主要供制作人员手工绘画和精修，Agent 按 §5.2 交付可编辑的分层 PSD，方便人工接续。
 
 衣装一致性补充：用户在某动作新增的正式衣装花纹，应同步到其他当前姿势、基础角色身体及实际使用的游戏贴图；只取衣装补片，不把动作特有的披风形变、手臂或道具复制到基础角色。保留同原点、原画布与 alpha；旧用户源稿作为历史快照保留，新增可编辑修订源。工程贴图更新时保持原 `.meta`/GUID，复制成功与 Editor/Play Mode 验证分开报告。妮芙本例见 `TechArtAsset/Characters/Niamh/Motion_v8/appearance_front_ornament_v1/`。
 
@@ -86,7 +88,6 @@ Midjourney 日常生图和迭代优先在 Discord 的 Midjourney Bot 私聊进�
 
 
 
-- 优先选择能满足当前任务且调用难度较低的工具：可用时先评估 PhotoCraft CLI（本机路径 `C:\photocraft-0.5.0\photocraft-cli.exe`）；其功能不足或不可用时使用 Photoshop。若 Photoshop 调用更困难，先用可行且更易调用的工具。
 - 工具选择以实际能力和结果质量为准；保持源文件，另存版本，并检查动作连接、手部、道具遮挡与原衣装细节。不得因工具方便而把未完成或未核验的合成当作完成。
 
 ### 5.1 对待原作者的设计
@@ -95,6 +96,8 @@ Midjourney 日常生图和迭代优先在 Discord 的 Midjourney Bot 私聊进�
 - 对无法判断的问题（角色对应、命名、Boss）给出默认方案并列入「待确认问题」，而不是擅自定稿。
 - 改进必须能对应到《概念角色场景设计》的某条要求。
 ### 5.2 文件与版本
+
+- **PhotoCraft 分层稿双格式交付（2026-12-04，负责人确认）**：每次交付新建或修订的 PhotoCraft 分层母版时，在同一目录保存同名、同版本的 `.pcraft` 与可编辑分层 `.psd`。重开 PSD，核对画布尺寸、图层名称与顺序、可编辑内容及合成画面。已有手修稿按项目版本规则保留。
 
 - 文件夹约定：md（给 Agent）放根目录；Word / Excel（给人看）放 StoryDesign/；旧版本放 deprecated/。新版本另存新文件名（如 _v2、_故事v2），不覆盖旧文件。
 - 美术（2026-10-12 起）：美术相关给人看的 Word 放 TechnicalArt/，做好的游戏资产放 TechArtAsset/，美术交接看根目录 ART_HANDOFF.md。

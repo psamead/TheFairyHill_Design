@@ -107,3 +107,16 @@ ElevenLabs 的 Music 页面会把音效提示词当成整首歌（贵且不对�
 ## 开场五页配乐 v1 · 2026-11-24
 
 [有声预览与分镜时间](../STORYBOARD_RESUME.md) · [合成源](../TechArtAsset/Audio/Opening/_src/score_opening_v1.py)。参考 Lantern Keeper 的 Menu 与 Prologue 源程序，用加法合成竖琴、带气声的哨笛、开放五度低音与立体声混响，为 Fairy Hills 写新旋律。Python 与 NumPy 可重建 44.1 kHz 立体声 WAV，OGG 用 libvorbis Q6 转码；开场版本按 27.4 秒作一次播放。
+
+## 第二章　古墓入口与石廊配乐原曲
+
+负责人按画面选定两首 Gemini 下载原曲的场景用途。下表登记 v1 原始 MP3。循环版和试玩结果见下方 12 月 8 日记录。
+
+| 场景 | 归档原曲 | 下载原名 | 时长（秒） | SHA-256 |
+| --- | --- | --- | ---: | --- |
+| S2 古墓入口（丘陵外） | [S2_TombEntrance_Under_the_Cold_Canopy_v1.mp3](../MJ_ref/Music/Chapter_II/S2_TombEntrance_Under_the_Cold_Canopy_v1.mp3) | Under_the_Cold_Canopy.mp3 | 90.96 | F746930A23D3DAA5C1656100B69CC8FFCB49473928E24C8255BA51AF78F0FF5D |
+| S3 古墓石廊（入洞后） | [S3_TombCorridor_Threshold_of_the_Cairn_v1.mp3](../MJ_ref/Music/Chapter_II/S3_TombCorridor_Threshold_of_the_Cairn_v1.mp3) | Threshold_of_the_Cairn.mp3 | 90.78 | 63BF000681FEB468B509E4633EA064B63880E35941D5D29F71E840033AADC5A9 |
+
+## 2026-12-08　洞外探索与石廊回应
+
+[Gemini 准备词](../TechArtAsset/Audio/Chapter_II/S2_Threshold_Echo_Gemini_prompt_r01.txt)用近处竖琴和远处略早进入的弓弦泛音表现两界重叠。90 秒、约 64 BPM 和 D Dorian 是生成目标。生成后由负责人按画面定曲，再用 `tools/make_loop.py` 制作三秒等功率接缝。循环 WAV 与 OGG 位于 `TechArtAsset/Audio/Chapter_II/`。S2 的 73.85 秒 OGG 已跨过自然循环点，音量 0.30，单次机关提示音 0.46。S3 的 58.20 秒 OGG 已导入并试听首尾拼接，场景转接待石廊建成后核验。[工作站报告](../ForDesignScreenShot/2026-12-08_for-s2-r03-playtest/S2_Playtest_R03.md)

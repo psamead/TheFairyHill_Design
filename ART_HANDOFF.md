@@ -1,5 +1,7 @@
 <!-- 美术交接文件：给新对话（美术宣传 + 技术美术）、Codex 和日后追踪用。2026-10-12 由故事框架对话拆出。 -->
 
+**2026-12-08 · 古墓入口分层交接**　沿用 v13 的手绘刻石、七枚鞋印和门光，加长道路并补齐近草。设计母版 13 层，Unity 用 12 层，人物取常驻角色。源稿、切片和预留见[分层布局](TechArtAsset/Scenes/S2_TombEntrance/2026-12-07_road_stitch_preview/S2_parallax_r01/README.md)。[制作和实机记录](TechnicalArt/S2_TOMB_ENTRANCE_DEVELOPMENT_2026-12-08.md)。
+
 **2026-12-03 · 铁十字回忆美术交接**　FP01 v4、FP02 v2、FP03 胸前光 v2 和 FP04 森林破障 v1 已接入。九张运行时图片包含四张底图、两套星芒与断弧，以及一张共用光环。[原件与历史版本](MJ_ref/Slideshow/Iron_Pulse_Memory_v1/README.md) · [制作与试玩图解](TechnicalArt/铁十字回忆四镜_制作与试玩图解_2026-12-03.docx) · [镜序、来源与工作站结论](TechnicalArt/IRON_PULSE_FOUR_PAGES_2026-12-03.md)。
 
 **2026-12-02 · 森林入口三镜已完成**　村门进入后在独立 Scene 播放林口、小径与树后披肩，随后淡回森林。负责人已确认本轮完成。 [人读验收图解](TechnicalArt/森林入口三镜_设计与试玩验收_2026-12-02.docx) · [实机归档](ForDesignScreenShot/2026-12-02_for-forest-entry-accepted/README.md) · [幻灯片制作规则](TechnicalArt/SLIDESHOW_PRODUCTION_RULES.md)。

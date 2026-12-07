@@ -1,5 +1,13 @@
 # Agent 任务单索引与写法
 
+**2026-12-08 · 负责人已派发，待工作站回报**　[S2 试玩 R04 接地、坡面走跑与交互提示](2026-12-08_S2_Playtest_R04_Ground_Slope_UI_Unity.md)。负责人三项反馈与十一张对照图已齐。
+
+**2026-12-07 · 工作站已回报**　[S2 试玩 R03 视差、机关与配乐](2026-12-07_S2_Playtest_R03_Parallax_Audio_Unity.md)。实机回报见 Unity 工程 `Docs/S2_Playtest_R03.md`，本轮返修接 R04。
+
+**2026-12-06 · 反馈汇总中**　[S2 试玩返修 R02](2026-12-06_S2_Playtest_R02_Unity.md)。森林右版边自动淡入第二章。
+
+**2026-12-05 · 预览通过，分层素材已备，工作站可接单**　[第二章 S2 首段试玩](2026-12-05_Chapter_II_S2_First_Playable_Unity.md)。
+
 **2026-12-04 · 实机已回报**　[幸运草计数数字 R04](2026-12-04_Shamrock_HUD_Number_R04_Unity.md)。村庄 1、森林 18 和入林显隐均已核对。[R04 实测](../ForDesignScreenShot/2026-12-04_for-shamrock-number-r04/Workstation_review.md)。负责人已确认本轮通过。
 
 **2026-12-04 · R03 已回报**　[字幕与幸运草玩法计数器](2026-12-04_Story_Captions_R03_and_Shamrock_HUD_Unity.md)已完成工作站两条路线的实机检查，负责人选定三镜沿用深色字心和细金边。

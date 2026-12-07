@@ -163,3 +163,10 @@ OP03 已用 U1 高清前景与确认的圆云、色块远山合成[无人物背�
 原下载名与散列见同目录 generation_manifest.json。游戏使用像素不变的副本 `TechArtAsset/Storyboards/Opening_v1/placeholder/OP01_friends_dusk_placeholder_v1.png`。人物偏 Q、轮廓较重、妮芙眼色需校正；OP02/OP03 无专门图片。
 
 变更：2026-11-14 晚间重命名并归档两个用户下载文件，建立占位授权与生成失败记录。Word 当前资产补充、Prompt 与经验索引收在 `TechnicalArt/妖精丘陵_开场故事画与章节过渡交接_v2.docx` 第 2、3、5 页，作为旧概念说明附录 B 与 Prompt 集第 7 章的本轮补充；旧文档保留原件。
+
+## 2026-12-07　古墓入口路边草灌与前景大草
+
+- [S2_L3_verge_MJ_r01_U2_upscale_v1.png](../TechArtAsset/Scenes/S2_TombEntrance/2026-12-07_road_stitch_preview/S2_L3_verge_MJ_r01_U2_upscale_v1.png)，3808 × 1280 放大原图。
+- [S2_L4_foregrass_MJ_r01_U3_upscale_v1.png](../TechArtAsset/Scenes/S2_TombEntrance/2026-12-07_road_stitch_preview/S2_L4_foregrass_MJ_r01_U3_upscale_v1.png)，3808 × 1280 放大原图。
+
+本轮从 MJ_ref 移入场景目录，各切出三丛透明素材，加入离线静帧。[原名与散列](../TechArtAsset/Scenes/S2_TombEntrance/2026-12-07_road_stitch_preview/README.md) · [附录 B 与 Prompt 集第 7 章](../TechArtAsset/Scenes/S2_TombEntrance/2026-12-07_road_stitch_preview/S2_vegetation_asset_index_r01.docx)。

@@ -1,5 +1,17 @@
 # 妖精丘陵：新对话接续入口
 
+## 2026-12-08　从 S2 R04 试玩回报接续
+
+R03 两条路线已走通临时结尾，洞外曲已在场景循环，石廊曲待后续场景。负责人已派发 R04，下一步读工作站报告和原速 Game View 录像。[制作和实机记录](TechnicalArt/S2_TOMB_ENTRANCE_DEVELOPMENT_2026-12-08.md) · [R04 执行单](CommandForAgentToInitialRun/2026-12-08_S2_Playtest_R04_Ground_Slope_UI_Unity.md)。
+
+## 2026-12-05　古墓入口 v13 工作站接入
+
+v6 三螺旋石已获负责人确认；负责人选定更新的 v7_m 手绘鞋印，已整理为 v10，作为古墓入口后续设计基准。负责人选定 v11_m 手修门洞青光，整理为 v12 场景母版；v13 的 U2 远山横移预览已确认，九张场景 Sprite PNG 与章封已放进工作站工程，待搭景与 Play Mode 回报。[局部与分层稿](TechArtAsset/Scenes/S2_TombEntrance/2026-12-04_chapter2_opening/README.md)。
+
+## 2026-12-04　第二章章封与古墓入口
+
+负责人已定第一章在入墓前完结，第二章从 S2 到 Demo 结尾。设计端已制作英文占位章封与古墓外景首轮 Discord 准备词，待看样和 MJ 回图。[PhotoCraft 母版、占位图、参考分工与原词](TechArtAsset/Scenes/S2_TombEntrance/2026-12-04_chapter2_opening/README.md)。下方为进入第二章制作之前的接手记录。
+
 ## 新对话从森林破障之后接续
 
 《妖精丘陵》是爱尔兰神话题材的手绘 2D 横版探索 demo。当前已走通主菜单、序章、黄昏村庄、入林三镜、森林探索、拾回家传铁十字，以及首次 Q 触发回忆和破障。七页字幕、幸运草 HUD 与三段工作站录像已归档，负责人已确认本轮收尾。

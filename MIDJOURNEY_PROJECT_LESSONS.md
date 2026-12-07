@@ -1,5 +1,13 @@
 # Midjourney prompting — lessons from Lantern Keeper and Fairy Hills
 
+## 2026-12-08　沿可走路面组织宽幅素材
+
+**先画空间关系。** 入场平路写到横穿画面的高度和右侧出画时的坡度。独立地表另用 5:1 严格侧视，只画窄土层，留净色背景供裁切。入场 U2、坡顶 U3 分担两个镜位，U1 土层负责与灰盒碰撞对齐。[入场准备词](TechArtAsset/Scenes/S2_TombEntrance/2026-12-04_chapter2_opening/S2_entry_flat_extension_r01_discord.txt) · [路面准备词](TechArtAsset/Scenes/S2_TombEntrance/2026-12-06_road_surface/S2_L3_RoadSurface_r01_discord.txt)
+
+**按切片写植被。** 路边草灌准备词使用 “Each patch sits on the same baseline, fully visible with generous empty space between patches.” 大草用高低不同的顺风轮廓。两组 Discord 回图记录同一风格参考和 `--sw 160`。放大选定的路沿 U2 和前草 U3 各切三丛，在场景中调疏密，保留原图及回执。[路沿完整准备词](TechArtAsset/Scenes/S2_TombEntrance/2026-12-07_road_stitch_preview/S2_L3_verge_r01_discord.txt) · [大草完整准备词](TechArtAsset/Scenes/S2_TombEntrance/2026-12-07_road_stitch_preview/S2_L4_foregrass_r01_discord.txt) · [选图及来源](TechArtAsset/Scenes/S2_TombEntrance/2026-12-07_road_stitch_preview/README.md)
+
+**远树的尺度与笔法分别指定。** 树群图供轮廓、间距与远近，局部坡面供灰绿色与平涂收锋。单色剪影试图出现细碎叶缘，后续宽笔试图又出现粉色横带。R04 准备词将对象写成低矮林群、色相限定淡灰绿。最终山脊按负责人给的竖笔小样手工概括，另设山脚低树篱。[远树 R04 准备词](TechArtAsset/Scenes/S2_TombEntrance/2026-12-07_road_stitch_preview/S2_L2_treeline_r04_discord.txt) · [设计和实机去向](TechnicalArt/S2_TOMB_ENTRANCE_DEVELOPMENT_2026-12-08.md)
+
 ## 2026-12-04　把试玩标注写成可核对的修改说明
 
 这一轮比较的是字幕材质与位置，使用原画和离线排版，没有提交新的 MJ 生成词。写视觉任务时先标明哪张图提供位置、哪张提供字色、哪一版提供底图。托付页以两人的头发和下方的手为边界；破障页用十字光柱作为分句参照。要求试色时固定字号、断行与位置，一次改字心和边缘的配色关系。记录负责人最后选择哪一版。
