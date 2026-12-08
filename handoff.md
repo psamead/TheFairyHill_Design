@@ -1,5 +1,9 @@
 # HANDOFF — 《妖精丘陵 The Fairy Hills》
 
+## 2026-12-09　村庄与古墓入口已试玩
+
+[村庄与古墓入口试玩收尾](TechnicalArt/S2_VILLAGE_PLAYTEST_CLOSEOUT_2026-12-09.md)记录 R04–R08、村庄验收及其证据。给下一位设计 Agent 的第一件事是起草 S3 石廊开场，标出发簪叙事与旧大纲的待核对点；S2 目前的终点为门槛预览结尾。详见[最新接续条目](STORYBOARD_RESUME.md)。
+
 **2026-12-08 · S2 已进入实机返修**　R03 已回传。负责人已把 [R04 执行单](CommandForAgentToInitialRun/2026-12-08_S2_Playtest_R04_Ground_Slope_UI_Unity.md) 发给 Unity 工作站。接手先看 [制作和实机记录](TechnicalArt/S2_TOMB_ENTRANCE_DEVELOPMENT_2026-12-08.md)，收到原速录像、报告和五张截图后，按三处靴底、上下坡主动跳和两种提示的位置逐项复核。
 
 **2026-12-04 · 本轮验收与下一段交接**　工作站已回传 R04 的亮村庄个位数、暗森林双位数和过场读数。设计端已归档三轮证据。负责人已确认当前效果。接下来先核对森林红墙消散后的可行走路线，再讨论 S2 古墓入口的第一段交互。[R04 的村庄 1 与森林 18](ForDesignScreenShot/2026-12-04_for-shamrock-number-r04/README.md) · [制作记录与证据](TechnicalArt/STORY_CAPTIONS_AND_SHAMROCK_HUD_2026-12-04.md)。

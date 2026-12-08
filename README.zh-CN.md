@@ -1,5 +1,7 @@
 # 妖精丘陵 The Fairy Hills · 设计仓库
 
+**2026-12-09 试玩收尾。** 村庄底部提示已由负责人试玩确认。古墓入口的调查、笔记与三叶草可在六段实机录像中复查。[村庄与古墓入口试玩收尾](TechnicalArt/S2_VILLAGE_PLAYTEST_CLOSEOUT_2026-12-09.md)　[新对话入口](STORYBOARD_RESUME.md)。
+
 **2026-12-08 · 第二章古墓入口**　森林至古墓门槛已在 Unity 走通。R04 已派发，待复核靴底、坡面走跑及刻石提示。[人读图解](TechnicalArt/古墓入口_分层制作与试玩图解_2026-12-08.docx) · [制作和实机记录](TechnicalArt/S2_TOMB_ENTRANCE_DEVELOPMENT_2026-12-08.md)。
 
 **2026-12-04 · 七页字幕与幸运草计数器**　七页字幕已完成工作站复核；负责人选定托付、胸前发光与森林破障三镜沿用深色字心、细金边。幸运草数字 R04 已在村庄与森林实测，负责人已确认数字的位置与大小，本轮收尾。 [三页试玩图解](TechnicalArt/七页故事字幕与幸运草计数器_试玩图解_2026-12-04.docx) · [制作记录与证据](TechnicalArt/STORY_CAPTIONS_AND_SHAMROCK_HUD_2026-12-04.md)。

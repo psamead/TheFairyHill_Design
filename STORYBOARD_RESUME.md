@@ -1,5 +1,27 @@
 # 妖精丘陵：新对话接续入口
 
+## 2026-12-09　村庄提示已验收，新对话接 S3 石廊
+
+先读[村庄与古墓入口试玩收尾](TechnicalArt/S2_VILLAGE_PLAYTEST_CLOSEOUT_2026-12-09.md)和[实机证据索引](ForDesignScreenShot/2026-12-09_playtest_closeout/README.md)。S2 的调查顺序、Note 图文、错键反馈、鞋印金光、坡面走跑和三叶草均已实装；村庄底部说明已回传，负责人已试玩确认。工作站本批任务已收尾。
+
+下一步建议在设计端起草 S3 从门槛到第一个可交互点的流程。先核对 DEMO_IMPLEMENTATION_PLAN.md §4、STORY_BIBLE.md 及森林已发生的 Iron Pulse 演出，标出待定的发簪线索。沿用洞内配乐和既有笔记、余额。首稿交负责人审阅后，再按项目规则拆工作站任务。
+
+## 2026-12-09　古墓入口三叶草已试玩，接村庄底部说明
+
+R08 实机从森林带入 4 枚，至刻石前累计到 8 枚。负责人试玩反馈没什么问题。下一项按[第一章村庄工作站任务](CommandForAgentToInitialRun/2026-12-09_Ch1_Village_Bottom_Hints_Unity.md)，将木门等底部说明统一到图 17 的高度。
+
+## 2026-12-09　古墓入口三叶草接续
+
+R07 的图文笔记和鞋印金光已回传，负责人反馈本版基本没问题。[R08 工作站任务](CommandForAgentToInitialRun/2026-12-09_S2_Playtest_R08_Shamrocks_Unity.md)从前两关沿用拾取表现与总数；首版在刻石前的路上试放四枚。计数作为后续购买装备、魔法的余额。待 Unity 实机回报。
+
+## 2026-12-09　S2 R06 实机回报后的两项返修
+
+工作站已回传站姿调查、Note 文字版和两处金框的实机证据。图文线索预览与鞋印闪金光约 1 秒后再俯身的时序已整理成 [R07 工作站执行单](CommandForAgentToInitialRun/2026-12-09_S2_Playtest_R07_Note_Images_Track_Glow_Unity.md)，待工作站接单。
+
+## 2026-12-09　从 S2 R05 实机与 R06 反馈接续
+
+R05 工作站报告确认先查石纹、再查脚印才能过门进入临时结尾。负责人要求女孩站着俯身看脚印，挎包增加 Note 记录两条调查，并补齐 Relics 和 Settings 的金色编结边框。[R06 工作站执行单](CommandForAgentToInitialRun/2026-12-09_S2_Playtest_R06_Satchel_Note_Unity.md)已备，待工作站执行和回传实机。
+
 ## 2026-12-08　从 S2 R04 试玩回报接续
 
 R03 两条路线已走通临时结尾，洞外曲已在场景循环，石廊曲待后续场景。负责人已派发 R04，下一步读工作站报告和原速 Game View 录像。[制作和实机记录](TechnicalArt/S2_TOMB_ENTRANCE_DEVELOPMENT_2026-12-08.md) · [R04 执行单](CommandForAgentToInitialRun/2026-12-08_S2_Playtest_R04_Ground_Slope_UI_Unity.md)。

@@ -1,6 +1,16 @@
 # Agent 任务单索引与写法
 
-**2026-12-08 · 负责人已派发，待工作站回报**　[S2 试玩 R04 接地、坡面走跑与交互提示](2026-12-08_S2_Playtest_R04_Ground_Slope_UI_Unity.md)。负责人三项反馈与十一张对照图已齐。
+**2026-12-09 · 工作站已回报，负责人已试玩确认**　[第一章村庄底部说明统一高度](2026-12-09_Ch1_Village_Bottom_Hints_Unity.md)。两种分辨率下门前、门后提示框的中心高度差均为 0 px。[回传与复查](../TechnicalArt/S2_VILLAGE_PLAYTEST_CLOSEOUT_2026-12-09.md)。
+
+**2026-12-09 · 工作站已回报**　[S2 试玩 R08 古墓入口的三叶草与跨关累计](2026-12-09_S2_Playtest_R08_Shamrocks_Unity.md)。负责人已试玩，反馈本轮没什么问题。
+
+**2026-12-09 · 工作站已回报**　[S2 试玩 R07 线索图文与鞋印金光](2026-12-09_S2_Playtest_R07_Note_Images_Track_Glow_Unity.md)。负责人反馈这版基本没问题，接续 R08 三叶草收集。
+
+**2026-12-09 · 工作站已回报**　[S2 试玩 R06 查看脚印、挎包 Note 与编结边框](2026-12-09_S2_Playtest_R06_Satchel_Note_Unity.md)。实机报告在工程 `Docs/S2_Playtest_R06.md`，本轮反馈接 R07。
+
+**2026-12-08 · 工作站已回报**　[S2 试玩 R05 调查顺序、墓门与提示框](2026-12-08_S2_Playtest_R05_Clues_HUD_Unity.md)。实机报告在工程 `Docs/S2_Playtest_R05.md`。本轮负责人反馈接 R06。
+
+**2026-12-08 · 工作站已回报**　[S2 试玩 R04 接地、坡面走跑与交互提示](2026-12-08_S2_Playtest_R04_Ground_Slope_UI_Unity.md)。实机报告在 Unity 工程 `Docs/S2_Playtest_R04.md`，后续反馈归入 R05。
 
 **2026-12-07 · 工作站已回报**　[S2 试玩 R03 视差、机关与配乐](2026-12-07_S2_Playtest_R03_Parallax_Audio_Unity.md)。实机回报见 Unity 工程 `Docs/S2_Playtest_R03.md`，本轮返修接 R04。
 

@@ -38,6 +38,10 @@
 
 # ART_HANDOFF：《The Fairy Hills》美术宣传 + 技术美术交接
 
+## 2026-12-09　古墓入口试玩版资源
+
+可按[开发记录](TechnicalArt/S2_VILLAGE_PLAYTEST_CLOSEOUT_2026-12-09.md)对照实机。路侧遮挡用局部草簇修正，Note 用场景原画裁图，资源在 [Note_R01](TechArtAsset/UI/Satchel/Note_R01)；编结边框源文件在 [Frame/R06](TechArtAsset/UI/Frame/R06)。[第二章音频](TechArtAsset/Audio/Chapter_II)分别保留洞外与石廊循环。
+
 ## 0. 怎么用这份文件
 
 - 这是**美术对话项**的起点。故事框架对话项已完成，故事与玩法以 `STORY_BIBLE.md`（v2.2）和 `handoff.md` 为准；美术工作以本文件为准。

@@ -1,5 +1,15 @@
 # 妖精丘陵 · 背包系统（妮芙的小挎包）设计 v1（2026-10-26）
 
+**2026-12-09 实装进度。** R07 已接入下文的 Note 图文和调查时序；R08 已验证同一次冒险的三叶草余额跨关与按拾取点去重，后续交易系统仍待设计。[村庄与古墓入口试玩收尾](TechnicalArt/S2_VILLAGE_PLAYTEST_CLOSEOUT_2026-12-09.md)。
+
+## 2026-12-09　Note 记录古墓入口线索
+
+**脚印调查时序（R06 后反馈，待接入）**　已读石纹、鞋印显现后，玩家在鞋印旁按 E，先显示调查文字 “Small shoeprints lead inside.”。妮芙保持站姿，[图 16 圈出的地面鞋印](ForDesignScreenShot/16.PNG)沿印迹轮廓闪烁金光约 1 秒。金光收住后，妮芙才从腰部前俯、低头看鞋印，然后直起身。调查结束时，Note 追加鞋印图文，墓门按两项调查的完成状态开放。
+
+R06 的文字版已由工作站回传，见 Unity 工程 `Docs/S2_Playtest_R06.md`。负责人随后要求逐条配图。设计端用 PhotoCraft 在该版实机画面上完成[图文排版预览](TechArtAsset/UI/Satchel/Note_R01/S2_Satchel_Note_R01_panel.png)，待工作站接入。两行左侧依次为[石面三旋纹](TechArtAsset/UI/Satchel/Note_R01/S2_Note_Stone.png)和[地上的鞋印](TechArtAsset/UI/Satchel/Note_R01/S2_Note_Shoeprints.png)，均裁自 S2 洞外 v13 正式合成图。每张图沿用绿色内衬外框的 `UI_frame_thin.png` 九宫格细金线和角饰，右侧放对应英文，按图片中线垂直居中。每次调查完成后显示该行的图片、边框及文字。未发现任何线索时沿用 R06 空页。游戏内文字仍由现有调查状态和英文文案驱动。
+
+在 Memories 与 Niamh 之间增加 Note。妮芙按 E 查看石纹后记下三旋纹，完成脚印调查后追加鞋印通向墓内的观察。重复查看同一线索只保留一条。墓门按这两项调查的完成情况开放，翻阅笔记由玩家自行决定。此为负责人确认的设计，待 [R06 工作站试玩](CommandForAgentToInitialRun/2026-12-09_S2_Playtest_R06_Satchel_Note_Unity.md)。
+
 ## 2026-11-28　拾取、开包与红墙教学（现行）
 
 **后续工作站回报**　前段隐藏并禁用 G，拾取后 G 开包并暂停。进入红墙前教学区才解锁 Q。褐皮 U3 与绿布 U4 已接入并核对两种分辨率，最终纹理对比仍待负责人确认。[实录、截图与验证范围](ForDesignScreenShot/2026-11-28_for-village-jump-and-forest-hud/README.md#工作站回报)
