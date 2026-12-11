@@ -1,5 +1,17 @@
 # MJ_ref 图片资产清单（ASSETS）
 
+**2026-12-12 · S3 石廊前景手修 v7**　采用负责人修过的墨线和两块新增石片。[当前带字画面](Slideshow/S3_Threshold_v1/S3_02_corridor_caption_review_r05.png) · [源稿与分层](Slideshow/S3_Threshold_v1/README.md) · [附录 B 与 Prompt 第 7 章补页 r04](Slideshow/S3_Threshold_v1/S3_threshold_asset_index_r04.docx)。
+
+**2026-12-11 · S3 洞内前景石**　[近景石 U4，7616 × 2560](Slideshow/S3_Threshold_v1/S3_02_foreground_slate_U4_download_v1.png) 的长扁石、双层叠石已分别合入 [v6 审阅图](Slideshow/S3_Threshold_v1/S3_02_corridor_caption_review_r04.png)。[附录 B 与 Prompt 第 7 章补页 r03](Slideshow/S3_Threshold_v1/S3_threshold_asset_index_r03.docx)
+
+**2026-12-11 · S3 石廊放大件与女孩迈步**　U3 背景放大原图 5824 × 3264 已归档，搭配人物四格左上 U1 试摆。门外 v3 人物和光效已获确认，v4 按蓝线试排字幕。[源图、回图与合成](Slideshow/S3_Threshold_v1/README.md) · [附录 B 与 Prompt 第 7 章补页 r02](Slideshow/S3_Threshold_v1/S3_threshold_asset_index_r02.docx)
+
+**2026-12-11 · S3 入墓两镜**　妮芙背影 U2 单图已归档并合成门外镜；石廊 R02 四格和负责人洞内人物姿态草图用于第二镜分层试排。[素材与原名对照](Slideshow/S3_Threshold_v1/README.md) · [附录 B 与 Prompt 第 7 章补页](Slideshow/S3_Threshold_v1/S3_threshold_asset_index_r01.docx)
+
+**2026-12-10 · 妮芙离林跑姿**　R02 U2 放大单图 1856 × 2464 已归档，透明人物换入两镜样片 v7。两份负责人 Paint.NET 原稿按镜一林边、镜二墓门归档。[原下载名、散列、草图与合成](Slideshow/S2_Tomb_Approach_v1/README.md)
+
+**2026-12-10 · 林边与墓口**　两镜首版 1456 × 816 与放大原图 2912 × 1632 分别归档。林边 U3 已配妮芙侧身分层，墓口 U2 已裁框，另有背面参考裁图供试跑姿。[原下载名、散列与合成](Slideshow/S2_Tomb_Approach_v1/README.md) · [附录 B 与 Prompt 第 7 章补页](Slideshow/S2_Tomb_Approach_v1/S2_Tomb_Approach_asset_index_r01.docx) · [画风经验](../MIDJOURNEY_PROJECT_LESSONS.md)。
+
 **首次铁十字光四镜**　[选定底图、可编辑原稿、手绘透明层与各轮提示词](Slideshow/Iron_Pulse_Memory_v1/README.md)。
 
 **2026-12-02 · 入林三镜已完成**　选定林口 r03 U3、林内 r01 U1（交付裁框）与奥伊芯树后披肩手修 v2。[来源、选图及分层](Slideshow/Forest_Entry_v1/README.md) · [三张无字运行图](../TechnicalArt/unity_drop/2026-12-01_Forest_Entry_v6/Assets/_Project/Art/Storyboards/Forest_Entry) · [实机归档](../ForDesignScreenShot/2026-12-02_for-forest-entry-accepted/README.md)。

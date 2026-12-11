@@ -1,5 +1,7 @@
 # The Fairy Hills · Design Repository
 
+**2026-12-12 · S3 入墓两镜**　工作站已验证三条 Play Mode 路线，待负责人看片和试听。[人读图解](TechnicalArt/S3_入墓两镜_设计制作与实机_2026-12-12.docx) · [开发记录](TechnicalArt/S3_THRESHOLD_STORY_DEVELOPMENT_2026-12-12.md) · [实机回报](ForDesignScreenShot/2026-12-12_for-s3-threshold-story-r01/README.md)
+
 **2026-12-09 playtest closeout.** The owner tested and accepted the Village bottom-hint revision. The tomb entrance now includes ordered clue inspection, illustrated satchel notes and four collectible shamrocks. [Development record](TechnicalArt/S2_VILLAGE_PLAYTEST_CLOSEOUT_2026-12-09.md) · [Next-chat entry](STORYBOARD_RESUME.md).
 
 **2026-12-08 · 第二章古墓入口**　森林至古墓门槛已在 Unity 走通。R04 已派发，待复核靴底、坡面走跑及刻石提示。[人读图解](TechnicalArt/古墓入口_分层制作与试玩图解_2026-12-08.docx) · [制作和实机记录](TechnicalArt/S2_TOMB_ENTRANCE_DEVELOPMENT_2026-12-08.md)。

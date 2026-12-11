@@ -88,6 +88,39 @@ hand-painted storybook illustration, soft watercolor and gouache texture, gentle
 - **关键帧 prompt**：`inside an ancient stone passage tomb, a long horizontal corridor of huge rough stone blocks, teal-green magical flames burning in iron torch holders on the walls, a dark pit in the stone floor, a simple childlike chalk drawing of two little girls holding hands on one wall, earthy brown and teal palette, deep shadows, warm-cool contrast,` + 通用风格句
 - **字门与石牌**：欧甘字母 MJ 画不对，门和石牌只画空白刻槽；字母用 Unity 贴图叠上（ART_HANDOFF §4）。
 
+#### S3 开场审阅稿 2026-12-09
+
+**状态：设计提案，待负责人审阅。** 基于设计仓 `main` `4fbf37e`，本段从 S2 跨过门槛开始，到 S3 第一次调查完成、交回操作为止。下方坐标沿用 S3 灰盒局部坐标，时长为排演初值。
+
+**已确认的来路。** 负责人已试玩确认村庄提示与古墓入口相关修订。S2 必须先按 E 调查三旋纹、再调查鞋印，两条图文 Note 各自写入后方可过门。妮芙带着已经拾回的铁十字、这两条 Note 和同次冒险累计的实际三叶草余额进入 S3。当前可玩路线止于门槛后的临时结尾。第二章已在 S2 入场时开始，S2→S3 是同章换景。[试玩收尾](S2_VILLAGE_PLAYTEST_CLOSEOUT_2026-12-09.md) · [当前分章依据](../TechArtAsset/Scenes/S2_TombEntrance/2026-12-04_chapter2_opening/README.md)
+
+**既有石廊设计。** 灰盒长 48u，顶高 5u，入口段石板地面平坦。x≈1 标记入口关闭与受惊，x≈4 是首支墙上妖火，x≈6 是低处发卡（下文暂称发簪），x≈12 才是双人涂鸦，x≈20.6 通向浮石显形段。沿用土褐巨石、青绿妖火和暗处的拱形剪影。v1 灰盒在 x≈3 另有一颗三叶草光点，首段是否启用见下方提案。音频已有导入并试听文件接缝的 58.20 秒洞内循环，实际进洞与场景循环待验证。[灰盒图](../TechArtAsset/Scenes/S3_TombCorridor/S3_TombCorridor_graybox_v1.png) · [布局 JSON](../TechArtAsset/Scenes/S3_TombCorridor/S3_TombCorridor_layout_v1.json) · [S03 原作者参考](../MJ_ref/AUTHOR_L7_66/S03_TOMB_CORRIDOR_REF.png) · [音频记录](AUDIO_PIPELINE.md#2026-12-08洞外探索与石廊回应)
+
+**森林已经交代的事。** 妮芙曾请奥伊芯保管家传铁十字。她在森林拾回挂绳已断的十字，首次有效 Q 触发托付、断绳、胸前发光和森林破障四页，返场后实际出射、清除红荆棘并恢复控制。上方旧规格和 Demo 场景流程写的「第一次发光」与此冲突。提案把发簪用于确认奥伊芯来到墓内，石廊后段的浮石显形再呈现十字架在此处的用途。浮石的 Iron Pulse 与后续主动切换现实、幻象的想象之眼仍是两项能力。[故事 v2.2](../STORY_BIBLE.md) · [森林四页与返场记录](IRON_PULSE_FOUR_PAGES_2026-12-03.md) · [Demo 场景与系统规格](../DEMO_IMPLEMENTATION_PLAN.md#4-系统规格demo-简化版数值为初值可调)
+
+**建议的开场走法**
+
+**12 月 11 日两镜排演更新。** 触发入墓后拟在独立故事 Scene 先看门外背影和门洞绿光，再切到墓内，见妮芙刚迈进来，胸口朝镜头、脸呈三分之四角度望向画面右边。第二镜可停在一段短石廊，再衔接下方实时石门与恢复操作。现以 MJ 四格左下 U3 平涂作底，近石勾线独立叠放在下方两角。[原图、草图、前景试排与准备词](../MJ_ref/Slideshow/S3_Threshold_v1/README.md)。此版仍待负责人看片。
+
+**2026-12-11 · 负责人补充的入门过场。** 玩家在 S2 完成两项调查并触发进门后，先从墓外看妮芙背对镜头站在门前，门洞深处的绿光闪动，然后才揭开下面第 1 步的可操作石廊。独立过场 Scene 承接此镜，再进入 S3 关卡。采用[负责人手修的无字墓口底图](../MJ_ref/Slideshow/S2_Tomb_Approach_v1/S2_Tomb_Approach_02_v6_stone_owner_retouch_v3.png)，按[本轮标注](../MJ_ref/Slideshow/S3_Threshold_v1/S3_01_owner_blocking.png)放女孩。黄线给人物占位，双靴落在路上，三旋纹留在头顶上方，门洞留在她右前方。配字另审。动效提案：固定机位，门洞底部现有青绿光局部缓缓亮起、收暗一次，亮度收低时切内景；石框与坡面维持暮色。森林已发生的 Iron Pulse 独立于这次环境光变化。
+
+先用[人物 Discord 准备词](../MJ_ref/Slideshow/S3_Threshold_v1/S3_01_Niamh_back_standing_r01_discord.txt)按四视图最右背影制作静立人物层，回图核对发扣、披风和双脚。
+
+**石廊首屏美术反馈。** 负责人觉得 S03 的齐整石墙、成对火杯和整列刻纹容易让人联想到《波斯王子》式地宫。按此方向重写了[石廊首屏 R02 准备词](../MJ_ref/Slideshow/S3_Threshold_v1/S3_corridor_first_view_r02_discord.txt)。试画时从墓丘外的低门楣向里延伸，用高低不齐的立石托住宽盖石，小石楔填缝。借用 S03 的青绿火色和浅刻痕：一处小火照亮潮湿石唇，另一块石面只留风化的半圈旋纹。左侧供妮芙落脚，向右到 x≈6 的地面给调查物留位。Discord 只挂前两镜沿用的水粉风格参考。[R01 准备词](../MJ_ref/Slideshow/S3_Threshold_v1/S3_corridor_first_view_r01_discord.txt)留档；R02 待提交、回图选样。
+
+1. **跨过门槛。** 镜头保持向右的行进方向。门洞暗部接约 0.3–0.5 秒短遮画，画面揭开时妮芙已站在洞内 x≈2、y=0 的平石上，面朝右，双脚着地，门槛在她左后方。沿用现有角色比例和正交侧视尺度（16:9 参考 19.2 × 10.8u）。首屏同时容下门框、妮芙和首支妖火，镜头在揭幕前落稳。左边留一线来自洞外的暮光，右边青绿火照亮一段可走的石板和矮墙，顶部巨石收进暗部。前景石影避开靴底和发簪位置。更深处的涂鸦在第一眼只留为低对比墙面，等靠近再看清。[门槛画面参照](../ForDesignScreenShot/2026-12-08_for-s2-r03-playtest/References/S2_Playtest_R03/08_Threshold.png) · [画幅与人物比例](SCENE_SCALE_SPEC.md#1-基本单位)
+2. **门落下，交回操作。** 在同一个实时镜头里，左后的石门落槽，门缝光随之收尽。以一声短促石擦接沉闷落石声，妮芙站稳回头，约 0.5 秒后望向右方。揭幕与回头都结束、石门已落定时，恢复正常镜头跟随、HUD 和移动、跳跃、互动、挎包。玩家停着就保持站姿，持续按着方向可以接着走或跑。过门期间的跳跃和 E／Q／G 不排入恢复后的操作。门的演出随本次进场触发一次，解锁也不等混响尾音。建议用门缝收光和转头交代方向，镜头保持同一倍率。[实时关门原提议](CHAPTER_TRANSITIONS_AND_SURFACE_AUDIO_v1.md#一-过渡节奏) · [回头受惊动作规格](NIAMH_ANIM_LIST_DEMO.md)
+3. **由洞外换到洞内。** 跨门槛时让《Under the Cold Canopy》和外部风声随遮画退下。揭开石廊时让低量洞内底声先接上，石门落槽声作为听觉转折。落槽后让《Threshold of the Cairn》从循环起点约 0.8–1.2 秒渐入，音量以还能听清石板脚步和调查反馈为准。恢复操作和进出挎包都沿用正在播放的洞内曲进度。此处的交接淡化与 OGG 内已经做好的循环接缝各自试听。[循环 OGG](../TechArtAsset/Audio/Chapter_II/S3_TombCorridor_BGM_v1_loop.ogg) · [导入与文件接缝试听](../ForDesignScreenShot/2026-12-08_for-s2-r03-playtest/S2_Playtest_R03.md#music-and-sound)
+4. **玩家自己走到 x≈6，按 E 调查。** 首支火把把视线带到右侧墙脚，发簪只露一点能辨认形状的侧光。建议暂缓灰盒 x≈3 的自动收集点，三叶草 HUD 先显示过门时的原余额。靠近发簪才出现现有样式的金框提示 `Press E to examine the hairpin.`，离开范围收回。按 E 后短俯身查看并拾起，沿用实时侧视，用一行 `Oisín’s hairpin. She came through here.` 交代认出朋友的随身物。直起后交回操作，并在 Note 追加一次发簪线索供 G 回看；若采用图文条目，沿用左图右文，图取自后续正式道具或场景。建议首稿让玩家可先走过、稍后回来查，首个互动节拍保持在「认出朋友进来了」。[S2 图文与提示基准](S2_VILLAGE_PLAYTEST_CLOSEOUT_2026-12-09.md) · [拾取动作规格](NIAMH_ANIM_LIST_DEMO.md)
+
+**请负责人决定**
+
+1. x≈6 是否继续用奥伊芯的发簪？如果保留，请定发簪或发卡的造型、妮芙一眼认出的细节，以及调查后是否拾起并追加 Note。首稿建议用可辨认的私人物件，并允许稍后补查。
+2. 发簪当下是否需要原案的短回想或圣物反应？建议先用实时观察和一句话。若保留回想，建议只补一个能解释妮芙如何认出物件的记忆片段；若保留圣物反应，可用一瞬局部冷光，把完整的显形留到坑前。
+3. 关门要让玩家觉得突然被困，还是只感觉洞外被隔开？首稿建议约半秒回头便交还操作，门响落定后起音乐。若要更强的受困感，优先试石门声和门缝光的变化，再决定是否多留一拍。
+
+**审阅后待核。** 以同一条门槛到发簪的连续路线看首屏构图、双脚落位、长按方向与过门乱按时的控制交接，再看 Notes 和不同三叶草余额是否原样带入、首次调查是否只记一次，并实际听到洞外退场与洞内自然循环。当前核对依据为设计灰盒、原画、工作站归档与循环文件，开场本身仍待审阅与实机验证。
+
 ### 3.5 S4 藤蔓门厅（规划，本次不出图）
 
 - **布局**：单屏（21.6u），进入后镜头锁定。左侧入口；x≈12.4 起 0.5u 的缓坡台；假 Ogma 站在台上 x≈15.8，背后是 6u 高的藤蔓石门；走到 x≈11.5 触发对话。交易结束后石门打开，接结尾卡。

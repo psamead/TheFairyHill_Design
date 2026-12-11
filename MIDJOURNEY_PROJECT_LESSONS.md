@@ -1,5 +1,31 @@
 # Midjourney prompting — lessons from Lantern Keeper and Fairy Hills
 
+## 2026-12-12　石廊笔触与近景石组
+
+写洞内背景时，先用低顶、倾斜立石、左侧入口暖光和地面小火交代结构，取原作者图中的巨石与妖火。取单独近景石时，同时提供干净的石组侧影与一张近景墨线局部。正文让墨线在崩角加重，顺石棱收细，从裂口分出短线，石面保留大色块。R03 回图右下 U4 的叠石接缝到实际画幅仍可辨。取可裁切的石片，再用分层合成决定遮挡，负责人补线和加石后形成 v7。[石廊准备词](MJ_ref/Slideshow/S3_Threshold_v1/S3_corridor_first_view_r02_discord.txt) · [R03 准备词](MJ_ref/Slideshow/S3_Threshold_v1/S3_02_foreground_ink_stones_r03_discord.txt) · [R03 回图](MJ_ref/Slideshow/S3_Threshold_v1/S3_02_foreground_slate_r03_grid.png)
+
+妮芙背影和入洞迈步各生成一个完整动作，四视图约束发型、发扣和披风，入洞侧脸再用负责人草图定肩线和鼻尖方向。抠后先在深底检查发卷空隙、皮肤、袖口与两只靴底，再看合回暖光中的落脚。四格、下载单图和手修母版按来源留存，实际 Bot Job ID 仍待核。[人物和素材记录](MJ_ref/Slideshow/S3_Threshold_v1/README.md)
+
+## 妮芙背面四分之三跑姿（2026-12-10）
+
+负责人认可这组人物回图。四格里都能看到蜂蜜金色的分束长发、后脑的绿叶发扣、披风背面与金纹下摆。手臂和靴子的落点有变化，可用同一组图比较跑动方向。[负责人回传的四宫格](MJ_ref/Slideshow/S2_Tomb_Approach_v1/evidence/06_niamh_rear_three_quarter_run_grid.png)
+
+| 下次写人物动作词 | 本次可复用的做法 |
+| --- | --- |
+| 指定参考视图 | 在现有四视图里点名“最右边的背面”，交给它约束发形、发扣和披风。每张只画一个完整人物，留净色背景，两只靴子都在画内。[妮芙四视图](MJ_ref/Niamh_v3_turnaround.png) |
+| 把镜位写成可见轮廓 | 先定“斜向画面右前方跑远”。再写披风背面占主体、近肩和弯肘伸出轮廓、头发右缘只露一线脸颊。换拍摄方向时，一起改脸颊、肩肘和视线的位置。 |
+| 把跑步定格在一步上 | 原词用 “the forward boot planting and the trailing heel lifted toward the viewer”。前脚的方向和后跟露出的靴底共同交代纵深。试放到故事画的人物尺寸时，先看双脚能否分开、跑向哪里，再核对披风金纹与衣装。[R02 完整准备词](MJ_ref/Slideshow/S2_Tomb_Approach_v1/Niamh_rear_three_quarter_run_r02_discord.txt) |
+
+负责人认可整组人物效果，并下载右上 U2，后靴底、朝右的前脚和近侧手肘都能辨认。准备词使用 `--v 8.2 --raw --ar 3:4 --edit`，附固定版本四视图链接，实际提交参数与 Job ID 待 Bot 回执核对。
+
+这张浅灰底人物的肤色和裙纹与底色接近。全图按颜色选取会挖空脸颊、白袖、手、裙摆和小腿。先从外缘选择连通背景，再逐个点取发卷中的底色与裙边、后靴之间的小三角。最后沿靴底清除原画投影，在深色对比底与林景里各看一遍。[透明人物检查图](MJ_ref/Slideshow/S2_Tomb_Approach_v1/evidence/07_niamh_U2_cutout_blue_check.png)
+
+## 2026-12-10　林边与墓丘的连续画风
+
+负责人认可林边 U3 和墓口 U2 的画风。两镜都在准备词中引用既有林内故事画作风格参考，指定哑光水粉的大色块、前景少量收尖墨线，以及远处柔软的轮廓。U3 的近树几乎融入靛蓝阴影，树皮和草尖只在明暗交界处读得清。U2 的近石和坡草有断续线，远山则压成灰蓝色块。下一次延续这组画风时，可明确哪些部位需要墨线、哪些部位只靠色块分开。
+
+两镜的连续感来自同一束晚光在画面里的位置。林边的蜜金色只露在右方出口，切到墓丘后，金色从左侧草坡延伸到门石，最深处只剩一小片青光。墓口另用 S2 v13 约束门楣、门柱和刻石的相对位置。准备词采用 `--s 80 --sw 90`，墓口另有 `--iw 1.35`。这些数值随原词留档，实际 Bot 参数待核；负责人认可的是可见画风。[准备词、四宫格与两张单图](MJ_ref/Slideshow/S2_Tomb_Approach_v1/README.md)
+
 ## 2026-12-08　沿可走路面组织宽幅素材
 
 **先画空间关系。** 入场平路写到横穿画面的高度和右侧出画时的坡度。独立地表另用 5:1 严格侧视，只画窄土层，留净色背景供裁切。入场 U2、坡顶 U3 分担两个镜位，U1 土层负责与灰盒碰撞对齐。[入场准备词](TechArtAsset/Scenes/S2_TombEntrance/2026-12-04_chapter2_opening/S2_entry_flat_extension_r01_discord.txt) · [路面准备词](TechArtAsset/Scenes/S2_TombEntrance/2026-12-06_road_surface/S2_L3_RoadSurface_r01_discord.txt)

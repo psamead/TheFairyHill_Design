@@ -1,5 +1,107 @@
 # 妖精丘陵：新对话接续入口
 
+## 2026-12-12　S3 入墓两镜 R01 已回报
+
+门外无字 v3 与石廊手修 v7 已接入 Ch2_S3_ThresholdStory。自然、翻页和 Esc 三路通过。工作站 Git/LFS 收尾待 SHA，负责人验收待进行。下一段按既有 48u 规格接续可操作石廊与发簪调查。[开发记录](TechnicalArt/S3_THRESHOLD_STORY_DEVELOPMENT_2026-12-12.md) · [实机回报](ForDesignScreenShot/2026-12-12_for-s3-threshold-story-r01/README.md)
+
+## 2026-12-12　S3 入墓两镜交工作站
+
+[R01 唯一执行单](CommandForAgentToInitialRun/2026-12-12_S3_Threshold_Story_R01_Unity.md)和运行素材包用于首轮派发。实机结果见上条接续记录。
+
+## 2026-12-12　洞内前景采用负责人手修 v7
+
+负责人修订了前景墨线，并在左侧和右中增加石片。当前使用[分层 PSD v7](MJ_ref/Slideshow/S3_Threshold_v1/S3_02_corridor_slate_U4_owner_ink_stones_v7.psd) 和[带字画面 r05](MJ_ref/Slideshow/S3_Threshold_v1/S3_02_corridor_caption_review_r05.png)。四份石廊手修源稿已按内容和版本[整理归档](MJ_ref/Slideshow/S3_Threshold_v1/README.md)。
+
+## 2026-12-11　洞内近景石 U4 合成待审
+
+负责人下载了近景石四格的右下图。v6 在 v5 手修母版上将长扁石与右侧叠石分别合入画幅下缘。[带字画面](MJ_ref/Slideshow/S3_Threshold_v1/S3_02_corridor_caption_review_r04.png) · [归档与分层母版](MJ_ref/Slideshow/S3_Threshold_v1/README.md)。
+
+## 2026-12-11　洞内 v5 手修石框与近景笔触
+
+以负责人 v4_m 的新线稿为基准，按近景参考收细石棱、加强搭接处和局部复线。右侧字幕沿用上轮位置。[带字画面](MJ_ref/Slideshow/S3_Threshold_v1/S3_02_corridor_caption_review_r03.png) · [近景局部](MJ_ref/Slideshow/S3_Threshold_v1/S3_02_foreground_ink_detail_v5.png) · [原稿和分层说明](MJ_ref/Slideshow/S3_Threshold_v1/README.md)。供负责人审阅。
+
+## 2026-12-11　洞内手修高度、前景勾线与右侧旁白
+
+以负责人 v3_m 的人物高度和石头 PDN 草图制作洞内 v4，石面与墨线分层，旁白按蓝线移至右侧石檐。[带字静帧](MJ_ref/Slideshow/S3_Threshold_v1/S3_02_corridor_caption_review_r02.png) · [母版与原稿](MJ_ref/Slideshow/S3_Threshold_v1/README.md)。待负责人审阅。
+
+## 2026-12-11　洞内镜采用手修人物大小，补齐靴子
+
+[洞内 v3 静帧](MJ_ref/Slideshow/S3_Threshold_v1/S3_02_corridor_U3_Niamh_U1_owner_retouch_v3.png)以负责人 v2_m 为基准，按圈注从 U1 恢复两只靴子的轮廓。[局部核对图](MJ_ref/Slideshow/S3_Threshold_v1/S3_02_U1_boot_detail_v3.png)。
+
+## 2026-12-11　门外左上字幕与洞内迈步试排
+
+负责人确认门外 v3 人物与绿光，[v4](MJ_ref/Slideshow/S3_Threshold_v1/S3_01_caption_review_v4.mp4)将原句排到蓝线标注的左上天空。[洞内 v2](MJ_ref/Slideshow/S3_Threshold_v1/S3_02_corridor_U3_Niamh_U1_composite_v2.png)使用已下载的 U3 放大背景，女孩暂取四格左上 U1。字幕落点和洞内姿态待审。
+
+## 2026-12-11　门外镜采用原版绿光与手修人物
+
+[当前 v3 样片](MJ_ref/Slideshow/S3_Threshold_v1/S3_01_doorlight_review_v3.mp4)按负责人反馈复用 v1 的门洞光效与节奏，人物沿用 v2 手修大小、位置和接触影。
+
+## 2026-12-11　门外镜采用负责人手修大小与绿光扩缩
+
+[v2 门洞样片](MJ_ref/Slideshow/S3_Threshold_v1/S3_01_doorlight_review_v2.mp4)使用负责人调大后的 Niamh。青绿向上、向两侧铺到指定的最大范围，略停再缩回。新版 PSD 内人物和接触影同组，门内最大光面独立可开关。[手修原件与整理稿](MJ_ref/Slideshow/S3_Threshold_v1/README.md)。待负责人看片。
+
+## 2026-12-11　入墓两镜合成与洞内右向脸草图
+
+妮芙背影 U2 已放大归档，[门外镜与局部绿光](MJ_ref/Slideshow/S3_Threshold_v1/S3_01_doorlight_review_v1.mp4)供审阅。建议把 R02 石廊左下 U3 用作第二张故事画，先按负责人手稿试放入门人物，勾线近石独立成层。[洞内试排、原图与两条新准备词](MJ_ref/Slideshow/S3_Threshold_v1/README.md)。待选背景放大件与洞内人物单图。
+
+## 2026-12-11　S3 门前背影与洞内绿光
+
+负责人指定触发入墓后先看女孩背对镜头站在门前，门内绿光闪动，再切石廊。门外沿用手修底图，人物单独生图。[场景计划与原标注](TechnicalArt/CH1_SCENE_PLAN.md#s3-开场审阅稿-2026-12-09) · [背面静立 Discord 准备词](MJ_ref/Slideshow/S3_Threshold_v1/S3_01_Niamh_back_standing_r01_discord.txt) · [负责人回传的四格](MJ_ref/Slideshow/S3_Threshold_v1/S3_01_Niamh_back_standing_r01_grid.png)。建议右上 U2：两只靴子分开着地，头部微向右，发扣在金发上清楚。待负责人选定、放大后试合成。
+
+墓内首屏改试爱尔兰丘墓的低盖石与错落立石，土褐暗部只留一小处青绿火光。[石廊首屏 R02 Discord 准备词](MJ_ref/Slideshow/S3_Threshold_v1/S3_corridor_first_view_r02_discord.txt)待回图。
+
+## 2026-12-11　S2 到达 R02 实机回报已归档，待负责人反馈
+
+[R02 共享执行单](CommandForAgentToInitialRun/2026-12-11_S2_Tomb_Approach_R02_Unity.md)已完成工作站验证。第二镜字幕上移 64 参考像素；坡脚起点在画宽 25%，新增幸运草在 41.15%。两种分辨率的实机对照和拾取路线见[本轮归档](ForDesignScreenShot/2026-12-11_for-s2-tomb-approach-r02/README.md)。
+
+## 2026-12-10　S2 到达两镜实机回传，待负责人反馈
+
+独立故事 Scene 的自然播放、手动翻页与叠化时 Esc 均已在实际 Editor 验证，每条路线只显示一次章封并回到可操作的坡脚。回传包含两种分辨率的静帧、三段带声录像和 Hierarchy。画面与听感待负责人审阅。[工作站报告](ForDesignScreenShot/2026-12-10_for-s2-tomb-approach-story-r01/S2_Tomb_Approach_Story_R01.md) · [自然播放实录](ForDesignScreenShot/2026-12-10_for-s2-tomb-approach-story-r01/References/S2_Tomb_Approach_Story_R01/Natural.mp4)
+
+## 2026-12-10　森林到墓丘故事 Scene 交接
+
+[工作站执行单](CommandForAgentToInitialRun/2026-12-10_S2_Tomb_Approach_Story_Unity.md) 已放入共享接单目录。两张 v8 无字画已预置到 Unity。工作站将两页放入独立的 `Ch2_S2_TombApproachStory`，再接既有第二章章封与 S2 坡脚。接入、实机与负责人试玩待回报。
+
+## 2026-12-10　放大后的妮芙已用于第一镜
+
+当前[两镜有声样片 v8](MJ_ref/Slideshow/S2_Tomb_Approach_v1/S2_Tomb_Approach_preview_v8.mp4) 采用负责人放大的第一镜和手修墓口第二镜。[第一镜字幕静帧](MJ_ref/Slideshow/S2_Tomb_Approach_v1/S2_Tomb_Approach_01_caption_review_v8.png)
+
+## 2026-12-10　妮芙放大手修稿已归档
+
+第一镜人物放大后的[工作 PSD v3](MJ_ref/Slideshow/S2_Tomb_Approach_v1/S2_Tomb_Approach_01_Niamh_U2_run_owner_retouch_v3.psd) 为当前构图基准，人物高 465 px。已有样片 v7 使用前一版 308 px 的人物。
+
+## 2026-12-10　林边已换上妮芙 U2 背面跑姿
+
+下载单图与两镜 Paint.NET 草图均已改名归档。v7 样片第一镜采用 U2 背面四分之三跑姿，按标注保住浅色衣料和皮肤，发隙及后靴上方的空隙已透底。第二镜继续使用负责人手修版。[两镜样片、蓝底检查及原始草图](MJ_ref/Slideshow/S2_Tomb_Approach_v1/README.md)
+
+## 2026-12-10　墓口手修稿已换入样片 v6
+
+第二镜换用负责人 v2_m 手修矮石与周围草线，已按 v3 归档，字幕沿用路面位置。负责人认可第一镜背面四分之三跑姿回图的整组效果，建议先放大 U2，待选片。[当前样片、手修原件与跑姿回图](MJ_ref/Slideshow/S2_Tomb_Approach_v1/README.md) · [下次生人物可复用的镜位与步态写法](MIDJOURNEY_PROJECT_LESSONS.md)
+
+## 2026-12-10　墓口换用 v6 整块矮石，字幕移回路面
+
+样片 v5 按负责人指定的图二替换整块刻石，保留原石与三旋纹的比例。第二镜英文字幕沿用原句、字体与字号，按红框移至左下方路面。当前供负责人审阅。[样片、字幕静帧与可编辑分层](MJ_ref/Slideshow/S2_Tomb_Approach_v1/README.md)
+
+## 2026-12-10　墓口立石三旋纹与左上天空字幕待审
+
+S2 到达两镜样片 v4 已将负责人手修并确认的 v6 三旋纹合在墓口左侧立石上，第二镜字幕按标注试排至左上天空。第一镜沿用 v3。[样片、字幕静帧与分层稿](MJ_ref/Slideshow/S2_Tomb_Approach_v1/README.md)
+
+## 2026-12-10　林边字幕移至树干，妮芙试背面四分之三
+
+第一镜字幕已按负责人标注移至妮芙右上方的树干暗部。v3 样片保留侧身站姿看排字。背面四分之三跑姿的 MJ 准备词已按右前方林口方向写好，待回图选角度。[样片与 R02 准备词](MJ_ref/Slideshow/S2_Tomb_Approach_v1/README.md)
+
+## 2026-12-10　S2 到达两镜已用放大图试合成
+
+林边 U3、墓口 U2 的 2912 × 1632 原图已归档，负责人认可两镜画风。PhotoCraft 分层和有声样片 v2 使用侧身站姿待审。妮芙背面跑姿有独立 MJ 准备词，等 Discord 回图。[样片、分层与准备词](MJ_ref/Slideshow/S2_Tomb_Approach_v1/README.md) · [画风经验](MIDJOURNEY_PROJECT_LESSONS.md)
+
+## 2026-12-09　森林到 S2 古墓口两镜样片
+
+森林越界后拟加「走到林边 → 发现丘下墓门」两张故事画，再接第二章章封与 S2 坡脚。现有素材已排成有声审阅样片。真正跨门槛的画面接 S3 开场，在玩家完成 S2 两项调查以后触发。[分镜、样片与待审选择](MJ_ref/Slideshow/S2_Tomb_Approach_v1/README.md)
+
+## 2026-12-09　S3 石廊开场草案待审
+
+[场景计划 §3.4 的审阅稿](TechnicalArt/CH1_SCENE_PLAN.md#s3-开场审阅稿-2026-12-09)已补入门槛、首屏、妮芙落位、关门与操作恢复、洞内配乐及 x≈6 第一次调查。发簪是否保留、是否带短回想或局部冷光、关门节奏待负责人决定。当前阶段为设计审阅，实机路线仍止于原门槛临时结尾。
+
 ## 2026-12-09　村庄提示已验收，新对话接 S3 石廊
 
 先读[村庄与古墓入口试玩收尾](TechnicalArt/S2_VILLAGE_PLAYTEST_CLOSEOUT_2026-12-09.md)和[实机证据索引](ForDesignScreenShot/2026-12-09_playtest_closeout/README.md)。S2 的调查顺序、Note 图文、错键反馈、鞋印金光、坡面走跑和三叶草均已实装；村庄底部说明已回传，负责人已试玩确认。工作站本批任务已收尾。
