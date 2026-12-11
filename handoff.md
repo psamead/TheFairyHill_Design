@@ -2,7 +2,7 @@
 
 ## 2026-12-12　S3 入墓两镜
 
-设计端已归档 v3/v7 运行素材、分层稿和工作站实机证据。工作站按同一执行单完成 Git 与 LFS 收尾，远端 SHA 待回报。负责人待审门洞循环、字幕和配乐，再从可操作石廊和首个发簪调查接续。[执行单](CommandForAgentToInitialRun/2026-12-12_S3_Threshold_Story_R01_Unity.md) · [开发记录](TechnicalArt/S3_THRESHOLD_STORY_DEVELOPMENT_2026-12-12.md)
+设计端已归档 v3/v7 运行素材、分层稿和实机证据。工作站的 Git 与 LFS 收尾有独立任务单，远端 SHA 待回传。负责人待审门洞循环、字幕和配乐，再从可操作石廊和首个发簪调查接续。[收尾执行单](CommandForAgentToInitialRun/2026-12-12_S3_Threshold_Story_R01_Git_LFS_Closeout_Unity.md) · [开发记录](TechnicalArt/S3_THRESHOLD_STORY_DEVELOPMENT_2026-12-12.md)
 
 ## 2026-12-09　村庄与古墓入口已试玩
 

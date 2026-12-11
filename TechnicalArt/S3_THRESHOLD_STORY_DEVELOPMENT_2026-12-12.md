@@ -1,6 +1,6 @@
 # 第二章 S3 入墓两镜开发记录
 
-2026-12-12，供负责人、制作人员和后续 Agent 使用。R01 已在 Unity 6000.3.24f1 Windows Editor 验证，待负责人看片、试听及试玩。工作站的 Git 与 LFS 收尾待回传远端 SHA。[任务单](../CommandForAgentToInitialRun/2026-12-12_S3_Threshold_Story_R01_Unity.md) · [实机报告与录像](../ForDesignScreenShot/2026-12-12_for-s3-threshold-story-r01/README.md)
+2026-12-12，供负责人、制作人员和后续 Agent 使用。R01 已在 Unity 6000.3.24f1 Windows Editor 验证，待负责人看片、试听及试玩。工作站的 Git 与 LFS 收尾待回传远端 SHA。[R01 原执行单](../CommandForAgentToInitialRun/2026-12-12_S3_Threshold_Story_R01_Unity.md) · [Git 与 LFS 收尾单](../CommandForAgentToInitialRun/2026-12-12_S3_Threshold_Story_R01_Git_LFS_Closeout_Unity.md) · [实机报告与录像](../ForDesignScreenShot/2026-12-12_for-s3-threshold-story-r01/README.md)
 
 ## 1. 从森林到石廊
 

@@ -1,7 +1,5 @@
 # S3 入墓两镜 R01 · 工作站 Unity 执行单
 
-**收尾补充（2026-12-12）。** 已收到 Play Mode 回报。请核对当前分支和远端差异，按工程规则提交并推送本轮 Unity 改动及实测资料。工作区里跨轮改动较多，按经核对的依赖选取提交内容，保留其他人的本地修改。按工程 `.gitattributes` 对本轮视频和其他受管二进制核对 Git LFS 指针与本地对象，完成 Git 和 LFS 推送。回报分支、远端提交 SHA、LFS 上传和验证结果，以及尚留在本地的依赖或冲突。
-
 2026-12-12，项目 TheFairyHill2D。负责人采用洞内手修 v7。请在当前 Unity 工程将 S2 成功过门接到独立故事 Scene，实机核对后回报。设计端已核对共享运行素材，尚待工作站实施。工程 HEAD 核对为 `47ba479`，工作树含本地修改，开工按实际 Editor、Git 和保存场景核对。先读工程 AGENTS.md、[Unity 工作规则](../TechnicalArt/UNITY_AGENT_RULES.md)和[幻灯片制作规则](../TechnicalArt/SLIDESHOW_PRODUCTION_RULES.md)。[上一轮 S2 实机回报](../ForDesignScreenShot/2026-12-11_for-s2-tomb-approach-r02/S2_Tomb_Approach_R02.md)保留为回归基线。
 
 ## 场景与收尾

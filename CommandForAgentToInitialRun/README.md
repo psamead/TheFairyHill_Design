@@ -1,6 +1,8 @@
 # Agent 任务单索引与写法
 
-**2026-12-12 · S3 入墓两镜 R01 已回报**　[工作站原报及证据](../ForDesignScreenShot/2026-12-12_for-s3-threshold-story-r01/README.md)。[原执行单及 Git/LFS 收尾补充](2026-12-12_S3_Threshold_Story_R01_Unity.md)仍为本轮唯一执行入口。
+**2026-12-12 · S3 入墓两镜 Git 与 LFS 收尾**　[工作站收尾执行单](2026-12-12_S3_Threshold_Story_R01_Git_LFS_Closeout_Unity.md)，待回传远端 SHA。
+
+**2026-12-12 · S3 入墓两镜 R01 已回报**　[原执行单](2026-12-12_S3_Threshold_Story_R01_Unity.md) · [工作站原报及证据](../ForDesignScreenShot/2026-12-12_for-s3-threshold-story-r01/README.md)。
 
 **2026-12-11 · S2 到达 R02 已回报**　[墓口字幕与坡脚起步执行单](2026-12-11_S2_Tomb_Approach_R02_Unity.md) · [工作站实机回报与截图](../ForDesignScreenShot/2026-12-11_for-s2-tomb-approach-r02/README.md)。待负责人试玩反馈。
 
