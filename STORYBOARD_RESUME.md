@@ -1,8 +1,36 @@
 # 妖精丘陵：新对话接续入口
 
+**2026-12-14　石廊第一节 · 负责人认可设计试排**　[五页图解](TechnicalArt/石廊第一节_从封门到拾簪_R06_2026-12-14.docx) · [R06 试排](TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r06/index.html) · [Unity 第一节 R01](CommandForAgentToInitialRun/2026-12-14_S3_Corridor_Section1_R01_Unity.md)。先推工作站现有 Git 基线，再查过门视频 R02，进入 38.4u 石廊，拾簪后到终点。共享包已校验，待工作站接单和实机回报。本轮不上传 LFS 对象，素材从共享目录取用。
+
+**2026-12-14　石廊第一节 R05**　[试排](TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r05/index.html) · [动作与照明](TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r05/README.md) · [石门框 MJ 准备词](TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r05/S3_gate_frame_r01_discord.txt)。负责人调整时序，门口暖光 → 急闭全黑 → 高处与门缝漏光 → 等首步 → 悬空蓝火起 → 十字微光随行。沿用隐板与牵挂。待负责人看样，未发 Unity 任务。
+
+## 2026-12-14　故事 v2.4　两界重叠与牵挂
+
+[七页图解](StoryDesign/妖精丘陵_故事v2.4_石廊与里世界的记忆_2026-12-14.docx) · [概念设计 §8.13](StoryDesign/妖精丘陵_概念设计说明_故事v2.4_2026-12-14.docx) · [Demo 第 13 节](StoryDesign/妖精丘陵_Demo设计与开发实施说明_v2.4_2026-12-14.docx) · [决定与验收](StoryDesign/S3_OVERLAP_EXISTENCE_2026-12-14.md) · [第一节 R04](TechArtAsset/Scenes/S3_TombCorridor/2026-12-13_section1_r04/index.html)
+
+优先读 STORY_BIBLE.md §8.13 和 DEMO_IMPLEMENTATION_PLAN.md §13。负责人已确认石缝余光、由短到长的石板路、森林伏笔、先踩到后看见、真坠落与牵挂机制。存在值只有一条。归零时妮芙暂时忘记来意，Demo 回到最近检查点。挎包证据、名字和奥伊芯的同化进度不随之改变。
+
+R04 为浏览器试排。石廊第一节两沟安全，显板按钮只供设计审阅。森林的具体位置、后续真坠落点、扣值与恢复量、显形技能及完整版新结局均未定。第二节由负责人继续补充。Unity 仍止于入墓两镜与预览结束页，本轮仅更新文档。
+
+## 2026-12-13　石廊分节与故事 v2.3
+
+先读[负责人确认的剧情、镜头与机制](StoryDesign/S3_STORY_DECISIONS_2026-12-13.md)和[余光、隐板与牵挂试排](TechArtAsset/Scenes/S3_TombCorridor/2026-12-13_section1_r04/README.md)。[图解](StoryDesign/妖精丘陵_故事v2.3_石廊与里世界的记忆_2026-12-13.docx) · [第一节余光与隐板 R04](TechArtAsset/Scenes/S3_TombCorridor/2026-12-13_section1_r04/index.html)。两节各参考村庄，旧 48u 灰盒与 x≈6 只供对照。火起后才受惊，拾簪回忆后继续。石灵引导，奥伊芯自画像的花逐渐代替身体。分清人间回忆、石灵亲历和契约文字。第二节由负责人续写。已归档[石墙 U3、U1 和路面 U3、U4 放大原图](MJ_ref/Scenes/S3_TombCorridor_v1/README.md)。首节增加浅槽、窄沟、低台与宽沟，均可跳过，落底能跳出。发簪放在两沟之间的平地。R04 从石缝暖光与短板过渡到青灰石墙与长板。两道黑沟用不可见石板接住，不扣值。本轮讨论已于 v2.4 确认，见上。浏览器用六部件试演、开场画占位。未派发本轮 Unity 任务。
+
+## 2026-12-12　S3 可操作石廊开始试排
+
+[关卡试排与切图说明](TechArtAsset/Scenes/S3_TombCorridor/2026-12-12_playable_r01/README.md) · [可走灰盒](TechArtAsset/Scenes/S3_TombCorridor/2026-12-12_playable_r01/index.html) · [先发石墙](TechArtAsset/Scenes/S3_TombCorridor/2026-12-12_playable_r01/S3_L2_wall_r01_discord.txt)。负责人在 Discord 提交，等四格与实际回执。Unity 仍止于预览结束。另有[门外视频编码 R02](TechnicalArt/unity_drop/2026-12-12_S3_Threshold_Video_R02/README.md)，已换进工作站工程，待 Unity 重播核对。
+
+## 2026-12-12　S2 试玩 R10 工作站已回报
+
+[R09–R10 开发记录](TechnicalArt/S2_PLAYTEST_R09_R10_DEVELOPMENT_2026-12-12.md)与 12 月 12 日的编号图已归档。R10 已验中央正背面、两侧斜背面、鞋印闪至侧立及坡顶草垛。两条路线从 S2 至 S3 结束保留两条 Note、5 枚余额与拾取 ID。负责人待确认正中刻纹遮挡与草垛软边。随后接 48u 可操作石廊及约 x≈6 的发簪。[人读图解](TechnicalArt/古墓入口_刻石鞋印与坡顶修整_R09-R10_2026-12-12.docx) · [实机原报](ForDesignScreenShot/2026-12-12_for-s2-playtest-r10/S2_Playtest_R10.md)
+
+## 2026-12-12　S2 试玩 R09 派发时记录
+
+[负责人三张反馈](ForDesignScreenShot/2026-12-12_for-s2-playtest-r09/README.md)已合入 [R09 唯一执行单](CommandForAgentToInitialRun/2026-12-12_S2_Playtest_R09_Unity.md)。森林出口保留林边一镜，按 E 读石试用背身，鞋印金光延至 2 秒。[背身试排](TechnicalArt/S2_Stone_R09/index.html)沿用 U2 人物，正中站位会遮住刻纹。接续看工作站 Docs/S2_Playtest_R09.md 和负责人试玩。S3 两镜保留，可操作石廊另议。
+
 ## 2026-12-12　S3 入墓两镜 R01 已回报
 
-门外无字 v3 与石廊手修 v7 已接入 Ch2_S3_ThresholdStory。自然、翻页和 Esc 三路通过。工作站 Git/LFS 收尾待 SHA，负责人验收待进行。下一段按既有 48u 规格接续可操作石廊与发簪调查。[开发记录](TechnicalArt/S3_THRESHOLD_STORY_DEVELOPMENT_2026-12-12.md) · [实机回报](ForDesignScreenShot/2026-12-12_for-s3-threshold-story-r01/README.md)
+门外无字 v3 与石廊手修 v7 已接入 Ch2_S3_ThresholdStory。自然、翻页和 Esc 三路通过。工作站已交付 2f9e744，收尾记录 454a8a2。负责人对两镜的画面和听感尚待明确确认。[开发记录](TechnicalArt/S3_THRESHOLD_STORY_DEVELOPMENT_2026-12-12.md) · [实机回报](ForDesignScreenShot/2026-12-12_for-s3-threshold-story-r01/README.md)
 
 ## 2026-12-12　S3 入墓两镜交工作站
 

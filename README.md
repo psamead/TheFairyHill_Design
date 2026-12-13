@@ -1,5 +1,13 @@
 # The Fairy Hills · Design Repository
 
+**2026-12-14　石廊第一节 · 负责人认可设计试排**　[五页图解](TechnicalArt/石廊第一节_从封门到拾簪_R06_2026-12-14.docx) · [R06 试排](TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r06/index.html) · [Unity 第一节 R01](CommandForAgentToInitialRun/2026-12-14_S3_Corridor_Section1_R01_Unity.md)。先推工作站现有 Git 基线，再查过门视频 R02，进入 38.4u 石廊，拾簪后到终点。共享包已校验，待工作站接单和实机回报。本轮不上传 LFS 对象，素材从共享目录取用。
+
+**2026-12-14　故事 v2.4 · 两界重叠与牵挂**　[七页图解](StoryDesign/妖精丘陵_故事v2.4_石廊与里世界的记忆_2026-12-14.docx) · [概念设计 §8.13](StoryDesign/妖精丘陵_概念设计说明_故事v2.4_2026-12-14.docx) · [Demo 第 13 节](StoryDesign/妖精丘陵_Demo设计与开发实施说明_v2.4_2026-12-14.docx) · [决定与验收](StoryDesign/S3_OVERLAP_EXISTENCE_2026-12-14.md) · [第一节 R04](TechArtAsset/Scenes/S3_TombCorridor/2026-12-13_section1_r04/index.html)。第一节两道黑沟都有隐板。后续只在明确的真断路结算坠落代价。
+
+**2026-12-13　故事 v2.3 与第二章石廊**　[四页图解](StoryDesign/妖精丘陵_故事v2.3_石廊与里世界的记忆_2026-12-13.docx) · [概念设计 §8.12](StoryDesign/妖精丘陵_概念设计说明_故事v2.3_2026-12-13.docx) · [Demo 实施说明](StoryDesign/妖精丘陵_Demo设计与开发实施说明_v2.3_2026-12-13.docx) · [逐项确认记录](StoryDesign/S3_STORY_DECISIONS_2026-12-13.md) · [第一节余光与隐板 R04](TechArtAsset/Scenes/S3_TombCorridor/2026-12-13_section1_r04/index.html)。石廊分两节。第一节封门、火起、拾簪回忆。第二节保留石灵与先祖暗线，后续由负责人补充。
+
+**2026-12-12 · S2 古墓入口 R09–R10**　工作站已实测单镜入场、正背面读石、鞋印收光与坡顶草垛，待负责人试玩。[人读图解](TechnicalArt/古墓入口_刻石鞋印与坡顶修整_R09-R10_2026-12-12.docx) · [开发记录](TechnicalArt/S2_PLAYTEST_R09_R10_DEVELOPMENT_2026-12-12.md) · [R10 原报与实录](ForDesignScreenShot/2026-12-12_for-s2-playtest-r10/README.md)
+
 **2026-12-12 · S3 入墓两镜**　工作站已验证三条 Play Mode 路线，待负责人看片和试听。[人读图解](TechnicalArt/S3_入墓两镜_设计制作与实机_2026-12-12.docx) · [开发记录](TechnicalArt/S3_THRESHOLD_STORY_DEVELOPMENT_2026-12-12.md) · [实机回报](ForDesignScreenShot/2026-12-12_for-s3-threshold-story-r01/README.md)
 
 **2026-12-09 playtest closeout.** The owner tested and accepted the Village bottom-hint revision. The tomb entrance now includes ordered clue inspection, illustrated satchel notes and four collectible shamrocks. [Development record](TechnicalArt/S2_VILLAGE_PLAYTEST_CLOSEOUT_2026-12-09.md) · [Next-chat entry](STORYBOARD_RESUME.md).

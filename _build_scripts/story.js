@@ -1,4 +1,11 @@
-// 故事 v2.2：契约法典与两条暗线（Word 第 8 章 与 STORY_BIBLE.md 同源）
+// 故事 v2.4。8.11 为 Word 美术参考。8.12 从故事主档读取，保留历史条目。
+const source = require('fs').readFileSync(require('path').join(__dirname, '../STORY_BIBLE.md'), 'utf8');
+const chapter = source.split(/^## 8\.12\s+/m)[1]?.split(/^## 8\. /m)[0];
+if (!chapter) throw new Error('STORY_BIBLE.md 缺少 8.12');
+const memory = chapter.trim().split(/\r?\n/).filter(s=>s.trim() && !s.startsWith('[') && !s.startsWith('|')).map((s,i)=> i===0 ? ['h2','8.12 '+s] : s.startsWith('### ') ? ['h3',s.slice(4)] : ['p',s]);
+const overlap=source.split(/^## 8\.13\s+/m)[1]?.split(/^## 8\.12/m)[0];
+if (!overlap) throw new Error('STORY_BIBLE.md 缺少 8.13');
+const overlapRows=overlap.trim().split(/\r?\n/).filter(s=>s.trim()).map((s,i)=>i===0?['h2','8.13 '+s]:s.startsWith('### ')?['h3',s.slice(4)]:['p',s]);
 const D = (n) => __dirname + '/dia/STORY_' + n + '.png';
 module.exports = (withImg) => { const IMG = (n, cap, w, h) => withImg ? [['img', D(n), { w, h, cap }]] : [['p', '![' + cap + '](diagrams/STORY_' + n + '.png)']]; return [
 ['h1', '8. 故事 v2：欧甘契约法典与两条暗线（2026-10-12，v2.2，以本章为准）'],
@@ -139,4 +146,7 @@ module.exports = (withImg) => { const IMG = (n, cap, w, h) => withImg ? [['img',
   ['绿色田野与小屋', 'S1 黄昏村庄的白天 / 远景版本', '与 LANDSCAPE_REF 一致'],
   ['木墙、火把与刻痕符号', '可做第一代媒介的小屋内部（回忆），或改成石墙后用作 S3 古墓石廊的欧甘字谜墙', '符号需换成真实的欧甘字母'],
 ], [2.2, 3.4, 2.4]],
+...memory,
+['table',chapter.trim().split(/\r?\n/).filter(s=>s.startsWith('|')&&!s.startsWith('|---')).map(s=>s.split('|').slice(1,-1).map(x=>x.trim())),[1.4,3.2,3.4]],
+...overlapRows,
 ]; };

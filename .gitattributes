@@ -180,3 +180,22 @@ ForDesignScreenShot/2026-12-12_for-s3-threshold-story-r01/**/*.zip filter=lfs di
 TechnicalArt/S3_入墓两镜_设计制作与实机_2026-12-12.docx filter=lfs diff=lfs merge=lfs -text
 ForDesignScreenShot/2026-12-11_for-s2-tomb-approach-r02/**/*.png filter=lfs diff=lfs merge=lfs -text
 ForDesignScreenShot/2026-12-11_for-s2-tomb-approach-r02/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+MJ_ref/Scenes/S3_TombCorridor_v1/S3_L2_wall_r01_U1_download_v1.png filter=lfs diff=lfs merge=lfs -text
+MJ_ref/Scenes/S3_TombCorridor_v1/S3_L2_wall_r01_U3_download_v1.png filter=lfs diff=lfs merge=lfs -text
+MJ_ref/Scenes/S3_TombCorridor_v1/S3_L3_floor_r01_U3_download_v1.png filter=lfs diff=lfs merge=lfs -text
+MJ_ref/Scenes/S3_TombCorridor_v1/S3_L3_floor_r01_U4_download_v1.png filter=lfs diff=lfs merge=lfs -text
+
+# Fairy Hills story v2.4 and preserved v2.3 sources
+StoryDesign/*v2.4*2026-12-14.docx filter=lfs diff=lfs merge=lfs -text
+deprecated/2026-12-13_before_story_v2.4/*.docx filter=lfs diff=lfs merge=lfs -text
+
+# S3 corridor originals and review media stay on the shared drive until media delivery
+MJ_ref/Scenes/S3_TombCorridor_v1/S3_gate_frame*.png filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-12_for-s2-playtest-*/**/*.png filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-12_for-s2-playtest-*/**/*.PNG filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-12_for-s2-playtest-*/**/*.mp4 filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-12_for-s3-threshold-video-r02/*.png filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-13_for-s3-section1-terrain/*.png filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-14_for-s3-*/*.png filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/unity_drop/2026-12-14_S3_Corridor_Section1_R01/**/*.png filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/unity_drop/2026-12-12_S3_Threshold_Video_R02/**/*.mp4 filter=lfs diff=lfs merge=lfs -text

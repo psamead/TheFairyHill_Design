@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>古墓石廊 · 关卡试排 R01</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101718;color:#dfdfd4;font:15px/1.6 "Microsoft YaHei",sans-serif}main{width:min(1120px,95vw,139vh);margin:1.5vh auto}
+header,nav,footer,.line{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header,footer{justify-content:space-between}h1{font:500 23px/1.3 Georgia,serif;color:#f6d490;margin:5px 0}small,.hint,footer{font-size:13px;color:#a7bab7}
+canvas{display:block;width:100%;border-radius:6px;background:#1d282b;outline-color:#edc37d}button,label.pick,a{font:inherit;background:#202e30;border:1px solid #3f5354;color:#dfe9df;border-radius:5px;padding:4px 12px;cursor:pointer;text-decoration:none}button:hover,label.pick:hover,button.on{background:#e8c586;color:#172021}nav{margin:10px 0}.line{margin-top:10px}input[type=range]{flex:1;accent-color:#efc482;min-width:110px}output{font-variant-numeric:tabular-nums;color:#f2cf89;min-width:72px}#msg{color:#ead3aa}footer{margin:12px 0;padding-top:9px;border-top:1px solid #334344}#tag{color:#92d0c2}input{accent-color:#9ec7bd}
+</style><main>
+<header><h1>古墓石廊　<small>第二章　/　S3　·　48 u　·　设计试排 R01</small></h1><small id="tag">灰盒 · 静态人物占位</small></header>
+<nav><button data-x="2">门槛</button><button data-x="6">发簪</button><button data-x="12">涂鸦</button><button data-x="20.6">坑沿</button><button data-x="36">高台</button><button data-x="44.2">字门</button><label><input id="marks" type="checkbox" checked>定位</label><label class="pick">试放 MJ 石墙<input hidden id="file" type="file" accept="image/png,image/jpeg,image/webp"></label><button id="reset">重置</button></nav>
+<canvas tabindex="0" width="1920" height="1080" aria-label="石廊试排，方向键移动，空格跳，E 查看，Q 显形"></canvas>
+<div class="line"><output></output><input type="range" min=".2" max="44.8" step=".05" value="2" aria-label="定位妮芙"><span id="msg"></span></div>
+<footer><span>A / D 跑　Shift 慢走　空格跳　E 查看　Q 坑前显形　·　拖动可直接试站位</span><a href="S3_L2_wall_r01_discord.txt">查看 MJ 原词</a><a href="../../../../MJ_ref/Slideshow/S3_Threshold_v1/S3_02_corridor_slate_U4_owner_ink_stones_v7.png">对照上镜 v7</a></footer>
+<div class="hint">只试构图、视差和跳距。坡台、浮石均按单向顶面估算。石牌为定位标记，门前止步。试放使用本地图片，刷新即清除。</div>
+</main>
+<script>
+const L={"id":"S3_TombCorridor","name":"S3 古墓石廊","length":48,"palette":"土褐 / 青绿妖火","ceiling":5,"ground":[[[0,0],[22,0]],[[31.4,0],[48,0]]],"pits":[{"x":22,"w":9.4,"floor":-2,"label":"深坑（落下：跳回左侧坑沿 2.0u，不扣存在值）"}],"blocks":[{"x":16,"w":3,"h":1.8,"base":0,"label":"壁龛台 1.8u"},{"x":38,"w":3,"h":2,"base":0,"label":"高台 2.0u（满跳）"},{"x":45,"w":2,"h":3.4,"base":0,"label":"欧甘字门（4 字槽）","kind":"door"}],"platforms":[{"x":23.5,"w":1.2,"top":0.6,"illusion":true},{"x":26.1,"w":1.2,"top":1.2,"illusion":true},{"x":28.7,"w":1.2,"top":0.6,"illusion":true}],"interact":[{"x":1,"y":0,"type":"event","label":"入口关闭（回头受惊）"},{"x":6,"y":0,"type":"pickup_low","label":"发卡 → 记忆；十字架首次发光"},{"x":12,"y":0,"type":"reach","label":"墙上涂鸦（记忆碎片）"},{"x":20.6,"y":0,"type":"cross","label":"铁十字冷光 → 浮石显形"},{"x":44.2,"y":0,"type":"reach","label":"放入石牌（拼字）"}],"ogham":[[17.5,2.3],[26.7,2.6],[36,0.2],[39.5,2.5]],"lights":[[3,1.2],[9,1.2],[13.5,1.2],[33,1.2]],"torches":[4,14,21,34,42],"mid":[{"x":0,"w":48,"label":"巨石墙砖（中景），涂鸦在 x≈12"}],"far":[{"x":0,"w":48,"label":"更深的墓道暗部 + 青绿雾"}]};
+const el=s=>document.querySelector(s), cv=el('canvas'), c=cv.getContext('2d'), slider=el('[type=range]'), keys=new Set(), hero=new Image();
+hero.src='../../../Characters/Niamh/Niamh_side_static_v3.png';
+let x=2,y=0,v=0,dir=1,show=false,pin=false,drawn=false,bg=null,ground=true,grace=0,buffer=0,clock=0;
+const platforms=()=>[...L.ground.map(([a,b])=>[a[0],b[0],0]),[22,31.4,-2],...L.blocks.slice(0,2).map(b=>[b.x,b.x+b.w,b.h]),...show?L.platforms.map(p=>[p.x,p.x+p.w,p.top]):[]];
+function place(n){keys.clear();x=n;y=Math.max(...platforms().filter(([a,b])=>x>=a&&x<=b).map(s=>s[2]));v=buffer=grace=0;ground=true;dir=1;cv.focus({preventScroll:true});render()}
+document.querySelectorAll('[data-x]').forEach(b=>b.onclick=()=>place(+b.dataset.x));
+slider.oninput=()=>{place(+slider.value);slider.focus({preventScroll:true})};
+el('#reset').onclick=()=>{show=pin=drawn=false;bg=null;el('#file').value='';el('#tag').textContent='灰盒 · 静态人物占位';place(2)};
+el('#file').onchange=async e=>{const f=e.target.files[0];if(!f)return;const img=new Image(),url=URL.createObjectURL(f);img.src=url;
+try{await img.decode();bg=img;el('#tag').textContent='L2 · '+img.width+' × '+img.height+' · 0.5 倍视差';cv.focus()}catch{el('#tag').textContent='图片读取失败，请选 PNG 或 JPG'}finally{URL.revokeObjectURL(url)}};
+addEventListener('blur',()=>{keys.clear();buffer=0});
+addEventListener('keyup',e=>{keys.delete(e.code);if(e.code==='Space'&&v>0)v*=.5});
+addEventListener('keydown',e=>{
+if(e.target===slider&&e.code.startsWith('Arrow'))return;
+if(!['ArrowLeft','ArrowRight','Space','KeyA','KeyD','KeyQ','KeyE','ShiftLeft','ShiftRight'].includes(e.code))return;
+if(e.code==='Space'&&['BUTTON','INPUT'].includes(e.target.tagName))return;
+e.preventDefault();if(e.repeat)return;keys.add(e.code);
+if(e.code==='Space')buffer=.12;
+if(ground&&e.code==='KeyQ'&&Math.abs(x-20.6)<=1.4)show=true;
+if(ground&&e.code==='KeyE'){if(Math.abs(x-6)<1.25)pin=true;if(Math.abs(x-12)<1.25)drawn=true}
+});
+function tick(){
+const d=Number(keys.has('ArrowRight')||keys.has('KeyD'))-Number(keys.has('ArrowLeft')||keys.has('KeyA'));
+if(d)dir=d;const speed=keys.has('ShiftLeft')||keys.has('ShiftRight')?2.3:5.6;
+if(ground)grace=.1;
+if(buffer>0&&grace>0){v=12;grace=buffer=0;ground=false}
+grace-=.02;buffer-=.02;x=Math.min(44.8,Math.max(.2,x+d*speed*.02));
+v=Math.max(-22,v-(v>0?30:45)*.02);let next=y+v*.02;ground=false;
+for(const [a,b,h] of platforms())if(x>=a&&x<=b&&y>=h&&next<=h){next=h;v=0;ground=true}
+y=next;clock+=.02;
+}
+const rect=(x,y,w,h,k)=>{c.fillStyle=k;c.fillRect(x,y,w,h)};
+function shape(pts,k){c.fillStyle=k;c.beginPath();for(const [a,b] of pts)c.lineTo(a,b);c.closePath();c.fill()}
+function text(t,x,y,k='#ebd7ad',size=26){c.fillStyle=k;c.font=size+'px Microsoft YaHei,sans-serif';c.textAlign='center';c.fillText(t,x,y)}
+function render(){
+let left=Math.max(0,Math.min(28.8,x-8)),X=n=>(n-left)*100,floor=810+Math.min(0,y)*75,Y=n=>floor-100*n;
+rect(0,0,1920,1080,'#10191f');
+if(bg){const w=Math.max(3528,1280*bg.width/bg.height),h=w*bg.height/bg.width;c.drawImage(bg,(3360-w)/2-50*left,floor-.75*h,w,h)}
+else{
+for(let i=0;i<17;i++){
+let a=247*i-90-50*left,lean=65*Math.sin(2.2*i),h=Y(5.15+.23*Math.cos(i*3));
+shape([[a-10,floor+6],[a+lean,h+34],[a+lean+53,h],[a+lean+225,h+16],[a+242,floor+11]],['#343f40','#39494d','#384447','#384444','#2f3c41'][i%5]);
+shape([[a+lean,h+34],[a+lean+52,h],[a+26,floor],[a-10,floor]],'#243033');
+shape([[a+42+lean,h+14],[a+234+lean,h+25],[a+160+lean,h+32]],'#66716a')}
+rect(0,0,1920,Y(5.25),'#172327');for(let i=0;i<11;i++){let a=i*418-80-left*50;shape([[a,0],[a+410,0],[a+427,Y(5.04)],[a+21,Y(4.92)]],i%2?'#202b2e':'#263033')}
+}
+rect(X(0),Y(4),90,400,'#523e2b');rect(X(.86),Y(3.75),6,375,'#ffc473');
+for(let f of L.torches){let a=X(f),b=Y(2.65),g=c.createRadialGradient(a,b,0,a,b,250);g.addColorStop(0,'#69ebc95e');g.addColorStop(1,'#57c7ae00');rect(a-250,b-250,500,500,g);shape([[a-11,b],[a+3,b-38+Math.sin(clock*4)*4],[a+10,b]],'#91eed7')}
+for(const [a,b,h] of platforms()){
+let l=X(a),t=Y(h),w=(b-a)*100,p=h===.6||h===1.2;
+rect(l,t,w,p?39:480,p?'#337871':'#242a29');rect(l,t,w,p?6:12,p?'#a4ffed':'#c39b69');if(!p)rect(l,t+12,w,27,'#6f5843')}
+rect(X(45),Y(3.4),200,340,'#646159');for(let j=0;j<4;j++)rect(X(45.22+j*.42),Y(1.55),29,55,'#222f31');
+if(!pin){c.save();c.translate(X(6),Y(.11));c.rotate(-.23);rect(-18,0,36,4,'#ffd486');rect(-22,-5,11,12,'#fff1bb');c.restore()}
+rect(X(11.45),Y(1.84),110,108,drawn?'#96dcc77a':'#94b5af2a');c.strokeStyle=drawn?'#adffe1':'#859698';c.lineWidth=3;c.strokeRect(X(11.45),Y(1.84),110,108);
+for(let [a,h] of L.ogham){if(!show&&a===26.7)continue;rect(X(a)-11,Y(h)-23,22,38,'#c3bca2');rect(X(a)-8,Y(h)-19,3,29,'#fbe4ad')}
+if(hero.naturalWidth){c.save();c.translate(X(x),Y(y));c.scale(dir,1);let w=210*hero.width/hero.height;c.drawImage(hero,-w/2,-210,w,210);c.restore()}
+if(el('#marks').checked){
+rect(0,0,1920,74,'#0b1217df');for(let i=0;i<=48;i+=2){if(X(i)<26||X(i)>1894)continue;text(i+'',X(i),45,'#a6c1ba',23);rect(X(i),60,2,14,'#71948e')}
+for(const [a,t] of [[1,'落门'],[6,'发簪'],[12,'涂鸦'],[17.5,'壁龛'],[20.6,'显形'],[26.7,'浮石'],[36,'石牌'],[39.5,'高台'],[45.9,'字门']]){
+let b=X(a);if(b<74||b>1846)continue;rect(b-72,113,144,53,'#10191fe0');text(t,b,149);rect(b-1,166,2,52,'#d8b978')}
+}
+el('output').textContent='x '+x.toFixed(2);slider.value=x;
+el('#msg').textContent=y<-.1?'坑底 · 靠左跳回，不扣存在值':x<4.75?'从门槛向右走':x<7.25?pin?'奥伊芯的发簪 · 已查看':'E　查看发簪':Math.abs(x-12)<1.25?drawn?'涂鸦 · 已查看':'E　查看涂鸦':x>=19.2&&x<=22&&!show?'Q　让三块浮石显形':x>=22&&x<31.4?'深坑　9.4 u':x>43?'四槽字门 · 本次试排终点':'脚底高度　'+y.toFixed(2)+' u';
+}
+let start=performance.now(),acc=0;
+function frame(t){acc+=Math.min(.1,(t-start)/1000);start=t;while(acc>=.02){tick();acc-=.02}render();requestAnimationFrame(frame)}
+requestAnimationFrame(frame);
+</script></html>

@@ -1,0 +1,30 @@
+# 第二章 · 可操作石廊场景参考
+
+**2026-12-14　门框 R01**　[负责人提供的 Discord 四格截图](S3_gate_frame_r01_grid_capture.png) · [R06 试摆](../../../TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r06/README.md)。左下 U3 取横梁与右柱，右上 U2 留作仰视参考。负责人已认可 R06 浏览器试排。保留 930 × 1096 四格截图供复现。两张放大原图均为 3584 × 5376 PNG，按横梁斜度和柱身裂纹核对后从 MJ_ref 根目录改名移入，移动前后 SHA-256 一致。[门框准备词](../../../TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r05/S3_gate_frame_r01_discord.txt)
+
+| 资产与用途 | 原下载名 | SHA-256 |
+|---|---|---|
+| [左下 U3 正面门框](S3_gate_frame_r01_U3_download_v1.png) | psamead_One_isolated_megalithic_stone_doorframe_inside_an_Irish_45ff6958-c922-4190-bab1-866f30017053.png | 32EFCAD3F87AE7C96E3484EC7C80C84C7F3188C0E19481ECFCEC7D7FE44866B4 |
+| [右上 U2 仰视参考](S3_gate_frame_r01_U2_download_v1.png) | psamead_One_isolated_megalithic_stone_doorframe_inside_an_Irish_0d2e0593-d985-43df-ab7d-d6f04775818a.png | A895512645FB5EEEFF977F2A7D42F328CCF88DF78C766E1574A9E0A106BB0193 |
+
+2026-12-13 收到负责人下载的两张 L2 墙面放大图。与[墙面四格](../../../TechArtAsset/Scenes/S3_TombCorridor/2026-12-13_section1_r02/Wall_R01_Discord_owner.png)逐张核对后，从 MJ_ref 根目录原样移动并改名。均为 7616 × 2560 PNG，移动前后 SHA-256 一致。此目录用于可操作关卡，过门两镜仍在 [Slideshow](../../Slideshow/S3_Threshold_v1/README.md)。
+
+| 资产与用途 | 原下载名 | SHA-256 |
+|---|---|---|
+| [左下 U3](S3_L2_wall_r01_U3_download_v1.png) · 入口暖光、倾斜石板、右侧大石面 | psamead_One_continuous_rear_wall_of_a_low_Irish_passage_tomb_se_b392e764-28bd-401d-b6c7-3ddbff010ad4.png | 861F4D6EC4875CFF0E01E5894E521B9C1B483599A752C45C17834E759911C282 |
+| [左上 U1](S3_L2_wall_r01_U1_download_v1.png) · 青灰斜石，供深处对照 | psamead_One_continuous_rear_wall_of_a_low_Irish_passage_tomb_se_73ece8c6-2434-4615-9484-e85c4253ad1c.png | 8E694AEDFC8DB209F523F3A34AB2D34E7751B0D1A0BDC54282D12C5AEE71024C |
+
+[石墙准备词](../../../TechArtAsset/Scenes/S3_TombCorridor/2026-12-12_playable_r01/S3_L2_wall_r01_discord.txt) · [石板路准备词](../../../TechArtAsset/Scenes/S3_TombCorridor/2026-12-12_playable_r01/S3_L3_floor_r01_discord.txt) · [现场试排](../../../TechArtAsset/Scenes/S3_TombCorridor/2026-12-13_section1_r03/index.html)
+
+[石板路四格](S3_L3_floor_r01_owner_grid.png)为负责人提供的 Discord 截图，原文件 codex-clipboard-8516c411-fc75-43d7-b98f-3ffd93cbf905.png，SHA-256 为 4877162B33D611BE7F57D1182200A1ADEF3A1728E55E496660EB74CFABF766C9。建议先放大左下 U3 做短台与沟沿，再看右下 U4 的长石板。上排两张边线倾斜更明显。原图的平整石板可以按接缝分段，由关卡决定高低和宽度。保留火、发簪、人物和路沿各自的层。
+
+上方链接为设计端准备文本。实际提交的参数、生成时间与 Bot 任务号未见完整回执，文件名中的 UUID 按下载记录保存。四格用于回溯，L3 放大件见下表。放大、选用、正式切片和 Unity 验收分别记录。
+
+## L3 石板放大原图 · 2026-12-13
+
+原始 PNG 均为 9792 × 1984。从 MJ_ref 根目录按四格中的接缝和岩层核对，移动前后散列一致。[R04 暖光与隐板试排](../../../TechArtAsset/Scenes/S3_TombCorridor/2026-12-13_section1_r04/index.html)按路段取样，原图未被裁改。
+
+| 素材 | 原始下载文件名 | SHA-256 |
+|---|---|---|
+| [左下 U3 短石板](S3_L3_floor_r01_U3_download_v1.png) | psamead_One_isolated_horizontal_strip_of_worn_flagstone_floorin_2cf235ba-f18b-4163-822a-4cc4cbac5cea.png | B0115FB0B713F1496A618AE39CD5D7EC89802CB49BE76D4EBAF9020890F24E0A |
+| [右下 U4 长石板](S3_L3_floor_r01_U4_download_v1.png) | psamead_One_isolated_horizontal_strip_of_worn_flagstone_floorin_9a38c969-db10-4317-989c-f505c904fa26.png | A339DD37C88E42DB0148EDD9D744509CCB0C2219137BCA6829C3C4324F98E082 |

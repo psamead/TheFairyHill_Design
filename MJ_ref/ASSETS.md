@@ -1,5 +1,13 @@
 # MJ_ref 图片资产清单（ASSETS）
 
+**2026-12-14　[石廊六图及准备词增补](../TechnicalArt/石廊第一节_从封门到拾簪_R06_2026-12-14.docx)**　[工作站五图包](../TechnicalArt/unity_drop/2026-12-14_S3_Corridor_Section1_R01/README.md)取门框 U3、墙 U3 和 U1、路 U3 和 U4。U2 门框只存档。
+
+**2026-12-14　[石廊门框四格与试摆](Scenes/S3_TombCorridor_v1/README.md)**　门框 U3 与墙 U3、路 U3 是三组独立素材。[U3 正面门框](Scenes/S3_TombCorridor_v1/S3_gate_frame_r01_U3_download_v1.png) 和 [U2 仰视参考](Scenes/S3_TombCorridor_v1/S3_gate_frame_r01_U2_download_v1.png) 放大原图已归档。
+
+**2026-12-14　石廊选用顺序**　[入口暖墙 U3、短板 U3，深处冷墙 U1、长板 U4](Scenes/S3_TombCorridor_v1/README.md)。[v2.4 图解](../StoryDesign/妖精丘陵_故事v2.4_石廊与里世界的记忆_2026-12-14.docx)。分段设计已确认，未新增生成任务或 Unity 切片验收。
+
+**2026-12-13 石廊 L2**　[负责人四格原图](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-13_section1_r02/Wall_R01_Discord_owner.png) · [准备词与状态](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-13_section1_r02/README.md)。[石墙 U3、U1 与石板 U3、U4 四张放大原图及原名对照](Scenes/S3_TombCorridor_v1/README.md)。古代两人沿用下表 ANCIENT 两张作角色参考，尚无新增正式人物图。
+
 **2026-12-12 · S3 石廊前景手修 v7**　采用负责人修过的墨线和两块新增石片。[当前带字画面](Slideshow/S3_Threshold_v1/S3_02_corridor_caption_review_r05.png) · [源稿与分层](Slideshow/S3_Threshold_v1/README.md) · [附录 B 与 Prompt 第 7 章补页 r04](Slideshow/S3_Threshold_v1/S3_threshold_asset_index_r04.docx)。
 
 **2026-12-11 · S3 洞内前景石**　[近景石 U4，7616 × 2560](Slideshow/S3_Threshold_v1/S3_02_foreground_slate_U4_download_v1.png) 的长扁石、双层叠石已分别合入 [v6 审阅图](Slideshow/S3_Threshold_v1/S3_02_corridor_caption_review_r04.png)。[附录 B 与 Prompt 第 7 章补页 r03](Slideshow/S3_Threshold_v1/S3_threshold_asset_index_r03.docx)

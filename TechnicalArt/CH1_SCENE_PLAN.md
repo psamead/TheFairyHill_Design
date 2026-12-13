@@ -1,5 +1,11 @@
 # 妖精丘陵 · 第一章场景制作计划 v1（S1 / 森林小径 / S2 / S3 + S4 规划，2026-10-26）
 
+**首轮 Unity 范围**　[石廊第一节 R01](../CommandForAgentToInitialRun/2026-12-14_S3_Corridor_Section1_R01_Unity.md) 采用 R06 的两屏 38.4u，发簪在 23.8u，终点 37.6u。下文 48u 旧灰盒与首次发光的旧叙述保留作沿革。森林已完成首次破障。
+
+**2026-12-14　[S3 第一节照明 R06](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r06/README.md)**　保留 R05 首步时序，独立漏光贴合横石左上的斜缝，点火后按角色离门距离减弱暖光。[蓝火与铁十字原生点光组件](S3_Corridor_R06/README.md)待接入。
+
+**2026-12-14　S3 首节时序以 [R05](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r05/README.md) 为准。** 先漏光并等玩家真正迈步，蓝火才亮，随后十字微光随行。光照独立于 Q 和想象之眼。
+
 > 先读：`TechnicalArt/SCENE_SCALE_SPEC.md`（比例与跳跃尺度）。流程依据：技术美术方案第 3 章「背景制作流程」与 `ART_HANDOFF.md` §5.1（原作者 L7/66 稿只作参考、按需简化）。
 > 每个场景都有：灰盒布局图 `<Scene>_graybox_v1.png` + 布局数据 `<Scene>_layout_v1.json`（单位 u，给 Unity / Codex 搭灰盒用），都在 `TechArtAsset/Scenes/<Scene>/`。
 > 布局总表与生成脚本：`TechnicalArt/tools/ch1_layout_v1.json`、`make_graybox.py`、`validate_layout.py`（检查缺口、台阶、净空是否符合尺度规则；v1 已全部通过）。
@@ -74,6 +80,8 @@ hand-painted storybook illustration, soft watercolor and gouache texture, gentle
 
 ### 3.3 S2 古墓入口（`S2_TombEntrance`）
 
+**2026-12-12 实机接续**　当前 S2 路线为林边一镜、第二章章封、坡脚、先刻石后鞋印、过门触发 S3 两镜。R10 正中读石用正背面，金光持续至鞋印调查回正，草垛用于坡顶遮缝。工作站已有实机证据，待负责人试玩。有关时序、布局、站位和原报见 [R09–R10 开发记录](S2_PLAYTEST_R09_R10_DEVELOPMENT_2026-12-12.md)。下文保留灰盒计划。
+
 - **节拍**：0–6u 平地 → 6–12u 上坡（升 1.5u）；①坡上蹲看奥伊芯的小脚印（x≈8.5）；②查看三螺旋刻石（x≈13.6–16.6，可跳过）；③白石英外墙中央的门洞（x≈24，1.6×3.4u）发青光，走进去切到 S3。
 - **借用 S02**：三曲枝刻石放在门前、门洞居中的构图。**简化**：外墙只用大块白石英 + 灰石，螺旋纹只刻在一块刻石上（这是视觉焦点）；门洞内只有青光和一点雾，不画内部。
 - **层**：L0 暮紫天空 + 第一颗星；L1 远丘；L2 古墓白石英外墙与草顶（墙上没有可踩的地方）；L3 山坡、刻石、门槛；L4 近处长草剪影。门洞青光用 Unity 2D Light 做，不画死在图上。
@@ -81,6 +89,14 @@ hand-painted storybook illustration, soft watercolor and gouache texture, gentle
 - **补层 prompt**：L1 `empty grassy hills under a violet dusk sky`；L2（擦掉刻石后）`plain grassy slope in front of a white quartz wall`。
 
 ### 3.4 S3 古墓石廊（`S3_TombCorridor`）
+
+**2026-12-13　第一节 R04**　[石缝余光、隐板与坠落规则](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-13_section1_r04/README.md)。沿用 R03 沟宽和落脚高度，隐去两沟底部的石板，浅槽保持可见。短石暖光换成长石冷光，拾簪平台保持平稳。2026-12-14 [v2.4 已确认](../StoryDesign/S3_OVERLAP_EXISTENCE_2026-12-14.md)。第一节无扣值，后续真断路先示范再结算，位置与参数待定。
+
+**2026-12-13　第一节 R03**　[草图、坐标与跳沟测试](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-13_section1_r03/README.md)。按负责人剖面图加浅槽、高低台和缓坡，复用森林 1.4u 走跳窄沟与 2.6u 跑跳宽沟。落底能往两侧跳出。拾簪前下一级，记忆返场后再助跑过宽沟。第一节均可用普通跳完成，第二节才考虑浮石。
+
+**2026-12-13 v2.3 优先**　[两节与第一节试排](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-13_section1_r02/README.md)。第一节按村庄 38.4u 试排，封门后火亮才受惊，拾簪触发回忆。第二节方向见[确认记录](../StoryDesign/S3_STORY_DECISIONS_2026-12-13.md)。下列旧坐标、48u 总长、初次十字光和 12 月 9 日待审问题留作历史对照。
+
+**2026-12-12 试排更新**　[48u 试排、分层尺寸及实机接入检查](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-12_playable_r01/README.md)。现为第二章，门外绿光和洞内 v7 已有故事 Scene，森林已教过 Iron Pulse。下文首次发光、全景合画词、章次和音乐重新起播属历史方案。当前先画石墙，再取单独路面。互动件对齐世界坐标，石牌文字另叠。
 
 - **节拍**：①进门后入口石块落下（回头受惊）；②x≈6 拾到奥伊芯的发卡 → 记忆 + 家传十字第一次发光；③x≈12 墙上两个小女孩的涂鸦（记忆碎片）；1.8u 壁龛台上第 1 块石牌；④x≈20.6 面对 9.4u 深坑举起十字架 → 3 块幻象浮石显形（高 0.6 / 1.2 / 0.6u，间距 1.4–1.5u），第 2 块石牌在中间浮石上方；掉下去后从坑底跳回左侧坑沿（高 2.0u，正好一次满跳；**不扣存在值**，2026-10-27 定）；x≈36 地上第 3 块石牌；2.0u 高台上第 4 块；⑤x≈45 欧甘字门，放入 4 块石牌拼字开门。
 - **借用 S03**：青绿妖火火把（挂墙 2.4–2.8u 高，每 7–10u 一支）；墙上两个小女孩的涂鸦。**简化**：墙砖只在可行走层附近画清楚，往上逐渐融进暗部；火把是主光源，画面其他地方保持暗。

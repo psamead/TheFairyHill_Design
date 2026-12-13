@@ -1,6 +1,14 @@
 # Agent 任务单索引与写法
 
-**2026-12-12 · S3 入墓两镜 Git 与 LFS 收尾**　[工作站收尾执行单](2026-12-12_S3_Threshold_Story_R01_Git_LFS_Closeout_Unity.md)，待回传远端 SHA。
+**2026-12-14　工作站当前执行入口，待接单**　[石廊第一节 Unity R01](2026-12-14_S3_Corridor_Section1_R01_Unity.md)。先推基线，不推 LFS。视频 R02 复测已并入本单，再按 R06 设计接入关卡并回传实机证据。
+
+**2026-12-12 · S3 视频 R02 原记录，已并入上单**　[门外 MP4 重导与实测](2026-12-12_S3_Threshold_Video_R02_Unity.md)。已预放入工作站，保留 v3 文件名。
+
+**2026-12-12 · S2 试玩 R10 已回报，待负责人试玩**　[正背面读石、鞋印持续闪烁、坡顶草垛原执行单](2026-12-12_S2_Playtest_R10_Unity.md) · [工作站原报与实录](../ForDesignScreenShot/2026-12-12_for-s2-playtest-r10/README.md)。
+
+**2026-12-12 · S2 试玩 R09 已回报**　[原执行单](2026-12-12_S2_Playtest_R09_Unity.md) · [实机原报](../ForDesignScreenShot/2026-12-12_for-s2-playtest-r09/S2_Playtest_R09.md)。
+
+**2026-12-12 · S3 入墓两镜 Git 与 LFS 收尾已回报**　[工作站收尾执行单](2026-12-12_S3_Threshold_Story_R01_Git_LFS_Closeout_Unity.md)。Unity 实现 2f9e744，回报 454a8a2，45 份媒体和归档文件随 Git 提交，LFS 待传 0。
 
 **2026-12-12 · S3 入墓两镜 R01 已回报**　[原执行单](2026-12-12_S3_Threshold_Story_R01_Unity.md) · [工作站原报及证据](../ForDesignScreenShot/2026-12-12_for-s3-threshold-story-r01/README.md)。
 

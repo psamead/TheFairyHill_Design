@@ -1,5 +1,7 @@
 # 妖精丘陵 · 角色比例与跳跃尺度 v1（2026-10-26）
 
+**2026-12-14　v2.4 补充**　[承重和真坠落](../StoryDesign/S3_OVERLAP_EXISTENCE_2026-12-14.md)。下文安全坑尺度适用于可见浅槽与隐板。石廊 R04 沟宽 1.4 / 2.6u，板在路面下 1.6 / 1.8u。隐板始终承重。只有后续单独指定、已展示风险的断路才会扣值。
+
 > 用途：第一章场景（S1 / 森林小径 / S2 / S3，及 S4 规划）的出图、拆层、灰盒与 Unity 手感，都用这里的数字。
 > 参照图：`TechArtAsset/Scenes/_Scale/SCALE_REF_Ch1_v1.png`（由 `TechnicalArt/tools/make_scale_ref.py` 生成）。
 > 角色参照：`TechArtAsset/Characters/Niamh/Niamh_side_static_v3.png`（从 `MJ_ref/Niamh_v3_turnaround.png` 朝右侧面抠出的静态图，透明底）。骨骼动画做好前，场景合成、灰盒和截图都用这张图代替角色。

@@ -1,5 +1,7 @@
 # S2 古墓入口 R07 · 线索图文与鞋印金光
 
+2026-12-12 试玩后，鞋印金光从 1 秒延至 2 秒的要求与背身读石试装见 [R09 执行单](2026-12-12_S2_Playtest_R09_Unity.md)。以下保留 R07 原时序。
+
 本轮已回传工程报告 Docs/S2_Playtest_R07.md。下一项为 [R08 古墓入口三叶草收集](2026-12-09_S2_Playtest_R08_Shamrocks_Unity.md)。
 
 **2026-12-09 · TheFairyHill2D 工作站执行，负责人看片。状态为待接单。** 在实际打开的 Unity 工程内按项目 AGENTS.md 与设计仓 TechnicalArt/UNITY_AGENT_RULES.md 实施。上一轮[执行单](2026-12-09_S2_Playtest_R06_Satchel_Note_Unity.md)对应工程报告 Docs/S2_Playtest_R06.md。R06 已验证站姿俯身与恢复、两条文字笔记及门槛条件。派单时工程 HEAD 为 `47ba479`，工作区已有修改。开始前核对实际版本和手调值，保留已有角色、镜头、HUD 与场景布局。

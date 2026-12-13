@@ -1,5 +1,15 @@
 <!-- 美术交接文件：给新对话（美术宣传 + 技术美术）、Codex 和日后追踪用。2026-10-12 由故事框架对话拆出。 -->
 
+**2026-12-14　石廊第一节 · 负责人认可设计试排**　[五页图解](TechnicalArt/石廊第一节_从封门到拾簪_R06_2026-12-14.docx) · [R06 试排](TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r06/index.html) · [Unity 第一节 R01](CommandForAgentToInitialRun/2026-12-14_S3_Corridor_Section1_R01_Unity.md)。先推工作站现有 Git 基线，再查过门视频 R02，进入 38.4u 石廊，拾簪后到终点。共享包已校验，待工作站接单和实机回报。本轮不上传 LFS 对象，素材从共享目录取用。
+
+**2026-12-14　石廊第一节 R05**　[试排](TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r05/index.html) · [动作与照明](TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r05/README.md) · [石门框 MJ 准备词](TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r05/S3_gate_frame_r01_discord.txt)。负责人调整时序，门口暖光 → 急闭全黑 → 高处与门缝漏光 → 等首步 → 悬空蓝火起 → 十字微光随行。沿用隐板与牵挂。待负责人看样，未发 Unity 任务。
+
+**2026-12-14　v2.4 已确认**　[图解第 5–7 节](StoryDesign/妖精丘陵_故事v2.4_石廊与里世界的记忆_2026-12-14.docx) · [制作与验收](StoryDesign/S3_OVERLAP_EXISTENCE_2026-12-14.md)。门洞直射光与顶石余光分开控制，入口 U3 暖墙和短板向 U1 冷墙、U4 长板过渡。发簪留暖光。隐板的落尘、脚底短光、石响、显形图层与承重面分别验证。遗忘只模糊当下回忆，保留原炭画和已存记录。
+
+**2026-12-13　石廊分节**　[场景与四格](TechArtAsset/Scenes/S3_TombCorridor/2026-12-13_section1_r02/README.md) · [世界观确认](StoryDesign/S3_STORY_DECISIONS_2026-12-13.md)。[石墙 U3 / U1 与石板 U3 / U4 放大原件](MJ_ref/Scenes/S3_TombCorridor_v1/README.md)已归档。[余光与隐板试排](TechArtAsset/Scenes/S3_TombCorridor/2026-12-13_section1_r04/README.md)用短石板和长石板对照浅槽、沟沿和低台。炭画、千年前两人的影像、墙光分层。奥伊芯花化时保留她能认出妮芙的细节。
+
+**2026-12-12　S2 读石转身与坡顶草垛**　R10 中央正背面取自妮芙 v3 四视图，清过左缘。两侧用既有 U2 斜背面。草垛沿用路沿切片 B，按坡顶层 1∶1 移动。工作站已回传，正中刻纹遮挡及草垛软边待负责人看片。[透明图与来源](ForDesignScreenShot/2026-12-12_for-s2-playtest-r10/README.md) · [实机对照与规格](TechnicalArt/S2_PLAYTEST_R09_R10_DEVELOPMENT_2026-12-12.md)
+
 **2026-12-08 · 古墓入口分层交接**　沿用 v13 的手绘刻石、七枚鞋印和门光，加长道路并补齐近草。设计母版 13 层，Unity 用 12 层，人物取常驻角色。源稿、切片和预留见[分层布局](TechArtAsset/Scenes/S2_TombEntrance/2026-12-07_road_stitch_preview/S2_parallax_r01/README.md)。[制作和实机记录](TechnicalArt/S2_TOMB_ENTRANCE_DEVELOPMENT_2026-12-08.md)。
 
 **2026-12-03 · 铁十字回忆美术交接**　FP01 v4、FP02 v2、FP03 胸前光 v2 和 FP04 森林破障 v1 已接入。九张运行时图片包含四张底图、两套星芒与断弧，以及一张共用光环。[原件与历史版本](MJ_ref/Slideshow/Iron_Pulse_Memory_v1/README.md) · [制作与试玩图解](TechnicalArt/铁十字回忆四镜_制作与试玩图解_2026-12-03.docx) · [镜序、来源与工作站结论](TechnicalArt/IRON_PULSE_FOUR_PAGES_2026-12-03.md)。

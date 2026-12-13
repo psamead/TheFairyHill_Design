@@ -1,5 +1,7 @@
 # 村庄提示与丘陵古墓入口开发记录
 
+**12 月 12 日续记**　本文留存 R04–R08 的原始时序。鞋印时长、读石姿势及过门后两镜以 [R09–R10 开发记录](S2_PLAYTEST_R09_R10_DEVELOPMENT_2026-12-12.md)和 [S3 记录](S3_THRESHOLD_STORY_DEVELOPMENT_2026-12-12.md)为准。
+
 2026-12-09。负责人已试玩本次村庄修订，反馈「改完这一版没什么问题」。古墓入口的图文线索与三叶草也分别收到试玩确认。本页记录设计调整、工作站实测和下一段剧情的起点。
 
 [三页试玩图解](村庄与古墓入口_线索采集与试玩收尾_2026-12-09.docx)　[六段连续实机录像与对照图](../ForDesignScreenShot/2026-12-09_playtest_closeout/README.md)　[工作站任务时间线](../CommandForAgentToInitialRun/README.md)

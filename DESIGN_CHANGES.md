@@ -4,6 +4,8 @@
 
 # DESIGN_CHANGES：设定变更记录与流程
 
+**2026-12-14　R06 设计确认**　[五页图解](TechnicalArt/石廊第一节_从封门到拾簪_R06_2026-12-14.docx) · [R06 试排](TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r06/index.html) · [Unity 第一节 R01](CommandForAgentToInitialRun/2026-12-14_S3_Corridor_Section1_R01_Unity.md)。沿用故事 v2.4。门落后留出黑场和待步，首步引火，铁十字应光。门框另取 U3，U2 留作仰视参考。点光脚本只通过独立编译，新增关卡与 R02 复测合并派单。
+
 ## 2026-11-30　第一章试玩修订与文档变更
 
 本轮慢走与十字光图解、挎包材质补页已按[人读 Word 统一版式](TechnicalArt/人读Word文档统一版式规范.md)复核并调整。图解改用编号标题、两列检查表和带来源的居中图注，材质补页统一标题、表格和页码。原版归档于 TechnicalArt/deprecated。执行单、交接与知识库沿用项目 Markdown 规范。
@@ -23,7 +25,7 @@
 
 | 领域 | 以此为准 | 负责的对话项 |
 |---|---|---|
-| 故事、世界观、角色关系、结局 | `STORY_BIBLE.md`（当前 v2.2） | 故事框架 |
+| 故事、世界观、角色关系、结局 | `STORY_BIBLE.md`（当前 v2.4） · [概念设计](StoryDesign/妖精丘陵_概念设计说明_故事v2.4_2026-12-14.docx) · [Demo 实施说明](StoryDesign/妖精丘陵_Demo设计与开发实施说明_v2.4_2026-12-14.docx) | 故事框架 |
 | 玩法、Demo 范围、系统 | `handoff.md`、`DEMO_IMPLEMENTATION_PLAN.md` | 故事框架 |
 | 美术风格、规格、资产管线 | `ART_HANDOFF.md`、`TechnicalArt/` 中的技术美术方案 | 美术 |
 | 宣传美术 | `ART_DIRECTION.md` | 美术 |
@@ -43,6 +45,10 @@
 
 | 日期 | 变更 | 原因 / 来源 | 影响的文件 | 状态 |
 |---|---|---|---|---|
+| 2026-12-13 | v2.4。石缝余光、短石到长石、两界重叠、隐板与真坠落、牵挂维持存在 | 负责人圈出 R03 窄沟，提出两界对应，确认 R04 提议。替代旧稿的归零即同化 | [第一节 R04](TechArtAsset/Scenes/S3_TombCorridor/2026-12-13_section1_r04/README.md) · 故事 §8.13、Demo、挎包、关卡、分镜、交接、知识库 | 已完成 2026-12-14 [设定与确认记录](StoryDesign/S3_OVERLAP_EXISTENCE_2026-12-14.md)。森林选点、扣值参数、显形技能与完整版分支待定 |
+| 2026-12-13 | v2.3。石廊分两节，第一节封门、火起、拾簪回忆。奥伊芯的自画像逐渐开花，完全同化后成为里世界的花与灵。石灵唤起先祖往事 | 负责人补充并认可。取代 12 月 9 日仅以一句观察收束的提案 | [故事](STORY_BIBLE.md) · [人读增补](StoryDesign/妖精丘陵_故事v2.3_石廊与里世界的记忆_2026-12-13.docx) · [分节与试玩](TechArtAsset/Scenes/S3_TombCorridor/2026-12-13_section1_r02/README.md) · 章节计划、挎包、交接与美术索引 | [剧情、镜头提议和机制已确认并归档](StoryDesign/S3_STORY_DECISIONS_2026-12-13.md)。花形、时长、坐标与触发距离待试，第二节谜题待补。保留原有契约与结局条件 |
+| 2026-12-12 | S2 到达改为林边一镜。读石正中用正背面，两侧用斜背面。鞋印金光延至恢复侧立，坡顶加草垛遮缝 | 两轮负责人试玩标注与工作站回传 | [开发记录与设计规格](TechnicalArt/S2_PLAYTEST_R09_R10_DEVELOPMENT_2026-12-12.md) · [实机对照](ForDesignScreenShot/2026-12-12_for-s2-playtest-r10/README.md) | R09、R10 已接入并在 Editor 验证，待负责人试玩 |
+| 2026-12-09 | 建议把 S3 发簪旁的「第一次发光」改为妮芙凭随身物确认奥伊芯曾进墓。发簪归属、短回想与圣物反应由负责人定 | S3 接续设计草案。森林正式四页已演出胸前发光，返场后完成首次破障 | [S3 开场审阅稿](TechnicalArt/CH1_SCENE_PLAN.md#s3-开场审阅稿-2026-12-09)；确认后再同步 Demo 计划、对应人读规格与后续灰盒 | 提议，待负责人审阅 |
 | 2026-12-02 | 森林入口增加三镜过场，确立每段故事独立 Scene 与序章统一字幕规则 | 负责人实机反馈及最终确认 | [幻灯片制作规则](TechnicalArt/SLIDESHOW_PRODUCTION_RULES.md) · [实机归档](ForDesignScreenShot/2026-12-02_for-forest-entry-accepted/README.md) | 已实施、实测和确认 |
 | 2026-12-01 | 森林首次 Q 出射前试排托付与断绳回想；S3 发卡事件的「第一次发光」措辞待协调 | v2.2 的托付和断绳事实、已验收的 R05 森林出射 | [两页试装与依据](TechnicalArt/FIRST_IRON_PULSE_STORY_2026-12-01.md)；若确认改写 S3，再同步 Demo 计划与场景计划 | 字幕与镜头试排，S3 改写提议 |
 | 2026-11-19 | 采用黄昏草坡双人画作为游戏内故事插画的画风基准，存档单人分层合成与描摹方法 | 负责人选定实机开场截图所示的风格 | TechnicalArt/STORYBOARD_KNOWLEDGE_BASE.md、ART_HANDOFF.md、STORYBOARD_RESUME.md、Opening_v1 制作与生成记录 | 画风基准已确认，制作方法已归档 |

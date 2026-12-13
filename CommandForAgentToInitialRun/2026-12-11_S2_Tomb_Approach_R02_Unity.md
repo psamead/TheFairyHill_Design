@@ -1,5 +1,7 @@
 # S2 到达 R02 · 墓口字幕与坡脚起步
 
+本轮已回报。负责人试玩后要求移出第二镜，见 [S2 试玩 R09](2026-12-12_S2_Playtest_R09_Unity.md)。以下保留原任务。
+
 2026-12-11，负责人已确认本轮范围，供 TheFairyHill2D 工作站 Codex 实施并回报。基线为[R01 执行单](2026-12-10_S2_Tomb_Approach_Story_Unity.md)与[实机回报](../ForDesignScreenShot/2026-12-10_for-s2-tomb-approach-story-r01/S2_Tomb_Approach_Story_R01.md)。字幕位置在独立故事 Scene `Ch2_S2_TombApproachStory` 使用的序列数据中调整；出生点和新增幸运草在章封之后的可操作关卡 `Ch2_S2_TombEntrance` 中调整。运行素材沿用 R01。开工先按工程 AGENTS.md 核对当前数据、保存场景及未提交的手调值。
 
 ## 1. 第二镜字幕上移

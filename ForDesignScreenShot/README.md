@@ -1,5 +1,40 @@
 # ForDesignScreenShot · 设计核对截图
 
+**2026-12-14　[第一节图解](../TechnicalArt/石廊第一节_从封门到拾簪_R06_2026-12-14.docx) · [实机验收范围](../CommandForAgentToInitialRun/2026-12-14_S3_Corridor_Section1_R01_Unity.md)**　R06 获负责人认可。以下 R04–R06 是设计端试排，工作站证据待回传。根目录只留索引，反馈按日期、对象和轮次归档，同名按内容和 SHA-256 区分。
+
+[2026-12-14　石廊 R06 石缝移位、U3 门框与随身点光对照](2026-12-14_for-s3-point-light-r06/README.md)
+
+[2026-12-14　石廊 R05 入口标注与首步蓝火、十字光对照](2026-12-14_for-s3-first-step-r05/README.md)
+
+[2026-12-13　石廊第一节 R03 圈注与 R04 浏览器隐板试排](2026-12-13_for-s3-section1-terrain/README.md)
+
+2026-12-12 · [晚间 1.PNG 原件与去重记录](2026-12-12_for-s3-threshold-video-r02/README.md)记录门外视频警告，和早先归档的 1.PNG 不同。[R02 检查记录](../TechnicalArt/unity_drop/2026-12-12_S3_Threshold_Video_R02/README.md)。
+
+2026-12-12 · [S2 试玩 R10 反馈、原报与实机](2026-12-12_for-s2-playtest-r10/README.md)。正背面、鞋印收光和坡顶草垛已实测，待负责人试玩。
+
+2026-12-12 · [S2 试玩 R09 原图、原报与实机](2026-12-12_for-s2-playtest-r09/README.md) · [S3 入墓两镜与负责人原图](2026-12-12_for-s3-threshold-story-r01/README.md)。
+
+## 12 月 12 日根目录编号图归档
+
+九张照片按画面内容及 SHA-256 核对，参考下表定位原文件。R09 和 R10 共用图 4 作为返修前的站位参照。以后用日期和轮次目录存放反馈，沿用原图编号时在各轮 README 中记录。
+
+| 原编号 | 归档位置 |
+| --- | --- |
+| 1、5 | S3 R01 [预览结束页](2026-12-12_for-s3-threshold-story-r01/01_owner_preview_ending.png)与[门外故事镜](2026-12-12_for-s3-threshold-story-r01/05_owner_exterior_story.png) |
+| 2、3、4 | S2 R09 [鞋印](2026-12-12_for-s2-playtest-r09/01_shoeprints.png)、[旧墓门](2026-12-12_for-s2-playtest-r09/02_old_tomb_door.png)、[读石](2026-12-12_for-s2-playtest-r09/03_stone_pose.png) |
+| 6、7 | S2 R10 [鞋印侧立](2026-12-12_for-s2-playtest-r10/06.PNG)与[俯身参考](2026-12-12_for-s2-playtest-r10/07_shoeprint_bend_context.png) |
+| 8、9 | S2 R10 [原网页站位](2026-12-12_for-s2-playtest-r10/08_stone_preview_context.png)与[接缝红圈](2026-12-12_for-s2-playtest-r10/09.PNG) |
+
+## 早期试玩归档
+
+2026-12-11 · [S2 到达 R02 负责人标注与原名对照](2026-12-11_for-s2-tomb-approach-r02/README.md) · [第二镜字幕上移](2026-12-11_for-s2-tomb-approach-r02/01_tomb_caption_raise_owner.png) · [坡脚出生点与新增幸运草](2026-12-11_for-s2-tomb-approach-r02/02_slope_spawn_shamrock_owner.png)。
+
+2026-12-10 · [森林出口至 S2 墓丘两镜 R01 工作站回报](2026-12-10_for-s2-tomb-approach-story-r01/S2_Tomb_Approach_Story_R01.md) · [设计与实机对照](2026-12-10_for-s2-tomb-approach-story-r01/References/S2_Tomb_Approach_Story_R01/Design_and_Game_View.jpg)。报告按工程原文归档，其中 Assets 和 ProjectSettings 下的链接以 Unity 工程为根。
+
+2026-12-09 · [村门底部说明的负责人反馈图](2026-12-09_for-village-bottom-hints-review/README.md) · [古墓入口 R07 的 Note 与鞋印反馈图](2026-12-09_for-s2-r07-review/README.md) · [村庄与古墓入口工作站实机回传](2026-12-09_playtest_closeout/README.md)。
+
+2026-12-08–09 · 古墓入口较早各轮的负责人原图按派单归档。[R04 地面、坡面与提示](2026-12-08_for-s2-r04-review/README.md) · [R05 调查提示与路边草](2026-12-08_for-s2-r05-review/README.md) · [R06 俯身调查、Note 与金框](2026-12-09_for-s2-r06-review/README.md)。
+
 2026-12-04 · 三轮归档现已并入工作站实录。[四镜构图 R02](2026-12-04_for-iron-pulse-caption-r02/Workstation_review.md) · [七页字幕与 HUD R03](2026-12-04_for-story-captions-r03-and-shamrock-hud/Workstation_review.md) · [数字位置与大小 R04](2026-12-04_for-shamrock-number-r04/Workstation_review.md)。
 
 2026-12-04 · [幸运草计数 R04 位置标注及三镜字幕试色结论](2026-12-04_for-shamrock-number-r04/README.md)。

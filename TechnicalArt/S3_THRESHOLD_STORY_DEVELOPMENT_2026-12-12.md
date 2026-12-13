@@ -1,6 +1,10 @@
 # 第二章 S3 入墓两镜开发记录
 
-2026-12-12，供负责人、制作人员和后续 Agent 使用。R01 已在 Unity 6000.3.24f1 Windows Editor 验证，待负责人看片、试听及试玩。工作站的 Git 与 LFS 收尾待回传远端 SHA。[R01 原执行单](../CommandForAgentToInitialRun/2026-12-12_S3_Threshold_Story_R01_Unity.md) · [Git 与 LFS 收尾单](../CommandForAgentToInitialRun/2026-12-12_S3_Threshold_Story_R01_Git_LFS_Closeout_Unity.md) · [实机报告与录像](../ForDesignScreenShot/2026-12-12_for-s3-threshold-story-r01/README.md)
+**2026-12-14　后续出口**　[执行单](../CommandForAgentToInitialRun/2026-12-14_S3_Corridor_Section1_R01_Unity.md)先验证 R02，再将自然、翻页、镜间 Esc 统一接入石廊，结束页后移。下文的两镜后直接结束是原实机基线。
+
+**后续 R02**　[Windows 视频编码修订](unity_drop/2026-12-12_S3_Threshold_Video_R02/README.md)已放入工程，待 Editor 实测。[可操作石廊](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-12_playable_r01/README.md)进入设计试排。
+
+2026-12-12，供负责人、制作人员和后续 Agent 使用。R01 已在 Unity 6000.3.24f1 Windows Editor 验证。工作站已回报[实现 2f9e744](https://github.com/psamead/TheFairyHill2D/commit/2f9e74410bbe9cd88325d70778ff9f7359af5127)和收尾记录 454a8a2。Unity 端 45 份媒体和归档文件随 Git 提交，LFS 上传对象为 0。负责人试玩反馈涉及 [S2 到达与调查](../CommandForAgentToInitialRun/2026-12-12_S2_Playtest_R09_Unity.md)，S3 两镜的画面与听感仍待明确确认。[R01 原执行单](../CommandForAgentToInitialRun/2026-12-12_S3_Threshold_Story_R01_Unity.md) · [Git 与 LFS 收尾单](../CommandForAgentToInitialRun/2026-12-12_S3_Threshold_Story_R01_Git_LFS_Closeout_Unity.md) · [实机报告与录像](../ForDesignScreenShot/2026-12-12_for-s3-threshold-story-r01/README.md)
 
 ## 1. 从森林到石廊
 

@@ -1,5 +1,13 @@
 # 妖精丘陵 The Fairy Hills · 设计仓库
 
+**2026-12-14　石廊第一节 · 负责人认可设计试排**　[五页图解](TechnicalArt/石廊第一节_从封门到拾簪_R06_2026-12-14.docx) · [R06 试排](TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r06/index.html) · [Unity 第一节 R01](CommandForAgentToInitialRun/2026-12-14_S3_Corridor_Section1_R01_Unity.md)。先推工作站现有 Git 基线，再查过门视频 R02，进入 38.4u 石廊，拾簪后到终点。共享包已校验，待工作站接单和实机回报。本轮不上传 LFS 对象，素材从共享目录取用。
+
+**2026-12-14　故事 v2.4 · 两界重叠与牵挂**　[七页图解](StoryDesign/妖精丘陵_故事v2.4_石廊与里世界的记忆_2026-12-14.docx) · [概念设计 §8.13](StoryDesign/妖精丘陵_概念设计说明_故事v2.4_2026-12-14.docx) · [Demo 第 13 节](StoryDesign/妖精丘陵_Demo设计与开发实施说明_v2.4_2026-12-14.docx) · [决定与验收](StoryDesign/S3_OVERLAP_EXISTENCE_2026-12-14.md) · [第一节 R04](TechArtAsset/Scenes/S3_TombCorridor/2026-12-13_section1_r04/index.html)。第一节两道黑沟都有隐板。后续只在明确的真断路结算坠落代价。
+
+**2026-12-13　故事 v2.3 与第二章石廊**　[四页图解](StoryDesign/妖精丘陵_故事v2.3_石廊与里世界的记忆_2026-12-13.docx) · [概念设计 §8.12](StoryDesign/妖精丘陵_概念设计说明_故事v2.3_2026-12-13.docx) · [Demo 实施说明](StoryDesign/妖精丘陵_Demo设计与开发实施说明_v2.3_2026-12-13.docx) · [逐项确认记录](StoryDesign/S3_STORY_DECISIONS_2026-12-13.md) · [第一节余光与隐板 R04](TechArtAsset/Scenes/S3_TombCorridor/2026-12-13_section1_r04/index.html)。石廊分两节。第一节封门、火起、拾簪回忆。第二节保留石灵与先祖暗线，后续由负责人补充。
+
+**2026-12-12 · S2 古墓入口 R09–R10**　林边一镜接章封，刻石正中使用正背面，鞋印闪至侧立，坡顶增加草垛。已回传实录，待负责人试玩。[人读图解](TechnicalArt/古墓入口_刻石鞋印与坡顶修整_R09-R10_2026-12-12.docx) · [开发记录](TechnicalArt/S2_PLAYTEST_R09_R10_DEVELOPMENT_2026-12-12.md) · [R10 实机](ForDesignScreenShot/2026-12-12_for-s2-playtest-r10/README.md)
+
 **2026-12-09 试玩收尾。** 村庄底部提示已由负责人试玩确认。古墓入口的调查、笔记与三叶草可在六段实机录像中复查。[村庄与古墓入口试玩收尾](TechnicalArt/S2_VILLAGE_PLAYTEST_CLOSEOUT_2026-12-09.md)　[新对话入口](STORYBOARD_RESUME.md)。
 
 **2026-12-08 · 第二章古墓入口**　森林至古墓门槛已在 Unity 走通。R04 已派发，待复核靴底、坡面走跑及刻石提示。[人读图解](TechnicalArt/古墓入口_分层制作与试玩图解_2026-12-08.docx) · [制作和实机记录](TechnicalArt/S2_TOMB_ENTRANCE_DEVELOPMENT_2026-12-08.md)。

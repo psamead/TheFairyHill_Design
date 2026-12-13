@@ -1,5 +1,23 @@
 # Midjourney prompting — lessons from Lantern Keeper and Fairy Hills
 
+**2026-12-14　门框、墙和路分三次取材**　[图解附录 B 与提示词集第 7 章增补](TechnicalArt/石廊第一节_从封门到拾簪_R06_2026-12-14.docx)。写门框时先限正面视角、单个完整轮廓，再写横梁压住立石，门洞露出同色底。准备词用 2∶3、8.2、raw、s 80、sw 90，v7 作笔触参考。即使排除了透视，右上仍有仰角。以柱脚能否接上路面复核选图。记录素材名、格位和原文件哈希，不能只交代“用 U3”。
+
+**2026-12-14　[石门框准备词](TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r05/S3_gate_frame_r01_discord.txt)**　[负责人四格回图](MJ_ref/Scenes/S3_TombCorridor_v1/S3_gate_frame_r01_grid_capture.png) · [R06 试摆](TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r06/README.md)。v7 只作风格参考。侧视关卡先看横梁下沿和柱脚能否接上洞顶及地面。U3 厚梁、正面右柱可拆，U2 仰角强。活动门板、门缝余光和悬浮蓝火另做。[U3、U2 放大原图](MJ_ref/Scenes/S3_TombCorridor_v1/README.md)已归档，实际提交文本未核对。
+
+## 2026-12-14　墙和路要分别标格位
+
+同一关卡用了两套四格。交接时写 L2 墙 U3 → U1、L3 路 U3 → U4。用短板到长板的接缝变化表现秩序，门缝日光、青火、落尘和发簪高光留给分层。沿用[原始回图记录](MJ_ref/Scenes/S3_TombCorridor_v1/README.md)，本轮无新 Prompt。
+
+## 2026-12-13　石墙四格与动态光
+
+[原词、截图与选图记录](TechArtAsset/Scenes/S3_TombCorridor/2026-12-13_section1_r02/README.md)。左下 U3 的低顶、斜石和左暖光适合入口。左上 U1 的青灰适合深处。单图到手后在同一站位比较关灯和开灯，避免画死的高光先于火焰亮起。墙面、发簪与涂鸦分别取材。负责人提供的[两张 7616 × 2560 石墙与两张 9792 × 1984 石板原件](MJ_ref/Scenes/S3_TombCorridor_v1/README.md)已归档。Bot 实参和任务号未核实。石板路准备词要求平直横条，回图仍有斜边。[试排](TechArtAsset/Scenes/S3_TombCorridor/2026-12-13_section1_r03/README.md)先沿上沿取样、对齐脚底，再按石缝分段摆出高低。沟宽由关卡控制，保持落点与碰撞一致。[R04](TechArtAsset/Scenes/S3_TombCorridor/2026-12-13_section1_r04/README.md)取 U3 接缝密的短板作入口，深处转入 U4 长板。光照另做，发簪保留小范围暖色。
+
+## 2026-12-12　区分正背面和斜背面
+
+S2 读石需要一个短时停姿。R09 借用 S3 的 U2 斜背面，R10 正中取定稿四视图最右的正背面，两侧沿用 U2。按游戏比例合回三站位检查发扣、披风纹饰、双靴落点与遮挡。裁自多人物图时，在深底查相邻人物的碎片、发梢间的底色和靴间空隙。R10 左缘的两块发梢有负责人圈注与清理后的透明稿。这个回合由已有原画完成，生成回执栏无新增记录。[抠图与实机对照](ForDesignScreenShot/2026-12-12_for-s2-playtest-r10/README.md)
+
+需要补一张正背面时，人物四视图负责身份和衣装，单张站位草图负责轴线与落脚。正文只改朝向，可从 “Full-body orthographic rear view, head and shoulders square to the stone directly ahead, both boots planted on one baseline, centered clover clasp, hands resting at her sides.” 开始，继续写入原体型、发型、金线披风和可抠的净色背景。三分之四背面另写肩部与脸颊可见范围。例句供后续拟稿，提交的正文、参数、实际上传参考和 Bot Job ID 按实际记录另存。
+
 ## 2026-12-12　石廊笔触与近景石组
 
 写洞内背景时，先用低顶、倾斜立石、左侧入口暖光和地面小火交代结构，取原作者图中的巨石与妖火。取单独近景石时，同时提供干净的石组侧影与一张近景墨线局部。正文让墨线在崩角加重，顺石棱收细，从裂口分出短线，石面保留大色块。R03 回图右下 U4 的叠石接缝到实际画幅仍可辨。取可裁切的石片，再用分层合成决定遮挡，负责人补线和加石后形成 v7。[石廊准备词](MJ_ref/Slideshow/S3_Threshold_v1/S3_corridor_first_view_r02_discord.txt) · [R03 准备词](MJ_ref/Slideshow/S3_Threshold_v1/S3_02_foreground_ink_stones_r03_discord.txt) · [R03 回图](MJ_ref/Slideshow/S3_Threshold_v1/S3_02_foreground_slate_r03_grid.png)

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>里世界的第一束火　石廊第一节</title>
+<style>
+@font-face{font-family:Fondamento;src:url('../../../../TechnicalArt/fonts/Fondamento-Regular.ttf')}
+*{box-sizing:border-box}body{background:#11191a;color:#efe3c2;font:15px/1.6 'Microsoft YaHei',sans-serif;margin:0}
+main{width:min(96vw,131vh,1200px);margin:3vh auto}header,nav,footer{display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:space-between}h1{font:normal 26px Georgia,serif;margin:4px 0}small,footer{color:#abc0b9;font-size:13px}button,select{color:#efdfb7;background:#21302f;padding:6px 12px;border:1px solid #50655e;border-radius:4px;font:inherit;cursor:pointer}button:hover{background:#385650}canvas{width:100%;display:block;border:1px solid #344842;margin:13px 0}input{width:100%;accent-color:#d5ad66;margin:12px 0}#go{background:#e3c589;color:#1d2320}#state{margin-right:auto}a{color:#e3c589}
+</style>
+<main><header><h1>石廊第一节　<small>封门与发簪　/　试排 02</small></h1><select aria-label="石墙样张"><option value="2">U3　暖光入口</option><option value="0">U1　青灰斜石</option><option value="1">U2　浅色立石</option><option value="3">U4　宽面横石</option></select><button id="replay">从头播放</button></header>
+<canvas tabindex="0" width="1600" height="900" aria-label="第一节两屏设计试排"></canvas>
+<nav><b id="state"></b><button id="go">开始</button><button id="skip">跳过这段</button><button id="near">到闪光前</button><button id="recall">回看发簪</button></nav>
+<input type="range" min="2" max="37.6" step=".01" value="2" aria-label="试排站位">
+<footer><span>方向键或 A / D 跑　Shift 走　空格跳　E 拾簪　Esc 跳过</span><span>墙面取自四格截图，人物为静态占位，回忆借用开场画。<a href="README.md">制作记录</a></span></footer></main>
+<script>
+const $=s=>document.querySelector(s),cv=$('canvas'),c=cv.getContext('2d'),slider=$('input'),go=$('#go'),sel=$('select'),keys=new Set();
+function pic(src){const i=new Image();i.src=src;return i}
+const sheet=pic('Wall_R01_Discord_owner.png'),girl=pic('../../../Characters/Niamh/Niamh_side_static_v3.png'),memory=pic('../../../../MJ_ref/Slideshow/Opening_v1/OP03_running_to_trees_2026-11-22/OP03_U1_duo_layout_v6.png');
+const cells=[[24,131,913,258],[949,130,912,233],[25,451,914,251],[952,450,911,252]];
+const clamp=n=>Math.max(0,Math.min(1,n)),pin=23.8,unit=1600/19.2,floor=675;
+let mode='wait',t=0,x=2.7,y=0,v=0,dir=1,picked=false,now=0;
+function change(m){mode=m;t=0;keys.clear();slider.disabled=m!=='walk';$('#skip').disabled=!['door','fire','memory','pin'].includes(m);$('#recall').disabled=!picked;cv.focus({preventScroll:true})}
+function next(){if(mode==='wait'||mode==='end'){picked=false;x=2.7;y=v=0;dir=1;change('door')}
+else if(mode==='door')change('fire');else if(mode==='fire'||mode==='memory')change('walk');else if(mode==='pin')change('memory');
+else if(!picked&&Math.abs(x-pin)<1.4&&y===0){picked=true;change('pin')}}
+function skip(){if(['door','fire','pin','memory'].includes(mode))change('walk')}
+$('#skip').onclick=skip;go.onclick=next;$('#replay').onclick=()=>{mode='wait';next()};
+$('#near').onclick=()=>{picked=false;x=17;dir=1;y=v=0;change('walk')};$('#recall').onclick=()=>{if(picked){y=v=0;change('pin')}};
+sel.onchange=()=>cv.focus();slider.oninput=()=>{x=+slider.value;y=v=0};
+addEventListener('blur',()=>keys.clear());
+addEventListener('keyup',e=>{keys.delete(e.code);if(e.code==='Space'&&v>0)v*=.5});
+addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.metaKey||e.altKey||e.target===sel||e.key==='Tab')return;
+ if(e.target===slider&&e.code.startsWith('Arrow'))return;
+ if(e.code==='Escape'){skip();return}
+ if(e.code==='Space'||e.code.startsWith('Arrow'))e.preventDefault();
+ if(e.repeat)return;
+ if(mode!=='walk'){next();return}
+ keys.add(e.code);if(e.code==='KeyE')next();if(e.code==='Space'&&y===0)v=12;
+});
+function rect(x,y,w,h,k){c.fillStyle=k;c.fillRect(x,y,w,h)}
+function words(s,a,b,size,col='#efe3c2',align='center'){c.save();c.textAlign=align;c.font=size+'px Fondamento,Georgia,serif';c.fillStyle=col;c.shadowColor='#05070b';c.shadowBlur=8;c.fillText(s,a,b);c.restore()}
+function halo(a,b,r,k){let g=c.createRadialGradient(a,b,0,a,b,r);g.addColorStop(0,k);g.addColorStop(1,'transparent');rect(a-r,b-r,2*r,2*r,g)}
+function flower(a,b,r){c.save();c.translate(a,b);c.rotate(-.31);c.lineCap='round';c.lineWidth=r*.39;c.strokeStyle='#ba8147';c.beginPath();c.moveTo(-r*2,0);c.lineTo(r*2,0);c.stroke();c.translate(-1.4*r,0);for(let j=0;j<5;j++){c.rotate(Math.PI*.4);c.fillStyle='#f2d19a';c.beginPath();c.ellipse(0,r*.47,r*.24,r*(j===1?.25:.38),0,0,7);c.fill()}c.fillStyle='#955a27';c.beginPath();c.arc(0,0,.22*r,0,7);c.fill();c.restore()}
+function flame(a,b,i){
+ let s=now*4+i*7;c.save();c.translate(a,b);halo(0,0,310,'rgba(67,218,180,.46)');halo(0,0,96,'rgba(116,255,222,.65)');
+ rect(-22,0,44,9,'#334644');rect(-15,8,30,11,'#182327');
+ for(let j=0;j<3;j++){c.fillStyle=['#37b695','#7df1c5','#fffaca'][j];c.beginPath();c.moveTo(-16,0);c.bezierCurveTo(-26,-24,8,-30,11*Math.sin(s+j),-58+8*Math.cos(s));c.bezierCurveTo(3,-31,27,-16,13,0);c.fill();c.scale(.7,.75)}
+ c.restore()
+}
+function scene(){
+ let cam=Math.min(19.2,Math.max(0,x-8)),X=a=>(a-cam)*unit;
+ let light=mode==='door'||mode==='wait'?0:mode==='fire'?clamp(t*2):1;
+ let seal=mode==='wait'?0:mode==='door'?clamp((t-.35)/1.7):1;
+ rect(0,0,1600,900,'#0a1217');
+ if(sheet.naturalWidth)c.drawImage(sheet,...cells[+sel.value],-cam*unit*.5,4,2400,672);
+ rect(0,0,1600,676,'rgba(5,12,22,'+(.38+.51*seal-.25*light)+')');
+ let x0=X(0);rect(x0,240,151,435,'#eab977');rect(x0,240,151,435*seal,'#272a26');rect(x0+143,225,33,450,'#131c1e');rect(x0,171,212,84,'#1b2527');
+ if(seal<1)halo(x0+105,635,710*(1-seal)+1,'#ffd487ba');
+ rect(0,675,1600,225,'#111c20'); for(let i=0;i<25;i++){let a=X(i*1.6);rect(a,675,unit*1.6,4,'#98805d');rect(a+1,679,unit*1.6-3,21+i%4*4,'#373936')}
+ for(const [i,f] of [4.7,11.8,20,28.6,35.5].entries()){
+ let a=X(f),k=mode==='fire'?clamp((t-i*.24)*2):light;if(k<=0||a< -320||a>1920)continue;
+ c.save();c.globalAlpha=k;flame(a,465-i%2*26,i);c.translate(a,676);c.scale(1,.18);halo(0,0,228,'#a0e3b080');c.restore()}
+ if(!picked&&x>=14){let a=X(pin),pulse=Math.pow(.5+.5*Math.cos(4*now),4);flower(a,666,10);halo(a-12,665,30+42*pulse,'#ffdd88bb');words('✦',a-14,662,23+21*pulse)}
+ if(girl.naturalWidth){let height=2.1*unit,w=girl.width/girl.height*height;c.save();c.translate(X(x),floor-y*unit);c.scale(mode==='fire'&&t>.35&&t<2.3?-1:dir,1);c.drawImage(girl,-w/2,-height,w,height);c.restore()}
+ if(mode==='pin'){rect(0,0,1600,900,'#0a121abc');halo(800,415,433,'#cd935561');flower(800,415,125);words('One petal was always shorter.',800,726,39)}
+ if(mode==='memory'){if(memory.naturalWidth)c.drawImage(memory,0,0,1600,900);rect(0,725,1600,175,'#180d06a8');words('She liked it that way.',800,798,40)}
+ if(mode==='door')words('The last sliver of daylight slipped away.',857,160,37);
+ if(mode==='fire')words('Then the stones lit up.',857,160,37);
+ if(mode==='end')words('第一节试排结束',800,160,34);
+ if(mode==='walk'&&!picked&&Math.abs(x-pin)<1.4)words('E   Pick up the hairpin',X(pin),384,34);
+ if(['door','fire','pin','memory'].includes(mode))words('ANY KEY – NEXT · ESC – SKIP',1554,864,19,'#efe3c2','right');
+}
+function frame(ms){
+ let dt=Math.min(.05,ms/1000-now);now=ms/1000;t+=dt;
+ if(t>({door:3.2,fire:3.6,pin:3.2,memory:4.2}[mode]??Infinity))next();
+ if(mode==='walk'){
+ let d=Number(keys.has('KeyD')||keys.has('ArrowRight'))-Number(keys.has('KeyA')||keys.has('ArrowLeft'));
+ if(d)dir=d;x=Math.min(37.6,Math.max(2,x+d*dt*(keys.has('ShiftLeft')||keys.has('ShiftRight')?2.3:5.6)));
+ v-=(v>0?30:45)*dt;y=Math.max(0,y+dt*v);if(!y)v=0;if(x>=37.59&&picked&&!y)change('end')}
+ let near=Math.abs(x-pin)<1.4;
+ go.disabled=mode==='walk'&&(!near||picked||y>0);
+ go.textContent=({wait:'开始试排',walk:'E　拾起',end:'再看一次'})[mode]||'下一镜';slider.value=x;
+ $('#state').textContent=({wait:'承接洞内 v7',door:'01　门缝收光',fire:'02　火起，妮芙受惊回头',pin:'03　少了一点的花瓣',memory:'04　想起朋友（开场画占位）',end:'留给第二节'})[mode]||('x '+x.toFixed(1)+'　'+(picked?'沿着线索继续前进':x>pin+1.4?'闪光在身后，回头看看':x>=14?'地上有一点闪光':'循着火光向右走'));
+ scene();requestAnimationFrame(frame)
+}
+change('wait');requestAnimationFrame(frame)
+</script></html>

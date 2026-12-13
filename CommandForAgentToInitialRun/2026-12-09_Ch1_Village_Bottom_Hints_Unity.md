@@ -4,7 +4,7 @@
 
 ## 画面目标
 
-以[图 17 开门前](../ForDesignScreenShot/17.PNG)中 “Press E to push open the gate” 的底部居中位置为基准。[图 18 开门后](../ForDesignScreenShot/18.PNG)的 “The gate swings open.” 以及本节其他底部操作提示、短时反馈和说明都应在同一高度出现。文字切换时，两次金框的垂直中心重合，文字仍在各自框内居中，框宽随句长调整。
+以[图 17 开门前](../ForDesignScreenShot/2026-12-09_for-village-bottom-hints-review/01_gate_interaction_prompt.png)中 “Press E to push open the gate” 的底部居中位置为基准。[图 18 开门后](../ForDesignScreenShot/2026-12-09_for-village-bottom-hints-review/02_gate_open_feedback.png)的 “The gate swings open.” 以及本节其他底部操作提示、短时反馈和说明都应在同一高度出现。文字切换时，两次金框的垂直中心重合，文字仍在各自框内居中，框宽随句长调整。
 
 ## 工程接入
 

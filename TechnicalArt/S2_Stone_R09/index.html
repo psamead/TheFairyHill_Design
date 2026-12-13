@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>妮芙调查刻石 · S2 设计试排</title>
+<style>
+@font-face { font-family: Fondamento; src: url(../fonts/Fondamento-Regular.ttf) }
+* { box-sizing: border-box }
+body { margin: 0; background: #171b18; color: #f4e6c8; font: 16px/1.5 "Microsoft YaHei", sans-serif }
+main { width: min(100%, calc((100vh - 96px) * 16 / 9), 1600px); margin: auto }
+header, footer { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 16px; padding: 10px 12px }
+header span { margin-left: auto; color: #c6c5b3; font-size: 14px }
+section { position: relative; aspect-ratio: 16 / 9; overflow: hidden; container-type: inline-size; isolation: isolate }
+img { position: absolute; pointer-events: none }
+.layer { width: 250%; top: -5.55556% }
+.girl { bottom: 28.7037%; height: 19.4444%; left: 50%; transform: translateX(-50%); z-index: 11 }
+#rear { transform: translateX(-56%) }
+section.from-right #rear { transform: translateX(-44%) scaleX(-1) }
+section.from-right #side { transform: translateX(-50%) scaleX(-1) }
+#text { position: absolute; top: 40%; left: 50%; transform: translate(-50%,-50%); z-index: 14;
+   white-space: nowrap; color: #f4dfaa; background: #281907a8; border: .075cqw solid #e9ce88;
+   padding: .18cqw .6cqw; font: 2.62cqw/1.15 Fondamento, serif }
+button { font: inherit; padding: 5px 13px; background: transparent; color: inherit; border: 1px solid #867f69; border-radius: 4px; cursor: pointer }
+button[aria-pressed=true], button:hover { background: #e7d3a9; color: #29261e }
+label { display: flex; align-items: center; gap: 8px; margin-left: auto; font-size: 14px }
+input { accent-color: #d6b776; width: min(35vw,220px) }
+output { min-width: 6ch; font-variant-numeric: tabular-nums }
+@media(max-width: 760px) { main { width: 100% } header span, label { margin-left: 0 } }
+</style>
+<main>
+<header><strong>古墓入口 · 调查三旋纹刻石</strong><span>设计试排　按 E 查看 2.4 秒后恢复侧身</span></header>
+<section aria-label="刻石前的妮芙">
+  <img class="girl" id="side" hidden src="../../TechArtAsset/Characters/Niamh/Niamh_side_static_v3.png" alt="侧身">
+  <img class="girl" id="rear" src="../../MJ_ref/Slideshow/S3_Threshold_v1/S3_01_Niamh_back_standing_U2_cutout_v1.png" alt="背身朝右">
+  <div id="text">Three spirals are cut into the stone.</div>
+</section>
+<footer>
+  <button id="profile" aria-pressed="false">侧身</button>
+  <button id="back" aria-pressed="true">背身</button>
+  <button id="play">E　试播</button>
+  <label>站位 x <input type="range" id="position" min="21.8" max="24.9" step="0.05" value="22.65"><output></output></label>
+</footer>
+</main>
+<script>
+const scene = document.querySelector('section');
+const position = document.querySelector('#position');
+const profile = document.querySelector('#profile');
+const back = document.querySelector('#back');
+const play = document.querySelector('#play');
+const layerRoot = '../unity_drop/2026-12-07_S2_R03/Assets/_Project/Art/Backgrounds/S2_TombEntrance/R03/';
+const landscape = [
+  ['01_sky_ridges', .824], ['02_ridge_trees', .824], ['03_lower_hedge', .65],
+  ['04_entry', 1], ['05_crest', 1], ['06_tomb', 1], ['07_earth', 1],
+  ['08_road', 1], ['09_verge_r05', .98], ['10_shoeprints', 1],
+  ['12_oak', 1.15], ['13_foregrass', 1.3]
+];
+const layers = landscape.map(([name, travel]) => {
+  const image = new Image();
+  image.alt = '';
+  image.className = 'layer';
+  image.style.zIndex = parseInt(name, 10);
+  image.src = (name === '09_verge_r05' ? './' : layerRoot) + name + '.png';
+  scene.append(image);
+  return { image, travel };
+});
+function place() {
+  const x = Number(position.value);
+  scene.classList.toggle('from-right', x > 23.65);
+  document.querySelector('output').value = x.toFixed(2);
+  for (const {image, travel} of layers) {
+    const left = 960 + (x - 19.2) * 40 * travel - 384;
+    image.style.left = -left / 768 * 100 + '%';
+  }
+}
+let timer = null;
+function pose(showBack, showText = true) {
+  document.querySelector('#side').hidden = showBack;
+  document.querySelector('#rear').hidden = !showBack;
+  document.querySelector('#text').hidden = !showText;
+  profile.setAttribute('aria-pressed', String(!showBack));
+  back.setAttribute('aria-pressed', String(showBack));
+}
+function selectPose(showBack) {
+  clearTimeout(timer);
+  timer = null;
+  pose(showBack);
+}
+function inspect() {
+  if (timer !== null) return;
+  pose(false, false);
+  timer = setTimeout(() => {
+    pose(true);
+    timer = setTimeout(() => {
+      pose(false, false);
+      timer = null;
+    }, 2400);
+  }, 400);
+}
+position.oninput = place;
+profile.onclick = () => selectPose(false);
+back.onclick = () => selectPose(true);
+play.onclick = inspect;
+document.addEventListener('keydown', event => {
+  if (event.code === 'KeyE' && !event.repeat) inspect();
+});
+place();
+</script>
+</html>
