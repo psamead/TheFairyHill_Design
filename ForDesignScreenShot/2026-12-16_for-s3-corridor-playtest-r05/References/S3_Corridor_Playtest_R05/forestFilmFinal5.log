@@ -1,0 +1,26 @@
+0.000 start 1920x1080 True
+0.803 staged (39.00, 0.00) 142056 notes False False cross False pulse False count 0 ID  pin False
+0.808 mixBytes 48000 Stereo
+1.890 run (40.79, 0.00)
+1.976 jump (41.24, 0.00) speed 5.6
+2.560 air (44.49, 1.53)
+3.016 land (46.62, 0.00) True
+3.971 snap discovery 3.16200899999239
+4.011 acquired (47.74, 0.00) paused=True HUD=False trigger=False
+4.403 full 0.9990427
+5.139 snap card 4.33018960000481
+8.413 release (47.74, 0.00) HUD=True state=142056 notes False False cross True pulse False count 2 ID (Assets/Scenes/Ch1_S1b_ForestPath.unity, ShamrockLight_08),(Assets/Scenes/Ch1_S1b_ForestPath.unity, ShamrockLight_09) pin False
+9.517 snap lesson 8.7088206000044
+9.519 lesson Iron Cross found. Press <link="key">G</link> to open your satchel.
+12.271 satchel=True cross=True
+12.274 snap satchel 11.4650694000011
+15.276 Q lesson True at (49.00, 0.00)
+15.278 snap Q 14.4694583000091
+15.574 gold page 0
+23.380 gold page 1
+27.382 gold page 2
+31.580 gold page 3
+42.425 wall cleared=True 142056 notes False False cross True pulse True count 2 ID (Assets/Scenes/Ch1_S1b_ForestPath.unity, ShamrockLight_08),(Assets/Scenes/Ch1_S1b_ForestPath.unity, ShamrockLight_09) pin False
+44.229 snap wall 43.4201354999968
+44.258 saved 1245 failures 0 time 43.3992288000009 mixBytes 16687104
+44.261 FINISHED forest

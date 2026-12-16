@@ -1,6 +1,32 @@
 # 妖精丘陵：新对话接续入口
 
-**2026-12-14　石廊第一节 · 负责人认可设计试排**　[五页图解](TechnicalArt/石廊第一节_从封门到拾簪_R06_2026-12-14.docx) · [R06 试排](TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r06/index.html) · [Unity 第一节 R01](CommandForAgentToInitialRun/2026-12-14_S3_Corridor_Section1_R01_Unity.md)。先推工作站现有 Git 基线，再查过门视频 R02，进入 38.4u 石廊，拾簪后到终点。共享包已校验，待工作站接单和实机回报。本轮不上传 LFS 对象，素材从共享目录取用。
+## 当前任务 · 2026-12-16 · 15 · R06 已登记，待工作站回报
+
+负责人已说「发完了」并授权派单。[六项试玩反馈](ForDesignScreenShot/2026-12-16_for-s3-corridor-r05-feedback/README.md)已归入[R06 唯一执行单](CommandForAgentToInitialRun/2026-12-16_S3_Corridor_Playtest_R06_Unity.md)。工作站 Docs/AI/UnityProjectContext.md 顶部已登记共享入口。设计端只写了接单提示，未改 Unity 实现。未收到接单回执前，不推定进程启动。不要重复派 R05 或 R06。
+
+**下一步**　读取工作站 Docs/S3_Corridor_Playtest_R06.md 和 Docs/References/S3_Corridor_Playtest_R06/。收到后按[截图归档规则](ForDesignScreenShot/README.md)复制报告和实录，按[反馈表](ForDesignScreenShot/2026-12-16_for-s3-corridor-r05-feedback/README.md)逐项复查，再交负责人试玩。重点区分首播与回看、环内与环外亮度、空板与静止承重。两章提示英文和衰减节奏待看实机。
+
+**基线与权限**　原工程本地 R05 渲染修正 a70757b、报告 21b3502。R05 [录像时间表](ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/README.md)仅供对照。负责人已授权本轮整理核查后推送设计仓既有与新增普通 Git 文件。LFS 上传及其指针提交仍暂停，网络工程不推送。共享目录可读取未发布的原图和影音。
+
+### 已完成的 R05 资料与历史记录
+
+**2026-12-16　森林拾取与石廊试玩 R05 已回报，待负责人试玩**　[十页图解](TechnicalArt/石廊与铁十字_设计开发复盘_R03-R05_2026-12-16.docx) · [PDF](TechnicalArt/石廊与铁十字_设计开发复盘_R03-R05_2026-12-16.pdf) · [石廊制作与提示词记录](TechnicalArt/S3_CORRIDOR_DESIGN_R03_R05_2026-12-16.md) · [两段录像与时间表](ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/README.md)。
+
+接手先看[唯一执行单](CommandForAgentToInitialRun/2026-12-16_S3_Corridor_Playtest_R05_Unity.md)、[R05 录像导读](ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/README.md) · [原报](ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/S3_Corridor_Playtest_R05.md)。Ch1_S1b_ForestPath 先展示断绳再提示 G。Ch2_S3_TombCorridor 顺序为 U1 → 01b → 实景星芒与光晕 → U4 → 返场点火 → 恢复控制。首步点火和短暂亮边已被替换。先收负责人试玩反馈，不重发已执行的任务。 以下为历次记录。
+
+**2026-12-16　石廊 01b 冷光预览 v1**　[R04 试玩反馈](ForDesignScreenShot/2026-12-16_for-s3-corridor-r04-feedback/README.md) 收集中。[R03 U3 高清原画、PhotoCraft 双格式和两段视频](MJ_ref/Slideshow/S3_Corridor_v1/01b_pulse_v1/README.md) 已归档。封门、十字、里火三镜只做设计试排。实机黑场另见反馈 02，尚未下发。
+
+**2026-12-15　石廊第一节 R04 已回报，待负责人试玩反馈**　[实录与原报](ForDesignScreenShot/2026-12-15_for-s3-corridor-playtest-r04/README.md) · [执行单](CommandForAgentToInitialRun/2026-12-15_S3_Corridor_Playtest_R04_Unity.md) · [反馈原图](ForDesignScreenShot/2026-12-15_for-s3-corridor-r03-feedback/README.md) · [拾簪交接包](TechnicalArt/unity_drop/2026-12-15_S3_Corridor_Playtest_R04/README.md)。封门字位下移，光脉后自动播 U4，返场再逐盏点火，取消首步触发。两处深沟补岩壁，拾簪三镜试装。回报 Docs/S3_Corridor_Playtest_R04.md。以下 R03 为历史基线。
+
+**2026-12-15　石廊第一节 R03 已回报，待负责人试玩反馈**　[工作站原报与实录](ForDesignScreenShot/2026-12-15_for-s3-corridor-playtest-r03/README.md) · [执行单](CommandForAgentToInitialRun/2026-12-14_S3_Corridor_Playtest_R03_Unity.md) · [拾簪回忆三镜试排 R03](MJ_ref/Slideshow/S3_Hairpin_Memory_v1/preview_r03.html) · [放大原图与分层稿](MJ_ref/Slideshow/S3_Hairpin_Memory_v1/README.md)。实录仍为银簪 v3 加 OP03 占位。画花 U1、戴簪 U3 合 U2 侧脸为本地待审稿，奥伊芯眼睛为咖啡色。
+
+**2026-12-15　石廊开场 [R02 预览](MJ_ref/Slideshow/S3_Corridor_v1/preview_r02/index.html)**　[第二镜原图](MJ_ref/Slideshow/S3_Corridor_v1/README.md)已归档。负责人选定第二轮 U4，保留远端石板路与火光。U2、U3 供参考。预览 R02 已交 R03 工作站单取用，实机回报见上。
+
+**2026-12-14　石廊开场两幅幻灯片**　封门、里火照亮石廊。实机黑场由胸前铁十字发出一次淡蓝光脉。[试玩返修与验收](CommandForAgentToInitialRun/2026-12-14_S3_Corridor_Playtest_R03_Unity.md) · [生图准备词](TechnicalArt/S3_Corridor_Playtest_R03_MJ_2026-12-14.md)。
+
+**2026-12-14　石廊第一节 · [工作站 R01 原报与实录](ForDesignScreenShot/2026-12-14_for-s3-corridor-section1-r01/README.md) 已收回。** 负责人选定[奥伊芯银色红花发簪 v3](TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_hairpin_r05/README.md)。已预置[横版贴图](TechnicalArt/unity_drop/2026-12-14_S3_Corridor_Hairpin_R02/README.md)，地面和回忆第一页共用。[R02 核对单](CommandForAgentToInitialRun/2026-12-14_S3_Corridor_Hairpin_R02_Unity.md) 已随 R03 核对，关卡整体待试玩。
+
+**石廊第一节 · 设计试排已认可**　[五页图解](TechnicalArt/石廊第一节_从封门到拾簪_R06_2026-12-14.docx) · [R06 试排](TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r06/index.html) · [Unity 第一节 R01](CommandForAgentToInitialRun/2026-12-14_S3_Corridor_Section1_R01_Unity.md)。
 
 **2026-12-14　石廊第一节 R05**　[试排](TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r05/index.html) · [动作与照明](TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r05/README.md) · [石门框 MJ 准备词](TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r05/S3_gate_frame_r01_discord.txt)。负责人调整时序，门口暖光 → 急闭全黑 → 高处与门缝漏光 → 等首步 → 悬空蓝火起 → 十字微光随行。沿用隐板与牵挂。待负责人看样，未发 Unity 任务。
 

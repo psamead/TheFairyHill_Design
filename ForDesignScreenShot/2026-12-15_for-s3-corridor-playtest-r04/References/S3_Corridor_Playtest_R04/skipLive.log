@@ -1,0 +1,19 @@
+0.000 start 1280x720 True
+0.002 source -42660 S3_TombCorridor_BGM_v1_loop 0.3 114777
+0.002 U1 lit=0 left=False x=2.7 age=0 chest=0 seep=0 alpha=1 HUD=False -42660 S3_TombCorridor_BGM_v1_loop 0.3 114777
+0.057 stable U1 The stone sealed the way back. size=42 lines=1 center=(906.67, 316.67, 0.00) nav=20 0.8745098 alpha=1
+3.747 gate lit=0 left=False x=2.7 age=0 chest=0 seep=0 alpha=0.0006528986 HUD=False -42660 S3_TombCorridor_BGM_v1_loop 0.3 279417
+3.757 pulse lit=0 left=False x=2.7 age=0 chest=0.44 seep=0 alpha=0 HUD=False -42660 S3_TombCorridor_BGM_v1_loop 0.3 280358
+5.506 gate lit=0 left=False x=2.7 age=0 chest=0.44 seep=1 alpha=0 HUD=False -42660 S3_TombCorridor_BGM_v1_loop 0.3 357503
+5.514 U4 lit=0 left=False x=2.7 age=0 chest=0.44 seep=1 alpha=0.001127211 HUD=False -42660 S3_TombCorridor_BGM_v1_loop 0.3 357503
+6.607 stable U4 Then the stones lit up. size=42 lines=1 center=(873.33, 581.33, 0.00) nav=20 0.8745098 alpha=1
+10.299 gate lit=0 left=False x=2.7 age=0 chest=0.44 seep=1 alpha=0.0009147765 HUD=False -42660 S3_TombCorridor_BGM_v1_loop 0.3 568243
+10.307 return lit=0 left=False x=2.7 age=0 chest=0.44 seep=1 alpha=0 HUD=False -42660 S3_TombCorridor_BGM_v1_loop 0.3 568243
+10.715 return lit=1 left=False x=2.7 age=0.007565399 chest=0.44 seep=1 alpha=0 HUD=False -42660 S3_TombCorridor_BGM_v1_loop 0.3 587059
+10.868 return lit=1 left=True x=2.7 age=0.1608119 chest=0.44 seep=0.9827181 alpha=0 HUD=False -42660 S3_TombCorridor_BGM_v1_loop 0.3 594585
+10.997 return lit=2 left=True x=2.7 age=0.2893679 chest=0.44 seep=0.8957486 alpha=0 HUD=False -42660 S3_TombCorridor_BGM_v1_loop 0.3 599289
+11.084 Esc return alpha=0 age=0.291943
+11.334 ready S3 111924 notes False False cross True pulse True count 0 ID  pin False music -42660 S3_TombCorridor_BGM_v1_loop 0.3 614342 (2.70, 0.01) listeners 1 camera 1 players 1 global 1
+11.335 story loaded=False flames=5 lights=5 age=1.794065 left=False chest=0.44 sunlight=False door=(0.72, 3.17, 0.00) curtain=0 HUD=True leaks=0
+12.513 move (5.84, 0.09)
+12.514 FINISHED abort=True age=2.974054 lock=False

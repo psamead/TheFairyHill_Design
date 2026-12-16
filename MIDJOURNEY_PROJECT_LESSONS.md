@@ -1,5 +1,17 @@
 # Midjourney prompting — lessons from Lantern Keeper and Fairy Hills
 
+**2026-12-16　石廊与拾簪**　[第 7 节完整原文、回图与选图](TechnicalArt/S3_CORRIDOR_DESIGN_R03_R05_2026-12-16.md)。锁正面吊坠时先约束相机等高正视，再限定只有吊坠轻斜。线条对、角度偏时单独补构图参考。试色和闪光从稳定底画分层处理。挑通道时用缩小图检查最后一处光之后的路面。双人镜先按动作与对视选底，再借另一格的侧脸，逐人核对眼色。记录镜次、轮次和 U 位，准备稿参数单列。
+
+**2026-12-15　[里火照廊第二镜](MJ_ref/Slideshow/S3_Corridor_v1/README.md)**　负责人选定 02:11 右下 U4。判断引路效果时，沿近处火光看向最远一簇火，检查中间能否辨认出连续的石板路。左下 U3 两侧虽有火，中央全黑仍像一道障碍。后续生图和调色可以让远处渐暗，同时保留路面受光。
+
+**2026-12-14　[石廊蓝火与地形四格](MJ_ref/Scenes/S3_TombCorridor_v1/Playtest_R03/README.md)**　两组蓝火都能看出焰尖变化，但新图火芯面积偏大。选帧时把原火放在旁边，按相同火芯高度比较亮度和底部位置。沟壑要能切出两侧岩壁，石板要能沿可站立的水平边勾光。各图的推荐用途待放大验证。
+
+**2026-12-14　[发簪 R05](MJ_ref/Scenes/S3_TombCorridor_v1/Hairpin_R05/README.md)**　R04 写“below the knot”，花落在簪颈。R05 准备词改写为“directly over the central crossing”，并指定左右两环横展。回图中四朵花都上移，U4 横展最接近草图，U1 银灰最清楚。分别检查轮廓与色温，别把其中一项满意当作两项都通过。短瓣等细节留给放大图核验。
+
+**2026-12-14　[发簪 R04](MJ_ref/Scenes/S3_TombCorridor_v1/Hairpin_R04/README.md)**　R03 四格都先读成大螺旋。想让结形主导轮廓，先写三尖朝向、带子的交穿和留空，再写花与簪杆的位置。把风格参考与结构草图区分开。R04 待回图。
+
+**2026-12-14　[发簪 R03 准备词](MJ_ref/Scenes/S3_TombCorridor_v1/Hairpin_R03/README.md)**　上轮强调木纹与金光，回图有连续亮边和实物投影。本轮用开场画约束线条与色块，饰纹小图只看穿插。先画无光本体，石廊与回忆复用同一轮廓。勾线效果待回图核实。
+
 **2026-12-14　门框、墙和路分三次取材**　[图解附录 B 与提示词集第 7 章增补](TechnicalArt/石廊第一节_从封门到拾簪_R06_2026-12-14.docx)。写门框时先限正面视角、单个完整轮廓，再写横梁压住立石，门洞露出同色底。准备词用 2∶3、8.2、raw、s 80、sw 90，v7 作笔触参考。即使排除了透视，右上仍有仰角。以柱脚能否接上路面复核选图。记录素材名、格位和原文件哈希，不能只交代“用 U3”。
 
 **2026-12-14　[石门框准备词](TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r05/S3_gate_frame_r01_discord.txt)**　[负责人四格回图](MJ_ref/Scenes/S3_TombCorridor_v1/S3_gate_frame_r01_grid_capture.png) · [R06 试摆](TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r06/README.md)。v7 只作风格参考。侧视关卡先看横梁下沿和柱脚能否接上洞顶及地面。U3 厚梁、正面右柱可拆，U2 仰角强。活动门板、门缝余光和悬浮蓝火另做。[U3、U2 放大原图](MJ_ref/Scenes/S3_TombCorridor_v1/README.md)已归档，实际提交文本未核对。

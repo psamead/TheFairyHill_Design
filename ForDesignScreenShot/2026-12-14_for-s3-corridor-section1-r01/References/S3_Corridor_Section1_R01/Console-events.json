@@ -1,0 +1,32 @@
+[
+  {
+    "seq": 6,
+    "timestampUtc": "2026-12-13T17:42:49.4564475Z",
+    "level": "error",
+    "message": "Failed to handle /api/exec request: Main thread operation timed out after 5000ms"
+  },
+  {
+    "seq": 7,
+    "timestampUtc": "2026-12-13T17:43:48.8994414Z",
+    "level": "warn",
+    "message": "Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus."
+  },
+  {
+    "seq": 8,
+    "timestampUtc": "2026-12-13T17:44:43.1383942Z",
+    "level": "warn",
+    "message": "Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus."
+  },
+  {
+    "seq": 9,
+    "timestampUtc": "2026-12-13T17:45:28.4722869Z",
+    "level": "warn",
+    "message": "Attempting to get `timeSamples` on an audio source that has a resource assigned that is not a clip is ignored!"
+  },
+  {
+    "seq": 10,
+    "timestampUtc": "2026-12-13T17:47:42.653628Z",
+    "level": "warn",
+    "message": "Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus."
+  }
+]

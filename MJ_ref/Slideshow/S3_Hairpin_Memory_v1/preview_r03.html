@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>短了一瓣 · 拾簪回忆 R03</title>
+<style>
+@font-face{font-family:book;src:url(../../../TechnicalArt/fonts/Fondamento-Regular.ttf)}
+*{box-sizing:border-box}body{margin:0;min-height:100svh;display:grid;place-items:center;background:radial-gradient(ellipse at top,#263830,#0c1514);color:#f5e9d0;font:14px/1.6 'Microsoft YaHei',sans-serif}
+main{width:min(95vw, max(650px,calc((100svh - 215px)*1.77778)),1520px);padding:16px 0}
+header,nav,footer,aside{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+h1{font:normal 27px SimSun,serif;margin:0;letter-spacing:.07em}small,footer{color:#b8c8bc;font-size:13px}
+button,a{color:inherit;font:inherit}button{border-radius:4px;border:1px solid #57695e;background:#1c302b;padding:6px 13px;cursor:pointer}button:hover,button[aria-pressed=true]{color:#ffda9f;border-color:#dbb77c}button:disabled{opacity:.4;cursor:auto}
+#play{color:#14211e;background:#e9c58b}figure{position:relative;margin:14px 0;aspect-ratio:16/9;container-type:inline-size;background:black;box-shadow:0 0 0 1px #55665a;overflow:hidden}
+img{width:100%;height:100%;object-fit:cover;display:block}figcaption{position:absolute;left:77.55%;top:70.65%;transform:translate(-50%,-50%);white-space:nowrap;font:2.35cqw/1.18 book,serif;color:#efe3c2;text-shadow:0 .08em .095em #050a10,0 0 .16em #050a10,0 .04em .28em #050a10,0 0 .42em #050a10}
+figure.first:after{content:"";position:absolute;inset:92% 0 0;background:#000}figure.hide.first:after{top:77%}
+.hide figcaption,figcaption:empty,[hidden]{display:none}
+aside{justify-content:center}footer{margin-top:12px;border-top:1px solid #40504a;padding-top:9px}
+@media(max-width:680px){button{padding:5px 8px}main{width:96vw}nav{justify-content:center}}
+</style></head>
+<body><main><header><div><h1>短了一瓣</h1><small>石廊第一节　/　拾簪回忆　·　合成试排 R03</small></div>
+<aside><button id="sub" aria-pressed="true">字幕开</button><button id="play">▶ 连看三镜</button></aside></header>
+<figure id="stage"><img id="image" alt=""><figcaption id="caption"></figcaption></figure>
+<nav><aside id="shots"><button>01　银簪</button><button>02　画花</button><button>03　戴上</button></aside>
+<aside><button id="orig">查看原图</button><button id="donor">U2 侧脸</button></aside></nav>
+<footer><span id="info" aria-live="polite"></span><a href="compare_r01.html">查看 R01 四格</a></footer>
+</main><script>
+const $=id=>document.getElementById(id),shots=[...$('shots').children],set=(b,v)=>b.setAttribute('aria-pressed',v);
+const frames=[
+['../../../ForDesignScreenShot/2026-12-15_for-s3-corridor-playtest-r03/References/S3_Corridor_Playtest_R03/natural_memory1.jpg','','银簪 v3　·　工作站 R03 实录首镜'],
+['S3_hairpin_painting_r02_composite_v1.png','S3_hairpin_painting_r01_U1_download_v1.png','画花　·　U1 换入银簪，收细红色笔尖'],
+['S3_hairpin_wearing_r03_composite_v1.png','S3_hairpin_wearing_r01_U3_download_v1.png','戴上　·　妮芙鬓发修整，字幕移至奥伊芯披肩处','S3_hairpin_wearing_r01_U2_download_v1.png']];
+let i=2,mode=0,playing=false,timer,sub=true;
+function show(n,m=0){
+ i=n;mode=m;let frame=frames[i],img=$('image');
+ img.src=frame[m===2?3:m];img.alt=m===2?'妮芙侧脸原图':frame[2];
+ $('stage').classList.toggle('first',i===0);$('stage').classList.toggle('hide',!sub);
+ $('caption').textContent=i===2&&!mode?'She liked it that way.':'';
+ $('info').textContent=mode===2?'戴上 U2　·　侧脸来源':mode?'MJ 放大原图　·　'+(i===1?'画花 U1':'戴上 U3'):frame[2];
+ $('orig').hidden=!i;$('donor').hidden=i!==2;$('orig').textContent=mode?'返回合成':'查看 '+(i===1?'U1':'U3')+' 原图';
+ set($('donor'),mode===2);shots.forEach((b,k)=>set(b,k===i));if(playing)img.animate([{opacity:0},{opacity:1}],400)
+}
+function stop(){clearTimeout(timer);playing=false;$('play').textContent='▶ 连看三镜'}
+function run(n){show(n);timer=setTimeout(()=>n===2?stop():run(n+1),[3500,3000,4200][n])}
+$('play').onclick=()=>{if(playing)return stop();playing=true;$('play').textContent='暂停';run(0)};
+$('sub').onclick=()=>{sub=!sub;set($('sub'),sub);$('sub').textContent=sub?'字幕开':'字幕关';$('stage').classList.toggle('hide',!sub)};
+$('orig').onclick=()=>{stop();show(i,mode?0:1)};$('donor').onclick=()=>{stop();show(2,mode===2?0:2)};
+shots.forEach((b,k)=>b.onclick=()=>{stop();show(k)});
+document.onkeydown=e=>{if(e.key==='Escape')stop();if(['ArrowLeft','ArrowRight'].includes(e.key)){stop();show((i+(e.key==='ArrowLeft'?2:1))%3)}};
+show(2);for(const f of frames.slice(0,2)){const im=new Image();im.src=f[0]}
+</script></body></html>

@@ -1,0 +1,24 @@
+0.000 start 1280x720 True
+0.002 source -76266 S3_TombCorridor_BGM_v1_loop 0.3 68678
+0.004 gate lit=0 plumes=0 sparks=0 cues=0 left=False x=2.7 age=0 chest=0 seep=0 alpha=0 HUD=False -76266 S3_TombCorridor_BGM_v1_loop 0.3 68678
+0.024 U1 lit=0 plumes=0 sparks=0 cues=0 left=False x=2.7 age=0 chest=0 seep=0 alpha=0.001508563 HUD=False -76266 S3_TombCorridor_BGM_v1_loop 0.3 69619
+1.117 stable U1 The stone sealed the way back. size=42 lines=1 center=(906.67, 316.67, 0.00) nav=20 0.8745098 alpha=1
+4.806 gate lit=0 plumes=0 sparks=0 cues=0 left=False x=2.7 age=0 chest=0 seep=0 alpha=0.0008157486 HUD=False -76266 S3_TombCorridor_BGM_v1_loop 0.3 280358
+4.814 cold lit=0 plumes=0 sparks=0 cues=0 left=False x=2.7 age=0 chest=0 seep=0 alpha=1 HUD=False -76266 S3_TombCorridor_BGM_v1_loop 0.3 280358
+7.515 pulse lit=0 plumes=0 sparks=0 cues=0 left=False x=2.7 age=0 chest=0.44 seep=0 alpha=0 HUD=False -76266 S3_TombCorridor_BGM_v1_loop 0.3 400780
+8.057 halo 1.329252 chest=(2.88, 1.30, 0.00)
+9.267 gate lit=0 plumes=0 sparks=0 cues=0 left=False x=2.7 age=0 chest=0.44 seep=1 alpha=0 HUD=False -76266 S3_TombCorridor_BGM_v1_loop 0.3 476985
+9.275 U4 lit=0 plumes=0 sparks=0 cues=0 left=False x=2.7 age=0 chest=0.44 seep=1 alpha=0.001154694 HUD=False -76266 S3_TombCorridor_BGM_v1_loop 0.3 477926
+10.368 stable U4 Then the stones lit up. size=42 lines=1 center=(873.33, 581.33, 0.00) nav=20 0.8745098 alpha=1
+14.059 gate lit=0 plumes=0 sparks=0 cues=0 left=False x=2.7 age=0 chest=0.44 seep=1 alpha=0.0009649331 HUD=False -76266 S3_TombCorridor_BGM_v1_loop 0.3 688665
+14.067 return lit=0 plumes=0 sparks=0 cues=0 left=False x=2.7 age=0 chest=0.44 seep=1 alpha=0 HUD=False -76266 S3_TombCorridor_BGM_v1_loop 0.3 688665
+14.472 return lit=0 plumes=1 sparks=1 cues=1 left=False x=2.7 age=0.002287302 chest=0.44 seep=1 alpha=0 HUD=False -76266 S3_TombCorridor_BGM_v1_loop 0.3 706540
+14.478 return lit=1 plumes=1 sparks=1 cues=1 left=False x=2.7 age=0.008426099 chest=0.44 seep=1 alpha=0 HUD=False -76266 S3_TombCorridor_BGM_v1_loop 0.3 707481
+14.631 return lit=1 plumes=1 sparks=1 cues=1 left=True x=2.7 age=0.1614375 chest=0.44 seep=0.9824581 alpha=0 HUD=False -76266 S3_TombCorridor_BGM_v1_loop 0.3 714067
+14.749 return lit=1 plumes=2 sparks=2 cues=2 left=True x=2.7 age=0.2804227 chest=0.44 seep=0.9037174 alpha=0 HUD=False -76266 S3_TombCorridor_BGM_v1_loop 0.3 718771
+14.757 return lit=2 plumes=2 sparks=2 cues=2 left=True x=2.7 age=0.2877907 chest=0.44 seep=0.8971714 alpha=0 HUD=False -76266 S3_TombCorridor_BGM_v1_loop 0.3 719711
+14.844 Esc return closeup=2.69885 remaining sunlight=False alpha=0 age=0.2900875
+15.097 ready S3 149742 notes False False cross True pulse True count 0 ID  pin False music -76266 S3_TombCorridor_BGM_v1_loop 0.3 734764 (2.70, 0.01) listeners 1 camera 1 players 1 global 1
+15.098 story loaded=False flames=5 lights=5 age=1.796361 left=False chest=0.44 sunlight=False door=(0.72, 3.17, 0.00) curtain=0 HUD=True leaks=0
+16.285 move (5.84, 0.09)
+16.286 FINISHED abort=True age=2.98549 lock=False

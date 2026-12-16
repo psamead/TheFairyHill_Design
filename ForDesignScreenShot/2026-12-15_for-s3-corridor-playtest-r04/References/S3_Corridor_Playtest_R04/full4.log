@@ -1,0 +1,101 @@
+0.000 start 1920x1080 True
+1.987 mixBytes 48000 Stereo
+2.540 ready (4.80, -0.26) 108282 notes False False cross True pulse True count 0 ID  pin False
+6.111 move (23.50, 1.31)
+8.524 108282 notes True False cross True pulse True count 5 ID (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04) pin False
+9.411 move (27.19, 1.31)
+14.469 108282 notes True True cross True pulse True count 5 ID (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04) pin False
+16.057 door 108282 notes True True cross True pulse True count 5 ID (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04) pin False
+16.058 page 0 A cold light shone beneath the hill. music 
+16.105 frame -1->0 black 1
+16.144 frame 0->1 black 0.8933333
+17.328 outside A cold light shone beneath the hill. 0.2431973
+17.331 snap outside 15.3429467999958
+18.438 frame 55->56 black 0
+18.606 frame 56->0 black 0
+20.506 page 1 A cold light shone beneath the hill. music -36788 S3_TombCorridor_BGM_v1_loop 0.3 194745
+21.817 inside Her footsteps echoed down the passage. 0.3 -36788 S3_TombCorridor_BGM_v1_loop 0.3 251193
+21.819 snap inside 19.8313658999978
+25.456 unload 108282 notes True True cross True pulse True count 5 ID (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04) pin False
+26.200 snap gate 24.2122165999899
+26.201 source -36788 S3_TombCorridor_BGM_v1_loop 0.3 444998
+26.202 gate lit=0 plumes=0 sparks=0 cues=0 left=False x=2.7 age=0 chest=0 seep=0 alpha=0 HUD=False -36788 S3_TombCorridor_BGM_v1_loop 0.3 444998
+27.063 U1 lit=0 plumes=0 sparks=0 cues=0 left=False x=2.7 age=0 chest=0 seep=0 alpha=0.00145335 HUD=False -36788 S3_TombCorridor_BGM_v1_loop 0.3 482630
+28.156 stable U1 The stone sealed the way back. size=42 lines=1 center=(1360.00, 475.00, 0.00) nav=20 0.8745098 alpha=1
+28.159 snap sealed 26.171228399995
+31.847 gate lit=0 plumes=0 sparks=0 cues=0 left=False x=2.7 age=0 chest=0 seep=0 alpha=0.0008490866 HUD=False -36788 S3_TombCorridor_BGM_v1_loop 0.3 693369
+31.858 pulse lit=0 plumes=0 sparks=0 cues=0 left=False x=2.7 age=0 chest=0.44 seep=0 alpha=0 HUD=False -36788 S3_TombCorridor_BGM_v1_loop 0.3 694310
+32.167 snap pulse 30.179235699994
+33.706 gate lit=0 plumes=0 sparks=0 cues=0 left=False x=2.7 age=0 chest=0.44 seep=1 alpha=0 HUD=False -36788 S3_TombCorridor_BGM_v1_loop 0.3 776159
+33.714 U4 lit=0 plumes=0 sparks=0 cues=0 left=False x=2.7 age=0 chest=0.44 seep=1 alpha=0.02497985 HUD=False -36788 S3_TombCorridor_BGM_v1_loop 0.3 776159
+34.785 stable U4 Then the stones lit up. size=42 lines=1 center=(1310.00, 872.00, 0.00) nav=20 0.8745098 alpha=1
+34.788 snap firepage 32.7999071999948
+38.471 gate lit=0 plumes=0 sparks=0 cues=0 left=False x=2.7 age=0 chest=0.44 seep=1 alpha=0.0003732386 HUD=False -36788 S3_TombCorridor_BGM_v1_loop 0.3 985017
+38.479 return lit=0 plumes=0 sparks=0 cues=0 left=False x=2.7 age=0 chest=0.44 seep=1 alpha=0 HUD=False -36788 S3_TombCorridor_BGM_v1_loop 0.3 985958
+38.482 snap dark 36.4940192999929
+38.884 return lit=0 plumes=1 sparks=1 cues=1 left=False x=2.7 age=0.004412401 chest=0.44 seep=1 alpha=0 HUD=False -36788 S3_TombCorridor_BGM_v1_loop 0.3 1003833
+38.886 snap dark 36.8981964999984
+38.887 return lit=1 plumes=1 sparks=1 cues=1 left=False x=2.7 age=0.007841 chest=0.44 seep=1 alpha=0 HUD=False -36788 S3_TombCorridor_BGM_v1_loop 0.3 1003833
+39.049 return lit=1 plumes=1 sparks=1 cues=1 left=True x=2.7 age=0.1678311 chest=0.44 seep=0.9796984 alpha=0 HUD=False -36788 S3_TombCorridor_BGM_v1_loop 0.3 1011359
+39.161 return lit=1 plumes=2 sparks=2 cues=2 left=True x=2.7 age=0.2820791 chest=0.44 seep=0.9022603 alpha=0 HUD=False -36788 S3_TombCorridor_BGM_v1_loop 0.3 1016063
+39.166 return lit=2 plumes=2 sparks=2 cues=2 left=True x=2.7 age=0.2880379 chest=0.44 seep=0.8969489 alpha=0 HUD=False -36788 S3_TombCorridor_BGM_v1_loop 0.3 1016063
+39.169 snap look 37.1809588999895
+39.442 return lit=2 plumes=3 sparks=3 cues=3 left=True x=2.7 age=0.561725 chest=0.44 seep=0.5798817 alpha=0 HUD=False -36788 S3_TombCorridor_BGM_v1_loop 0.3 1028294
+39.445 snap look 37.4569275999966
+39.450 return lit=3 plumes=3 sparks=3 cues=3 left=True x=2.7 age=0.5699935 chest=0.44 seep=0.5694749 alpha=0 HUD=False -36788 S3_TombCorridor_BGM_v1_loop 0.3 1029235
+39.721 return lit=3 plumes=4 sparks=4 cues=4 left=True x=2.7 age=0.8424421 chest=0.44 seep=0.2878353 alpha=0 HUD=False -36788 S3_TombCorridor_BGM_v1_loop 0.3 1040524
+39.726 return lit=4 plumes=4 sparks=4 cues=4 left=True x=2.7 age=0.8477219 chest=0.44 seep=0.2844263 alpha=0 HUD=False -36788 S3_TombCorridor_BGM_v1_loop 0.3 1041465
+39.800 return lit=4 plumes=4 sparks=4 cues=4 left=False x=2.7 age=0.922288 chest=0.44 seep=0.2489744 alpha=0 HUD=False -36788 S3_TombCorridor_BGM_v1_loop 0.3 1044287
+39.999 return lit=4 plumes=5 sparks=5 cues=5 left=False x=2.7 age=1.12049 chest=0.44 seep=0.24 alpha=0 HUD=False -36788 S3_TombCorridor_BGM_v1_loop 0.3 1052755
+40.007 return lit=5 plumes=5 sparks=5 cues=5 left=False x=2.7 age=1.128465 chest=0.44 seep=0.24 alpha=0 HUD=False -36788 S3_TombCorridor_BGM_v1_loop 0.3 1053695
+40.342 unload lit=5 plumes=5 sparks=5 cues=5 left=False x=2.7 age=1.463463 chest=0.44 seep=0.24 alpha=0 HUD=False -36788 S3_TombCorridor_BGM_v1_loop 0.3 1068748
+40.346 ready S3 108282 notes True True cross True pulse True count 5 ID (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04) pin False music -36788 S3_TombCorridor_BGM_v1_loop 0.3 1068748 (2.70, 0.01) listeners 1 camera 1 players 1 global 1
+40.347 story loaded=False flames=5 lights=5 age=1.465836 left=False chest=0.44 sunlight=False door=(0.72, 3.17, 0.00) curtain=0 HUD=True leaks=0
+40.652 snap still 38.6641428000003
+43.155 first D (2.70, 0.01) age=4.276711 -36788 S3_TombCorridor_BGM_v1_loop 0.3 1191993
+44.192 move (7.18, 0.22)
+44.193 daylight 0.05513201 at (7.18, 0.22) light 0.8913675 wall (0.00, 0.00, 0.00)
+44.195 snap seven 42.2070426999999
+44.647 run (7.18, 0.22)
+44.733 jump (7.63, 0.26) speed 5.5999
+45.315 air (10.88, 1.78)
+45.766 land (12.94, 0.29) True
+46.014 snap near 44.0257567999943
+46.014 run (14.02, 0.29)
+46.099 jump (14.43, 0.29) speed 5.156
+46.680 air (17.67, 1.81)
+47.184 land (20.13, 0.29) True
+47.188 snap pinFar 45.1997820999968
+48.051 wall moved (5.52, 0.00, 0.00)
+48.851 move (23.78, -0.40)
+48.854 snap prompt 46.865979299997
+49.755 before pin (23.78, -0.40) 108282 notes True True cross True pulse True count 5 ID (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04) pin False
+50.460 snap bend 48.4726166999899
+50.966 memory 1 Hairpin caption=One petal was always shorter. frame=True
+52.089 stable 1 size=44 center=(960.00, 162.00, 0.00) lines=1 alpha=1 nav=True
+52.092 snap memory1 50.1041697999899
+54.861 memory 2 S3_HM_02_Painting_R02 caption= frame=False
+55.982 stable 2 size=44 center=(960.00, 162.00, 0.00) lines=0 alpha=1 nav=True
+55.984 snap memory2 53.9963226999971
+58.264 memory 3 S3_HM_03_Wearing_R03 caption=She liked it that way. frame=False
+59.453 stable 3 size=45 center=(1489.00, 317.00, 0.00) lines=1 alpha=1 nav=True
+59.456 snap memory3 57.4686918999942
+63.282 released pin (23.78, -0.40) 0
+63.531 pin True at (23.78, -0.40) modal False age 24.65272 108282 notes True True cross True pulse True count 5 ID (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04) pin True
+63.533 snap return 61.545593399991
+64.137 snap relics 62.1491258000024
+64.138 Relics <size=115%><color=#F3D791>Silver Hairpin</color></size> One petal was always shorter. | <size=115%><color=#F3D791>Iron Cross</color></size> I left it with her. The cord has snapped, but the iron is whole.
+68.172 move (30.27, 0.21)
+68.174 snap wide 66.1867155999935
+68.175 run (30.27, 0.21)
+68.261 jump (30.72, 0.21) speed 5.6
+68.844 air (33.96, 1.73)
+69.338 land (36.42, 0.21) True
+70.531 arrived at (37.69, 0.21) end True
+70.532 ending 108282 notes True True cross True pulse True count 5 ID (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04) pin True
+70.535 snap end 68.5469503999921
+71.382 listener switch gap 12121 samples
+73.003 snap menu 71.0152805999969
+73.254 saved 2047 failures 0 time 71.0152628999931 mixBytes 27335368
+73.257 menu S3 lights 0 state False
+73.257 FINISHED MainMenu

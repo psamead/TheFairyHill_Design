@@ -1,5 +1,9 @@
 # 石廊故事、机制与镜头确认记录
 
+**2026-12-16　封门后先见十字，再见路**　保留封门 U1 与第二轮 U4，加入无字近景和黑场中的妮芙。U4 远处留下可走的石面。返场后才依次点亮五处里火，玩家无需摸黑迈步。银簪回忆依次是实物、画花、戴簪。[制作记录](../TechnicalArt/S3_CORRIDOR_DESIGN_R03_R05_2026-12-16.md) · [R05 录像导读](../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/README.md) · [原报](../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/S3_Corridor_Playtest_R05.md)
+
+> 2026-12-14 道具更新　石廊采用[银色红花发簪 v3](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_hairpin_r05/README.md)。下文木簪为旧方案。两人一起画花、短了一瓣和进入里世界才发出暖光的情节保留。
+
 > [v2.4 追加确认](S3_OVERLAP_EXISTENCE_2026-12-14.md)更新门光、两界接触和存在值。下文保留 v2.3 原始记录。
 
 2026 年 12 月 13 日。负责人在分节讨论及八处批注后确认采用下列提议。本文把剧情事实、演出方向和待试参数分别归档。供编剧、美术、音频与接手 Agent 使用。[人读图解](妖精丘陵_故事v2.3_石廊与里世界的记忆_2026-12-13.docx) · [故事设定](../STORY_BIBLE.md) · [第一节试排](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-13_section1_r02/README.md)

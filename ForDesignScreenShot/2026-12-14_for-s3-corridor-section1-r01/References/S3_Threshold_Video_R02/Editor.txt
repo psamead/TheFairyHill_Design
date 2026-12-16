@@ -1,0 +1,18 @@
+Editor.log bytes [60874, 69025)
+Start importing Assets/_Project/Art/Storyboards/S3_Threshold/S3_01_Threshold_Exterior_v3.mp4 using Guid(b1edfe2ce0729a942bd613786aea8db5) (VideoClipImporter) -> (artifact id: '6f3d973a911faff6a9af7a1d772387d9') in 0.1671755 seconds
+Loaded scene 'Assets/Scenes/Ch2_S2_TombEntrance.unity'
+Loaded scene 'Temp/__Backupscenes/0.backup'
+Loaded scene 'Assets/Scenes/Core_Persistent.unity'
+Loaded scene 'Assets/Scenes/Ch2_S3_ThresholdStory.unity'
+Loaded scene 'Assets/Scenes/MainMenu.unity'
+Loaded scene 'Temp/__Backupscenes/0.backup'
+Loaded scene 'Temp/__Backupscenes/0.backup'
+Loaded scene 'Assets/Scenes/Core_Persistent.unity'
+Loaded scene 'Assets/Scenes/Ch2_S3_ThresholdStory.unity'
+Loaded scene 'Assets/Scenes/MainMenu.unity'
+Loaded scene 'Temp/__Backupscenes/0.backup'
+Loaded scene 'Temp/__Backupscenes/0.backup'
+Loaded scene 'Assets/Scenes/Core_Persistent.unity'
+Loaded scene 'Assets/Scenes/Ch2_S3_ThresholdStory.unity'
+Loaded scene 'Assets/Scenes/MainMenu.unity'
+Loaded scene 'Temp/__Backupscenes/0.backup'

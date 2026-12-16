@@ -1,5 +1,9 @@
 # 妖精丘陵 The Fairy Hills · 设计仓库
 
+**2026-12-16　森林与石廊 R06 已登记，待工作站接单**　[六项试玩反馈](ForDesignScreenShot/2026-12-16_for-s3-corridor-r05-feedback/README.md) · [R06 唯一执行单](CommandForAgentToInitialRun/2026-12-16_S3_Corridor_Playtest_R06_Unity.md)。负责人已试玩 R05。下一轮检查挎包回忆回看、十字光扫过后点火、两章隐板及脚下提示。下方为历史记录。
+
+**2026-12-16　森林拾取与石廊试玩 R05 已回报，待负责人试玩**　[十页图解](TechnicalArt/石廊与铁十字_设计开发复盘_R03-R05_2026-12-16.docx) · [PDF](TechnicalArt/石廊与铁十字_设计开发复盘_R03-R05_2026-12-16.pdf) · [石廊制作与提示词记录](TechnicalArt/S3_CORRIDOR_DESIGN_R03_R05_2026-12-16.md) · [两段录像与时间表](ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/README.md)。先看森林拾取展示，后看石门关上后女孩怎样借里火认路。以本轮为准，下方试排和当时的传输安排按日期存档。
+
 **2026-12-14　石廊第一节 · 负责人认可设计试排**　[五页图解](TechnicalArt/石廊第一节_从封门到拾簪_R06_2026-12-14.docx) · [R06 试排](TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r06/index.html) · [Unity 第一节 R01](CommandForAgentToInitialRun/2026-12-14_S3_Corridor_Section1_R01_Unity.md)。先推工作站现有 Git 基线，再查过门视频 R02，进入 38.4u 石廊，拾簪后到终点。共享包已校验，待工作站接单和实机回报。本轮不上传 LFS 对象，素材从共享目录取用。
 
 **2026-12-14　故事 v2.4 · 两界重叠与牵挂**　[七页图解](StoryDesign/妖精丘陵_故事v2.4_石廊与里世界的记忆_2026-12-14.docx) · [概念设计 §8.13](StoryDesign/妖精丘陵_概念设计说明_故事v2.4_2026-12-14.docx) · [Demo 第 13 节](StoryDesign/妖精丘陵_Demo设计与开发实施说明_v2.4_2026-12-14.docx) · [决定与验收](StoryDesign/S3_OVERLAP_EXISTENCE_2026-12-14.md) · [第一节 R04](TechArtAsset/Scenes/S3_TombCorridor/2026-12-13_section1_r04/index.html)。第一节两道黑沟都有隐板。后续只在明确的真断路结算坠落代价。

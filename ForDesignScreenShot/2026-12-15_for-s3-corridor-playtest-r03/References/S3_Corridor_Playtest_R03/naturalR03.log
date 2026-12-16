@@ -1,0 +1,76 @@
+0.000 start 1920x1080 True
+0.612 mixBytes 48000 Stereo
+1.165 ready (4.80, -0.26) 95868 notes False False cross True pulse True count 0 ID  pin False
+4.739 move (23.50, 1.31)
+7.147 95868 notes True False cross True pulse True count 5 ID (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04) pin False
+8.038 move (27.31, 1.31)
+13.166 95868 notes True True cross True pulse True count 5 ID (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04) pin False
+14.743 door 95868 notes True True cross True pulse True count 5 ID (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04) pin False
+14.744 page 0 A cold light shone beneath the hill. music 
+14.787 frame -1->0 black 1
+14.826 frame 0->1 black 0.8933333
+16.010 outside A cold light shone beneath the hill. 0.2431973
+16.014 snap outside 15.4008971000003
+17.121 frame 55->56 black 0
+17.160 frame 56->57 black 0
+17.215 frame 57->0 black 0
+17.242 frame 0->1 black 0
+19.189 page 1 A cold light shone beneath the hill. music -26240 S3_TombCorridor_BGM_v1_loop 0.3 193804
+20.481 inside Her footsteps echoed down the passage. 0.3 -26240 S3_TombCorridor_BGM_v1_loop 0.3 251193
+20.483 snap inside 19.8704855999968
+24.293 unload 95868 notes True True cross True pulse True count 5 ID (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04) pin False
+25.037 snap gate 24.4240212000004
+25.037 source -26240 S3_TombCorridor_BGM_v1_loop 0.3 452524
+27.241 U1 The stone sealed the way back. size 42 alpha 1 HUD False
+27.243 snap sealed 26.6306227999885
+31.066 snap pulse 30.4533248999942
+31.066 pulse 1.059614 at (2.88, 1.31, 0.00)
+32.859 ready S3 95868 notes True True cross True pulse True count 5 ID (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04) pin False music -26240 S3_TombCorridor_BGM_v1_loop 0.3 797798 (2.70, 0.01) listeners 1 camera 1 players 1 global 1
+32.862 snap still 32.2490438999957
+32.862 wait chest (2.88, 1.31, 0.00) glow 0.4164584 age 0
+36.041 snap look 35.4281820999895
+36.041 look True flash 0.417772 age 0.6039326
+37.915 U4 Then the stones lit up. size 42 alpha 1
+37.917 snap firepage 37.3043352999957
+41.474 story loaded False lights 5 -26240 S3_TombCorridor_BGM_v1_loop 0.3 1177881 frames WispC,Wisp,WispB,Wisp,Wisp
+41.474 first step (2.81, 0.01) daylight 0.2397887
+41.478 snap fire 40.8655356999952
+41.831 snap fire2 41.2181179999898
+42.849 move (7.18, 0.22)
+42.849 daylight 0.05513184 at (7.18, 0.22) light 0.9084362 wall (0.00, 0.00, 0.00)
+42.853 snap seven 42.2399956000008
+43.305 run (7.18, 0.22)
+43.391 jump (7.63, 0.26) speed 5.5999
+43.972 air (10.88, 1.78)
+44.429 land (13.07, 0.29) True
+44.640 snap near 44.0275307999982
+44.641 run (13.99, 0.29)
+44.728 jump (14.38, 0.29) speed 5.056
+45.310 air (17.63, 1.81)
+45.772 land (19.82, 0.29) True
+45.775 snap pinFar 45.1620850999898
+46.636 wall moved (5.52, 0.00, 0.00)
+47.439 move (23.78, -0.40)
+47.442 snap prompt 46.8294445999927
+48.343 before pin (23.78, -0.40) 95868 notes True True cross True pulse True count 5 ID (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04) pin False
+49.044 snap bend 48.431503499989
+50.047 snap memory1 49.4342743000016
+53.371 snap memory2 52.758477299998
+57.458 pin True at (23.78, -0.40) modal False age 22.01464 95868 notes True True cross True pulse True count 5 ID (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04) pin True
+57.463 snap return 56.8501403999981
+58.065 snap relics 57.4525423000014
+58.066 Relics <size=115%><color=#F3D791>Silver Hairpin</color></size> One petal was always shorter. | <size=115%><color=#F3D791>Iron Cross</color></size> I left it with her. The cord has snapped, but the iron is whole.
+62.189 move (30.25, 0.21)
+62.191 snap wide 61.5783836999908
+62.191 run (30.25, 0.21)
+62.277 jump (30.70, 0.21) speed 5.6
+62.862 air (33.95, 1.73)
+63.317 land (36.08, 0.21) True
+64.594 arrived at (37.63, 0.21) end True
+64.595 ending 95868 notes True True cross True pulse True count 5 ID (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04) pin True
+64.597 snap end 63.9847071999975
+65.485 listener switch gap 17288 samples
+67.040 snap menu 66.427044600001
+67.083 saved 1916 failures 0 time 66.4183474999882 mixBytes 25517120
+67.085 menu S3 lights 0 state False
+67.086 FINISHED MainMenu

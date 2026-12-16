@@ -1,5 +1,7 @@
 # 两界重叠、隐形石板与存在值　v2.4
 
+**2026-12-16　第一节时序与承重显示修订**　保留两界重叠和后续能力设定。首步触发已由 R04 自动点火替代。R05 增加承重时持续的淡石纹、青白边、鞋边光和脚步涟漪，离板淡出。开场自动回应不消耗存在值，不等同于主动显形。[参数和依据](../TechnicalArt/S3_CORRIDOR_DESIGN_R03_R05_2026-12-16.md) · [R05 录像导读](../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/README.md) · [原报](../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/S3_Corridor_Playtest_R05.md)
+
 **首节时序补充**　[负责人确认的 R06](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r06/README.md) · [五页图解](../TechnicalArt/石廊第一节_从封门到拾簪_R06_2026-12-14.docx)。门闭后短暂全黑，石缝透光，停住不点火。首步才触发蓝火、回头和十字回应。隐板仍不可见，两个落点不扣值。
 
 > 当日后续 [R05 入口演出调整](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r05/README.md) 增加全黑和漏光待步。迈步后蓝火与十字依次响应。以下 v2.4 机制保持。

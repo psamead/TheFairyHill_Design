@@ -1,0 +1,25 @@
+0.000 start 1280x720 True
+0.848 source -23174 S3_TombCorridor_BGM_v1_loop 0.3 136415
+0.915 U1 The stone sealed the way back. size 42 alpha 1 HUD False
+4.781 pulse 1.059573 at (2.88, 1.30, 0.00)
+6.521 ready S3 94762 notes False False cross True pulse True count 0 ID  pin False music -23174 S3_TombCorridor_BGM_v1_loop 0.3 386668 (2.70, 0.01) listeners 1 camera 1 players 1 global 1
+7.718 look True flash 0.4155462 age 0.6082305
+9.457 U4 Then the stones lit up. size 42 alpha 1
+13.018 story loaded False lights 5 -23174 S3_TombCorridor_BGM_v1_loop 0.3 672671 frames WispB,Wisp,WispC,WispB,Wisp
+13.019 first step (2.81, 0.01) daylight 0.2397887
+14.584 move (7.18, 0.22)
+14.584 daylight 0.05513199 at (7.18, 0.22) light 0.8964391 wall (0.00, 0.00, 0.00)
+14.673 run (7.18, 0.22)
+14.759 jump (7.63, 0.26) speed 5.5999
+15.305 air (10.76, 1.94)
+15.758 land (12.82, 0.29) True
+16.109 run (13.97, 0.29)
+16.195 jump (14.80, 0.29) speed 5.555999
+16.744 air (17.94, 1.97)
+17.197 land (19.99, 0.29) True
+17.282 wall moved (5.19, 0.00, 0.00)
+18.365 move (23.69, -0.40)
+18.457 before pin (23.69, -0.40) 94762 notes False False cross True pulse True count 0 ID  pin False
+21.121 pin True at (23.69, -0.40) modal False age 14.09717 94762 notes False False cross True pulse True count 0 ID  pin True
+21.884 Relics <size=115%><color=#F3D791>Silver Hairpin</color></size> One petal was always shorter. | <size=115%><color=#F3D791>Iron Cross</color></size> I left it with her. The cord has snapped, but the iron is whole.
+24.362 FINISHED relics

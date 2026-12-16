@@ -1,6 +1,12 @@
 # Unity 美术素材临时交接区
 
-**2026-12-14　[第一节 R01 五图包](2026-12-14_S3_Corridor_Section1_R01/README.md)**　共享网络只读取材，SHA-256 已核对，待工作站接单。
+**2026-12-16　森林拾取与石廊试玩 R05 已回报，待负责人试玩**　[R05 录像导读](../../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/README.md) · [原报](../../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/S3_Corridor_Playtest_R05.md)。本轮[执行单](../../CommandForAgentToInitialRun/2026-12-16_S3_Corridor_Playtest_R05_Unity.md)已完成工作站复查。以下状态按制作日期保留。
+
+**2026-12-16　[石廊 R05 铁十字冷光四图](2026-12-16_S3_Corridor_Playtest_R05/README.md)**　无字底画、青色断弧、光环、星芒，交由工作站导入。
+
+**2026-12-15　[石廊第一节 R03 九图包](2026-12-15_S3_Corridor_Playtest_R03/README.md)**　含 U1、U4 两张无字合成分镜及七张源图。
+
+**2026-12-14　[石廊银簪 v3](2026-12-14_S3_Corridor_Hairpin_R02/README.md)**　工作站已预置，待核对。此前[第一节 R01 五图包](2026-12-14_S3_Corridor_Section1_R01/README.md)已回报。
 
 当 Unity 工程里没有任务所需素材时，由维护者把**获准交付的副本**放入此处的独立任务文件夹，再通过双方可访问的共享网络目录通知 Unity 制作端。
 

@@ -1,5 +1,9 @@
 # Chapter 1 Unity Progress — S1 Village and Forest Path
 
+**2026-12-16　负责人试玩后追加 [R06](../CommandForAgentToInitialRun/2026-12-16_S3_Corridor_Playtest_R06_Unity.md)**　森林铁十字回忆可从 Memories 重看，坑内落脚显板、步行泛起黄绿色涟漪，站定后逐渐转暗，脚下有英文提示。以上为待实现要求。
+
+**2026-12-16　Ch1_S1b_ForestPath**　[R05 录像导读](../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/README.md) · [原报](../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/S3_Corridor_Playtest_R05.md)。柴堆拾取点沿用 (48.50, 0.03)。卡片 0.4 秒入、3.6 秒读、0.4 秒出，暂停移动并隐藏 HUD。放开按键后提示 G，再按才开挎包。Q 和四页暖光不变。回村重入不会重复拾取。检查使用模拟输入，负责人手感待验。
+
 **2026-12-14　工作站待回报**　只读核对 main 为 454a8a2，现场保有未提交改动，门外 v3 已是 C493E9D7…，仅核过文件。按[当前执行单](../CommandForAgentToInitialRun/2026-12-14_S3_Corridor_Section1_R01_Unity.md)先推基线，再核验视频并接入石廊。
 
 **2026-12-04 · R02 至 R04**　工作站核过七页字幕、玩法拾取与过场显隐，R04 的数字在 1080p 走通明暗两场景。首次 Q 回忆卸载后到解锁移动之间约 6 秒的 HUD 显示时机，记入历史观察。负责人已确认本轮效果，按当前表现收尾。[技术记录](STORY_CAPTIONS_AND_SHAMROCK_HUD_2026-12-04.md)。

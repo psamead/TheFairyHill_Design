@@ -1,5 +1,31 @@
 # MJ_ref 图片资产清单（ASSETS）
 
+**2026-12-16　总表增补与变更记录**　[十页图解](../TechnicalArt/石廊与铁十字_设计开发复盘_R03-R05_2026-12-16.docx) · [PDF](../TechnicalArt/石廊与铁十字_设计开发复盘_R03-R05_2026-12-16.pdf) · [石廊制作与提示词记录](../TechnicalArt/S3_CORRIDOR_DESIGN_R03_R05_2026-12-16.md) · [两段录像与时间表](../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/README.md)。附录 B 索引对应图解，第 7 节附原词路径。以下编号按各自镜次解释。
+
+| 用途 | 使用版本 | 本轮变化 |
+|---|---|---|
+| [封门、冷光、照路](Slideshow/S3_Corridor_v1/README.md) | U1、R03 U3、R02 U4 | 中间加 01b 四层输出，保留远端石路。 |
+| [两道沟和里火](Scenes/S3_TombCorridor_v1/Playtest_R03/README.md) | U1 深、U2 浅、U3 石板、两组 U3 里火 | 新增承重水纹实录，复用石板原图。 |
+| [拾簪](Slideshow/S3_Hairpin_Memory_v1/README.md) | 银簪 v3、画花 U1、戴簪 U3 与 U2 | 留存鬓发修订与字幕位置，已在关卡试装。 |
+
+[森林展示卡](../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/References/S3_Corridor_Playtest_R05/ForestFinal_card.jpg)复用旧源图。此次增加回放依据，没有新增 MJ 生成轮次。
+
+**2026-12-16　石廊 01b**　[铁十字高清 U3 与冷光合成](Slideshow/S3_Corridor_v1/01b_pulse_v1/README.md) · [附录 B、Prompt 集第 7 章补页](Slideshow/S3_Corridor_v1/01b_pulse_v1/S3_01b_asset_index_v1.docx) · [PDF](Slideshow/S3_Corridor_v1/01b_pulse_v1/S3_01b_asset_index_v1.pdf)
+
+**2026-12-15　角色眼色**　负责人确认奥伊芯（Oisín）为咖啡色眼睛，妮芙（Niamh）保留绿色。旧图原件保留。见[拾簪回忆试稿](Slideshow/S3_Hairpin_Memory_v1/README.md)。
+
+**2026-12-15　石廊第一节 R03**　[蓝火、沟壑和石板五张原图](Scenes/S3_TombCorridor_v1/Playtest_R03/README.md) · [封门 U1 放大原图与四格](Slideshow/S3_Corridor_v1/README.md) · [附录 B 与 Prompt 集第 7 章补页 r02](Scenes/S3_TombCorridor_v1/Playtest_R03/S3_R03_asset_index_r02.docx) · [PDF](Scenes/S3_TombCorridor_v1/Playtest_R03/S3_R03_asset_index_r02.pdf)
+
+**2026-12-14　石廊试玩 R03**　[两组蓝火、沟壑、隐形石板](Scenes/S3_TombCorridor_v1/Playtest_R03/README.md) 共四张 Discord 四格截图。保留实机原火作对照。[附录 B 与 Prompt 集第 7 章补页](Scenes/S3_TombCorridor_v1/Playtest_R03/S3_R03_grid_review_r01.docx)
+
+**2026-12-14　Paint.NET 标注原件**　`hairStick.pdn` 随[发簪 R05 改稿标注](Scenes/S3_TombCorridor_v1/Hairpin_R05/README.md)归档，`stoneGateInternal.pdn` 随[石廊第一节 R05 反馈图 02](../ForDesignScreenShot/2026-12-14_for-s3-first-step-r05/README.md)归档。
+
+**2026-12-14　[奥伊芯发簪 R05](Scenes/S3_TombCorridor_v1/Hairpin_R05/README.md)**　已归档标注、四格和 U4、U1 放大原图。[银簪合成 v3](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_hairpin_r05/README.md) 上环收圆，簪杆缩短加宽。保留 v1、v2。
+
+**2026-12-14　[奥伊芯发簪 R04](Scenes/S3_TombCorridor_v1/Hairpin_R04/README.md)**　归档 R03 四格、两张结饰参照和负责人标注。改试三角结、花托与单杆。尚未定稿。
+
+**2026-12-14　[奥伊芯发簪](Scenes/S3_TombCorridor_v1/Hairpin_R03/README.md)**　归档 R02 四格和发饰局部。R03 以负责人指定的开场双人画作风格参考，暂无单件定稿。
+
 **2026-12-14　[石廊六图及准备词增补](../TechnicalArt/石廊第一节_从封门到拾簪_R06_2026-12-14.docx)**　[工作站五图包](../TechnicalArt/unity_drop/2026-12-14_S3_Corridor_Section1_R01/README.md)取门框 U3、墙 U3 和 U1、路 U3 和 U4。U2 门框只存档。
 
 **2026-12-14　[石廊门框四格与试摆](Scenes/S3_TombCorridor_v1/README.md)**　门框 U3 与墙 U3、路 U3 是三组独立素材。[U3 正面门框](Scenes/S3_TombCorridor_v1/S3_gate_frame_r01_U3_download_v1.png) 和 [U2 仰视参考](Scenes/S3_TombCorridor_v1/S3_gate_frame_r01_U2_download_v1.png) 放大原图已归档。
@@ -77,6 +103,8 @@ OP03 已用 U1 高清前景与确认的圆云、色块远山合成[无人物背�
 
 | 文件 | 类别 | 对象 | 版本 | 来源 | 生成 / 裁切方式 | 用途 | 状态 |
 |---|---|---|---|---|---|---|---|
+| [R03 U3](Slideshow/S3_Corridor_v1/S3_corridor_01b_cross_pulse_r03_U3_download_v1.png) | 画稿 | 01b | v1 | MJ 放大 | 5824 × 3264 原件 | 胸前铁十字 | 已归档 |
+| [冷光合成与特效](Slideshow/S3_Corridor_v1/01b_pulse_v1/README.md) | 分层稿 | 01b | v1 | U3、森林 FP03 | PhotoCraft 八层，原形换色 | 单镜及连播 | 设计预览 |
 | Slideshow/Opening_v1/OP03_running_to_trees_2026-11-22/OP03_BG_MJ_r02_U3_upscale_candidate_v1.png | 场景 | OP03 | v1 | 本轮归档 | 双人试排背景 | 构图与动作复核 | 候选 |
 | Slideshow/Opening_v1/OP03_running_to_trees_2026-11-22/OP03_BG_MJ_r02_U4_upscale_candidate_v1.png | 场景 | OP03 | v1 | 本轮归档 | 开阔构图备选 | 构图与动作复核 | 候选 |
 | Slideshow/Opening_v1/OP03_running_to_trees_2026-11-22/OP03_U3_duo_layout_v1.psd | 分层源文件 | OP03 | v1 | 本轮归档 | 妮芙手臂可单独调整 | 构图与动作复核 | 候选 |
@@ -115,7 +143,7 @@ OP03 已用 U1 高清前景与确认的圆云、色块远山合成[无人物背�
 | Oisin_v3.png | 角色 | 奥伊芯三视图 | v3 | Oisin_v2 + PS（源 Oisin_v3_wip.psd） | 去掉铁钉 / 铁钥匙；大灰心换成右半心扣（妮芙半心扣翻转）；加红绿手绳 | 正面 / 3/4 / 背面定稿 | 当前定稿 |
 | OISIN_REF_v3.png | 角色 | 奥伊芯正面 | v3 | Oisin_v3 裁切 | 正面方图 | 后续 MJ 参考（Style reference） | 当前定稿参考 |
 | OISIN_SIDE_v3_raw.png | 角色 | 奥伊芯侧面原图 | v3 | MJ Create（niji 6，sref = OISIN_REF_v3，strict side profile 文字 prompt）→ Upscale (S) | 未修改的 MJ 原图 | 存档 | 存档 |
-| Oisin_Side_v3_wip.png | 角色 | 奥伊芯朝右侧面 | v3 | OISIN_SIDE_v3_raw + PS（源 Oisin_Side_v3_wip.psd） | 眼睛琥珀色、头发偏红、白雏菊、裙摆米灰、去草、三叶草胸针、半心扣、手绳 | 拆件基准 | 当前定稿 |
+| Oisin_Side_v3_wip.png | 角色 | 奥伊芯朝右侧面 | v3 | OISIN_SIDE_v3_raw + PS（源 Oisin_Side_v3_wip.psd） | 旧图眼睛偏琥珀色，2026-12-15 负责人确认后续用咖啡色。头发偏红、白雏菊、裙摆米灰、去草、三叶草胸针、半心扣、手绳 | 拆件基准 | 当前定稿 |
 | Oisin_v3_turnaround.png | 角色 | 奥伊芯四视图 | v3 | PS 拼合（源 Oisin_v3_turnaround.psd） | 顺序：正面 / 3/4 / 朝右侧面 / 背面；已知差异：侧面披肩画成长围巾，比正面短披肩长 | 骨骼拆件与动画参考（以朝右侧面为准） | 当前定稿 |
 | HEART_BUCKLE_REF.png | 饰物 | 心形扣 | v2 | Oisin_v2 裁切 | 腰间特写，放大 | P04 Image Prompt；两人半心扣的基准 | 参考 |
 | SunsetWorldEntrance.png | 主视觉 | 黄昏古墓入口（菜单 / 海报底图） | v2 | Midjourney 生成 | K2-v2（V7→编辑 --v 8.2, ar 16:9, s 250, 无参考图）选 1 号 → Upscale (S) → 编辑器 Smart Select 门洞 → Erase selection → 重画 Ogma 假身剪影（半透明青色） | 开始菜单背景 + 海报底图 | 定稿；右下角有 MJ 签名需遮盖 |
@@ -135,6 +163,14 @@ OP03 已用 U1 高清前景与确认的圆云、色块远山合成[无人物背�
 | WOOD_WALL_REF.png | 场景 | 木墙、火把与刻痕符号 | v0-作者新稿 | 原作者新稿裁切（场景第一部分.jpg） | 从原图裁切，原尺寸 | 媒介小屋内部（回忆）或改石墙作 S3 欧甘字谜墙 | 参考（v2.2） |
 
 ## 变更记录
+
+- 2026-12-16　石廊 01b 左下 U3 改名归档，SHA-256 一致。新增[三镜连播](Slideshow/S3_Corridor_v1/01b_pulse_v1/S3_door_pulse_fire_v1.mp4)与[两拍冷光](Slideshow/S3_Corridor_v1/01b_pulse_v1/S3_01b_pulse_v1.mp4)，未改原有森林素材。
+
+- 2026-12-15　[封门 R01 左上 U1](Slideshow/S3_Corridor_v1/S3_corridor_01_sealed_door_r01_U1_download_v1.png) 放大原件 5824 × 3264 已归档，原下载名和 SHA-256 见同目录 README。保留四格和初版补页。
+
+- 2026-12-15　五张放大原件由根目录改名移入石廊 Playtest_R03，已核对原图、尺寸和哈希。另存封门四格截图，未选定单图。
+
+- 2026-12-14　石廊 R03 四组回图按截图时间归档，已逐张核对 SHA-256。选图建议待确认，未替换游戏资产。
 
 - 2026-11-22：归档 OP03 草地 U3、U4 及双人分层试排；妮芙手臂采用原图层水平镜像。
 - 2026-11-22：将 OP03 去挂件 U4 放大原图移入镜头专用目录，校验原图散列一致。归档双人参考、三次局部选区与回传四宫格，更新人读补页和知识库。

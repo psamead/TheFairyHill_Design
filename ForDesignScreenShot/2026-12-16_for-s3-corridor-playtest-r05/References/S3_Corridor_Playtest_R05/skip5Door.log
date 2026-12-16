@@ -1,0 +1,8 @@
+0.000 start 1280x720 True
+0.002 source -69792 S3_TombCorridor_BGM_v1_loop 0.3 78086
+0.003 gate lit=0 plumes=0 sparks=0 cues=0 left=False x=2.7 age=0 chest=0 seep=0 alpha=0 HUD=False -69792 S3_TombCorridor_BGM_v1_loop 0.3 78086
+0.003 Esc gate closeup=0 remaining sunlight=True alpha=0 age=0
+0.254 ready S3 147422 notes False False cross True pulse True count 0 ID  pin False music -69792 S3_TombCorridor_BGM_v1_loop 0.3 88435 (2.70, 0.01) listeners 1 camera 1 players 1 global 1
+0.255 story loaded=False flames=5 lights=5 age=1.718422 left=False chest=0.44 sunlight=False door=(0.72, 3.17, 0.00) curtain=0 HUD=True leaks=0
+1.445 move (5.84, 0.09)
+1.446 FINISHED abort=True age=2.91059 lock=False

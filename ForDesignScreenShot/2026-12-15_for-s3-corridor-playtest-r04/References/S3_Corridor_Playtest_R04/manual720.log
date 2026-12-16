@@ -1,0 +1,45 @@
+0.000 start 1280x720 True
+0.002 source -38132 S3_TombCorridor_BGM_v1_loop 0.3 124185
+0.003 U1 lit=0 left=False x=2.7 age=0 chest=0 seep=0 alpha=1 HUD=False -38132 S3_TombCorridor_BGM_v1_loop 0.3 124185
+0.010 stable U1 The stone sealed the way back. size=42 lines=1 center=(906.67, 316.67, 0.00) nav=20 0.8745098 alpha=1
+3.557 gate lit=0 left=False x=2.7 age=0 chest=0 seep=0 alpha=0.0005784474 HUD=False -38132 S3_TombCorridor_BGM_v1_loop 0.3 280358
+3.571 pulse lit=0 left=False x=2.7 age=0 chest=0.44 seep=0 alpha=0 HUD=False -38132 S3_TombCorridor_BGM_v1_loop 0.3 281299
+5.316 gate lit=0 left=False x=2.7 age=0 chest=0.44 seep=1 alpha=0 HUD=False -38132 S3_TombCorridor_BGM_v1_loop 0.3 357503
+5.324 U4 lit=0 left=False x=2.7 age=0 chest=0.44 seep=1 alpha=0.001249672 HUD=False -38132 S3_TombCorridor_BGM_v1_loop 0.3 357503
+6.416 stable U4 Then the stones lit up. size=42 lines=1 center=(873.33, 581.33, 0.00) nav=20 0.8745098 alpha=1
+10.109 gate lit=0 left=False x=2.7 age=0 chest=0.44 seep=1 alpha=0.0007861601 HUD=False -38132 S3_TombCorridor_BGM_v1_loop 0.3 569183
+10.117 return lit=0 left=False x=2.7 age=0 chest=0.44 seep=1 alpha=0 HUD=False -38132 S3_TombCorridor_BGM_v1_loop 0.3 569183
+10.526 return lit=1 left=False x=2.7 age=0.007888797 chest=0.44 seep=1 alpha=0 HUD=False -38132 S3_TombCorridor_BGM_v1_loop 0.3 587059
+10.679 return lit=1 left=True x=2.7 age=0.1612682 chest=0.44 seep=0.9825286 alpha=0 HUD=False -38132 S3_TombCorridor_BGM_v1_loop 0.3 594585
+10.807 return lit=2 left=True x=2.7 age=0.2887379 chest=0.44 seep=0.8963178 alpha=0 HUD=False -38132 S3_TombCorridor_BGM_v1_loop 0.3 599289
+11.086 return lit=3 left=True x=2.7 age=0.5678028 chest=0.44 seep=0.5722291 alpha=0 HUD=False -38132 S3_TombCorridor_BGM_v1_loop 0.3 611519
+11.367 return lit=4 left=True x=2.7 age=0.849142 chest=0.44 seep=0.2835282 alpha=0 HUD=False -38132 S3_TombCorridor_BGM_v1_loop 0.3 623750
+11.438 return lit=4 left=False x=2.7 age=0.9203715 chest=0.44 seep=0.2495662 alpha=0 HUD=False -38132 S3_TombCorridor_BGM_v1_loop 0.3 627513
+11.646 return lit=5 left=False x=2.7 age=1.12822 chest=0.44 seep=0.24 alpha=0 HUD=False -38132 S3_TombCorridor_BGM_v1_loop 0.3 636921
+11.982 unload lit=5 left=False x=2.7 age=1.462978 chest=0.44 seep=0.24 alpha=0 HUD=False -38132 S3_TombCorridor_BGM_v1_loop 0.3 651033
+11.986 ready S3 110664 notes False False cross True pulse True count 0 ID  pin False music -38132 S3_TombCorridor_BGM_v1_loop 0.3 651974 (2.70, 0.01) listeners 1 camera 1 players 1 global 1
+11.987 story loaded=False flames=5 lights=5 age=1.465596 left=False chest=0.44 sunlight=False door=(0.72, 3.17, 0.00) curtain=0 HUD=True leaks=0
+14.886 first D (2.70, 0.01) age=4.367482 -38132 S3_TombCorridor_BGM_v1_loop 0.3 779923
+15.919 move (7.18, 0.22)
+15.920 daylight 0.05513199 at (7.18, 0.22) light 0.8872674 wall (0.00, 0.00, 0.00)
+16.007 run (7.18, 0.22)
+16.093 jump (7.63, 0.26) speed 5.5999
+16.642 air (10.76, 2.09)
+17.095 land (12.81, 0.29) True
+17.463 run (13.96, 0.29)
+17.549 jump (14.75, 0.29) speed 5.335999
+18.097 air (17.89, 1.97)
+18.550 land (19.94, 0.29) True
+18.637 wall moved (5.16, 0.00, 0.00)
+19.738 move (23.75, -0.40)
+19.836 before pin (23.75, -0.40) 110664 notes False False cross True pulse True count 0 ID  pin False
+21.045 memory 1 Hairpin caption=One petal was always shorter. frame=True
+22.166 stable 1 size=44 center=(640.00, 108.00, 0.00) lines=1 alpha=1 nav=True
+22.456 memory 2 S3_HM_02_Painting_R02 caption= frame=False
+23.577 stable 2 size=44 center=(640.00, 108.00, 0.00) lines=0 alpha=1 nav=True
+23.932 memory 3 S3_HM_03_Wearing_R03 caption=She liked it that way. frame=False
+25.053 stable 3 size=45 center=(992.67, 211.33, 0.00) lines=1 alpha=1 nav=True
+25.556 released pin (23.75, -0.40) 0
+25.805 pin True at (23.75, -0.40) modal False age 15.28704 110664 notes False False cross True pulse True count 0 ID  pin True
+26.567 Relics <size=115%><color=#F3D791>Silver Hairpin</color></size> One petal was always shorter. | <size=115%><color=#F3D791>Iron Cross</color></size> I left it with her. The cord has snapped, but the iron is whole.
+29.040 FINISHED relics

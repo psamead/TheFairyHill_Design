@@ -1,0 +1,72 @@
+0.000 start 1920x1080 True
+1.697 ready (4.80, -0.26) 82112 notes False False cross True pulse True count 0 ID  pin False
+5.911 move (27.08, 1.31)
+6.159 tracks before stone 82112 notes False False cross True pulse True count 5 ID (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04) pin False
+7.171 move (31.45, 1.31)
+7.171 no notes doorway Ch2_S2_TombEntrance 82112 notes False False cross True pulse True count 5 ID (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04) pin False
+8.831 move (23.50, 1.31)
+11.238 82112 notes True False cross True pulse True count 5 ID (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04) pin False
+12.892 move (31.45, 1.31)
+12.893 one note doorway Ch2_S2_TombEntrance 82112 notes True False cross True pulse True count 5 ID (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04) pin False
+13.912 move (27.08, 1.31)
+18.972 82112 notes True True cross True pulse True count 5 ID (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04) pin False
+20.567 door 82112 notes True True cross True pulse True count 5 ID (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04) pin False
+20.568 page 0 A cold light shone beneath the hill. music 
+20.626 frame -1->0 black 1
+20.666 frame 0->1 black 0.8933333
+21.835 outside A cold light shone beneath the hill. 0.2389297
+22.278 page 1 Her footsteps echoed down the passage. music -13096 S3_TombCorridor_BGM_v1_loop 0.3 73382
+23.327 inside Her footsteps echoed down the passage. 0.3 -13096 S3_TombCorridor_BGM_v1_loop 0.3 118540
+23.990 unload 82112 notes True True cross True pulse True count 5 ID (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04) pin False
+24.911 source -13096 S3_TombCorridor_BGM_v1_loop 0.3 189100
+25.511 ready S3 82112 notes True True cross True pulse True count 5 ID (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04) pin False music -13096 S3_TombCorridor_BGM_v1_loop 0.3 215443 (2.70, 0.01) listeners 1 camera 1 players 1 global 1
+25.936 satchel True
+27.805 stationary age 0 ground True
+28.604 look True flash 0.8101594 age 0.6088843
+29.004 first step (2.81, 0.01) daylight 0.2397887
+30.200 move (7.18, 0.22)
+30.201 daylight 0.05513199 at (7.18, 0.22) light 0.9137911 wall (0.00, 0.00, 0.00)
+31.421 move (2.70, 0.01)
+31.421 back 0.2399999 age 3.601192
+33.503 move (9.42, -0.45)
+33.709 run (9.42, -0.45)
+33.797 jump (9.87, -0.45) speed 5.6
+34.379 air (13.23, 1.36)
+34.832 land (15.31, 0.29) True
+35.322 move (16.02, -1.32)
+35.524 run (16.02, -1.32)
+35.610 jump (15.57, -1.32) speed -5.6
+36.192 air (13.19, 0.35)
+36.647 land (12.24, 0.29) True
+37.871 move (16.04, -1.32)
+37.872 run (16.04, -1.32)
+37.956 jump (16.49, -1.32) speed 5.6
+38.540 air (18.85, 0.35)
+38.993 land (19.80, 0.29) True
+39.184 wall moved (5.10, 0.00, 0.00)
+42.060 move (32.23, -1.60)
+42.255 run (32.23, -1.60)
+42.340 jump (32.79, -1.60) speed 5.6
+42.922 air (35.53, 0.21)
+43.376 land (36.48, 0.21) True
+43.843 move (37.83, 0.21)
+43.844 missed pin end False
+45.681 move (32.00, -1.60)
+45.682 run (32.00, -1.60)
+45.768 jump (31.55, -1.60) speed -5.6
+46.349 air (28.92, 0.12)
+46.803 land (27.95, -0.05) True
+47.781 move (23.81, -0.40)
+47.961 before pin (23.81, -0.40) 82112 notes True True cross True pulse True count 5 ID (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04) pin False
+50.418 pin True at (23.81, -0.40) modal False age 22.59824 82112 notes True True cross True pulse True count 5 ID (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04) pin True
+52.023 move (30.41, 0.21)
+52.199 run (30.41, 0.21)
+52.286 jump (30.86, 0.21) speed 5.6
+52.868 air (34.11, 1.73)
+53.322 land (36.24, 0.21) True
+54.581 held E at (37.68, 0.21) end True
+54.582 ending 82112 notes True True cross True pulse True count 5 ID (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03),(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04) pin True
+56.843 menu S3 lights 0 state False
+59.392 restart scene ch1_S0_prologue
+67.848 new Ch1_S1_Village 84004 notes False False cross False pulse False count 0 ID  pin False
+68.056 FINISHED new adventure

@@ -1,6 +1,20 @@
 # ForDesignScreenShot · 设计核对截图
 
-**2026-12-14　[第一节图解](../TechnicalArt/石廊第一节_从封门到拾簪_R06_2026-12-14.docx) · [实机验收范围](../CommandForAgentToInitialRun/2026-12-14_S3_Corridor_Section1_R01_Unity.md)**　R06 获负责人认可。以下 R04–R06 是设计端试排，工作站证据待回传。根目录只留索引，反馈按日期、对象和轮次归档，同名按内容和 SHA-256 区分。
+**2026-12-16　[R05 负责人试玩反馈 · 六项](2026-12-16_for-s3-corridor-r05-feedback/README.md)**　[根目录 20 张原图去向与 SHA-256](2026-12-16_for-s3-corridor-r05-feedback/ROOT_ARCHIVE.md) · [R06 执行单](../CommandForAgentToInitialRun/2026-12-16_S3_Corridor_Playtest_R06_Unity.md)。11 张复用 R04 已归档原件，7.PNG 补入 R04，4.PNG 与 13–19 归入本轮。图片保存在共享目录，本次只推普通 Git 文件。
+
+**2026-12-16　森林拾取与石廊试玩 R05 已回报，待负责人试玩**　[R05 录像导读](2026-12-16_for-s3-corridor-playtest-r05/README.md) · [原报](2026-12-16_for-s3-corridor-playtest-r05/S3_Corridor_Playtest_R05.md)。本轮[执行单](../CommandForAgentToInitialRun/2026-12-16_S3_Corridor_Playtest_R05_Unity.md)已完成工作站复查。以下状态按制作日期保留。
+
+**2026-12-16　[石廊 R04 与森林拾取反馈](2026-12-16_for-s3-corridor-r04-feedback/README.md)**　已汇入 [R05 工作站单](../CommandForAgentToInitialRun/2026-12-16_S3_Corridor_Playtest_R05_Unity.md)。01 石廊冷光特写设计通过。02 实机黑场先闪十字光，再扩出光晕，微光照见妮芙。03 森林[铁十字拾取流程](2026-12-16_for-s3-corridor-r04-feedback/03_iron_cross_pickup_v1.mp4)设计通过。04 [里世界石板光斑与脚步涟漪试片](2026-12-16_for-s3-corridor-r04-feedback/04_ripple_v1/S3_04_ripple_v1.mp4)设计通过，待 Unity 复看。
+
+**2026-12-15　[石廊 R04 原报、录像与沟壁对照](2026-12-15_for-s3-corridor-playtest-r04/README.md)**　工作站已回报。
+
+[2026-12-15　石廊第一节 R03 试玩反馈](2026-12-15_for-s3-corridor-r03-feedback/README.md)　已汇入 [R04 工作站单](../CommandForAgentToInitialRun/2026-12-15_S3_Corridor_Playtest_R04_Unity.md)。01 封门字幕下移，02 光脉后先播幻灯片，回到石廊自动点火，03 参照森林补深沟岩壁材质。
+
+**2026-12-15　[石廊第一节 R03 原报与实录](2026-12-15_for-s3-corridor-playtest-r03/README.md)**　包含银簪 R02。工作站已测，待负责人试玩。
+
+**2026-12-14　[石廊第一节 R01 试玩反馈与对照图 · 13 张](2026-12-14_for-s3-corridor-r01-feedback/README.md)**　沟壑、胸前十字、里火、拾簪与书包、封门光脉。供 R03 返修对照。
+
+**2026-12-14　[第一节图解](../TechnicalArt/石廊第一节_从封门到拾簪_R06_2026-12-14.docx) · [实机验收范围](../CommandForAgentToInitialRun/2026-12-14_S3_Corridor_Section1_R01_Unity.md) · [Unity R01 工作站回报与实录](2026-12-14_for-s3-corridor-section1-r01/README.md)**　R06 设计试排获认可。工作站已回报，待负责人试玩。根目录只留索引，反馈按日期、对象和轮次归档，同名按内容和 SHA-256 区分。
 
 [2026-12-14　石廊 R06 石缝移位、U3 门框与随身点光对照](2026-12-14_for-s3-point-light-r06/README.md)
 

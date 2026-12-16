@@ -199,3 +199,45 @@ ForDesignScreenShot/2026-12-13_for-s3-section1-terrain/*.png filter=lfs diff=lfs
 ForDesignScreenShot/2026-12-14_for-s3-*/*.png filter=lfs diff=lfs merge=lfs -text
 TechnicalArt/unity_drop/2026-12-14_S3_Corridor_Section1_R01/**/*.png filter=lfs diff=lfs merge=lfs -text
 TechnicalArt/unity_drop/2026-12-12_S3_Threshold_Video_R02/**/*.mp4 filter=lfs diff=lfs merge=lfs -text
+
+# S3 corridor production masters, design reviews and Unity evidence (2026-12-16)
+MJ_ref/Scenes/S3_TombCorridor_v1/**/*.png filter=lfs diff=lfs merge=lfs -text
+MJ_ref/Scenes/S3_TombCorridor_v1/**/*.pdf filter=lfs diff=lfs merge=lfs -text
+MJ_ref/Scenes/S3_TombCorridor_v1/**/*.docx filter=lfs diff=lfs merge=lfs -text
+MJ_ref/Slideshow/S3_Corridor_v1/**/*.png filter=lfs diff=lfs merge=lfs -text
+MJ_ref/Slideshow/S3_Corridor_v1/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+MJ_ref/Slideshow/S3_Corridor_v1/**/*.mp4 filter=lfs diff=lfs merge=lfs -text
+MJ_ref/Slideshow/S3_Corridor_v1/**/*.pdf filter=lfs diff=lfs merge=lfs -text
+MJ_ref/Slideshow/S3_Corridor_v1/**/*.docx filter=lfs diff=lfs merge=lfs -text
+MJ_ref/Slideshow/S3_Corridor_v1/**/*.psd filter=lfs diff=lfs merge=lfs -text
+MJ_ref/Slideshow/S3_Corridor_v1/**/*.pcraft filter=lfs diff=lfs merge=lfs -text
+MJ_ref/Slideshow/S3_Hairpin_Memory_v1/**/*.png filter=lfs diff=lfs merge=lfs -text
+MJ_ref/Slideshow/S3_Hairpin_Memory_v1/**/*.psd filter=lfs diff=lfs merge=lfs -text
+MJ_ref/Slideshow/S3_Hairpin_Memory_v1/**/*.pcraft filter=lfs diff=lfs merge=lfs -text
+TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_hairpin_r05/**/*.png filter=lfs diff=lfs merge=lfs -text
+TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_hairpin_r05/**/*.psd filter=lfs diff=lfs merge=lfs -text
+TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_hairpin_r05/**/*.pcraft filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-1[2-6]_for-s3-*/**/*.png filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-1[2-6]_for-s3-*/**/*.PNG filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-1[2-6]_for-s3-*/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-1[2-6]_for-s3-*/**/*.mp4 filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-1[2-6]_for-s3-*/**/*.pdn filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/unity_drop/2026-12-1[4-6]_S3_*/**/*.png filter=lfs diff=lfs merge=lfs -text
+StoryDesign/*v2.3*2026-12-13.docx filter=lfs diff=lfs merge=lfs -text
+deprecated/2026-12-14_before_S3_R03_grid_layout/*.docx filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/*R03-R05*2026-12-16.docx filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/*R03-R05*2026-12-16.pdf filter=lfs diff=lfs merge=lfs -text
+MJ_ref/Scenes/S3_TombCorridor_v1/**/*.pdn filter=lfs diff=lfs merge=lfs -text
+TechArtAsset/Scenes/S3_TombCorridor/2026-12-13_section1_r02/Wall_R01_Discord_owner.png filter=lfs diff=lfs merge=lfs -text
+TechArtAsset/Scenes/S3_TombCorridor/2026-12-13_section1_r03/owner_terrain.png filter=lfs diff=lfs merge=lfs -text
+
+# 2026-12-16 deferred originals and exact capture records
+ForDesignScreenShot/2026-12-12_for-s2-playtest-r09/References/S2_Playtest_R09/Play_Mode_traces.zip filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-12_for-s2-playtest-r10/References/S2_Playtest_R10/Play_Mode_traces.zip filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/S2_Stone_R09/09_verge_r05.png filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/S2_Stone_R09/stone_back_r01.png filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/S2_Stone_R10/R10_center.png filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/S2_Stone_R10/StoneInspectionCenter.png filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/古墓入口_刻石鞋印与坡顶修整_R09-R10_2026-12-12.docx filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-1[2-6]_for-s3-*/References/** -text
+ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/S3_Corridor_Playtest_R05.md -text

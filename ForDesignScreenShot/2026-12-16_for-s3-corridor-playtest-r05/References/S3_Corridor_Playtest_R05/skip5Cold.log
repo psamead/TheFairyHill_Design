@@ -1,0 +1,12 @@
+0.000 start 1280x720 True
+0.002 source -71402 S3_TombCorridor_BGM_v1_loop 0.3 76204
+0.003 gate lit=0 plumes=0 sparks=0 cues=0 left=False x=2.7 age=0 chest=0 seep=0 alpha=0 HUD=False -71402 S3_TombCorridor_BGM_v1_loop 0.3 76204
+0.016 U1 lit=0 plumes=0 sparks=0 cues=0 left=False x=2.7 age=0 chest=0 seep=0 alpha=0.008033904 HUD=False -71402 S3_TombCorridor_BGM_v1_loop 0.3 77145
+1.094 stable U1 The stone sealed the way back. size=42 lines=1 center=(906.67, 316.67, 0.00) nav=20 0.8745098 alpha=1
+4.784 gate lit=0 plumes=0 sparks=0 cues=0 left=False x=2.7 age=0 chest=0 seep=0 alpha=0.0009102153 HUD=False -71402 S3_TombCorridor_BGM_v1_loop 0.3 287884
+4.792 cold lit=0 plumes=0 sparks=0 cues=0 left=False x=2.7 age=0 chest=0 seep=0 alpha=1 HUD=False -71402 S3_TombCorridor_BGM_v1_loop 0.3 287884
+5.403 Esc cold closeup=0.6113676 remaining sunlight=False alpha=1 age=0
+5.656 ready S3 148002 notes False False cross True pulse True count 0 ID  pin False music -71402 S3_TombCorridor_BGM_v1_loop 0.3 326457 (2.70, 0.01) listeners 1 camera 1 players 1 global 1
+5.657 story loaded=False flames=5 lights=5 age=1.709553 left=False chest=0.44 sunlight=False door=(0.72, 3.17, 0.00) curtain=0 HUD=True leaks=0
+6.839 move (5.84, 0.09)
+6.840 FINISHED abort=True age=2.893468 lock=False

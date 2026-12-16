@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>石廊 · 第二镜选图</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#f3e7cc;background:radial-gradient(ellipse at top,#142931,#070f13 80%);min-height:100vh;font:14px/1.6 "Microsoft YaHei",sans-serif;padding:2vh 3vw}main{margin:auto;max-width:1580px}
+header,section,footer,nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+h1{margin:0;font:normal 24px SimSun,serif;letter-spacing:2px}a,small,footer{color:#abc1c4;font-size:13px}a{color:#edd098;text-underline-offset:4px}
+.seen{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:14px 0}figure{margin:0;min-width:0}figcaption{margin:0 0 7px;color:#c0cfce;display:flex;justify-content:space-between}
+.frame{position:relative;aspect-ratio:781/438;overflow:hidden;box-shadow:0 0 0 1px #445662;background:#010609}
+img{display:block;width:100%;height:100%;position:absolute;pointer-events:none}button{background:#13282e;border:1px solid #455e65;border-radius:4px;color:inherit;font:inherit;padding:6px 12px;cursor:pointer}button:hover,button[aria-pressed=true]{color:#f8e1af;border-color:#e7c589;background:#26393a}
+#person{position:absolute;bottom:7%;height:37.5%;width:auto;transform:translateX(-50%);filter:brightness(.61) saturate(.72) drop-shadow(2px 4px 4px #000b)}
+#strip{display:grid;grid-template-columns:repeat(8,1fr);gap:9px;margin:12px 0}#strip button{padding:3px;font-size:13px;min-width:0}#strip .frame{display:block;box-shadow:none;margin-bottom:4px}#strip button[aria-pressed=true]{background:#debd80;color:#0f1a1b}
+#note{color:#e3d7c0;margin:0;font-size:15px}footer{border-top:1px solid #31444b;margin-top:15px;padding-top:10px}
+#front{font-weight:bold;color:#ebc98a}#main.solo .seen{grid-template-columns:1fr;max-width:min(100%,1080px);margin:14px auto}#main.solo #ref{display:none}
+[hidden]{display:none!important}@media(max-width:900px){#strip{grid-template-columns:repeat(4,1fr)}.seen{grid-template-columns:1fr}#strip button{font-size:11px}h1{font-size:21px}button{padding:5px 8px}}
+</style>
+<main id="main">
+<header><h1>石廊 · 里火照亮走廊</h1><nav><button id="swap">对照原试光</button><button id="personBtn" aria-pressed="true">妮芙</button><button id="ccBtn" aria-pressed="true">字幕</button><button id="solo">单图放大</button></nav></header>
+<div class="seen">
+<figure id="ref"><figcaption><span id="refname">第一镜　封门</span><small>R01 试排</small></figcaption><div class="frame"><img id="reference" src="preview_r01/qa/t2.5_1920.jpg" alt="第一镜"></div></figure>
+<figure><figcaption><span id="front"></span><small>第二镜已选　02:11 U4 右下</small></figcaption><div class="frame" id="scene"><img id="person" src="../S3_Threshold_v1/S3_01_Niamh_back_standing_U2_cutout_v1.png" alt="妮芙背影试位"><img id="cc" src="preview_r01/cap1.png" alt="Then the stones lit up."></div></figure>
+</div>
+<section><p id="note"></p><small>← → 切换候选</small></section>
+<div id="strip" role="group" aria-label="两轮四格候选"></div>
+<footer><span>U4 使用 5824 × 3264 放大原图。其余格位取自截图。人物与字幕仅供试位。</span><a href="preview_r02/index.html">播放 U4 新版 ↗</a></footer>
+</main>
+<script>
+const $=s=>document.getElementById(s)
+const data=[[1781,1020,52,94,'01:59'],[1792,1080,113,116,'02:11']]
+const notes=['蓝火集中在远端，近处石面偏暗。','门缝细，冷暖分明。通道居中，前景石柱较重。','道路往右拐，火光有层次。门边亮面偏宽。','第一对火很醒目，门边的暖色容易看成敞开的出口。','火离地较高，远处散开，路线较难判断。','前景有冷光，入口向里退了几步。','未采用 · 中央一片全黑，路面在亮处中断，容易看成前方受阻。','已选 · 远处的蓝火与石板路相互呼应，让人看出还能继续往里走。']
+const positions=[41.8,24,20,21,24,24,41.8,41.8]
+let current=7,compare=false
+function paint(el,i){
+ if(i===7){
+  el.style.backgroundImage='url(S3_corridor_02_blue_fire_r02_U4_download_v1.png)'
+  el.style.backgroundSize='cover';el.style.backgroundPosition='center'
+  return
+ }
+ const group=i>>2, [w,h,x,y]=data[group],u=x+i%2*781,v=y+((i%4)>>1)*438
+ el.style.backgroundImage='url(S3_corridor_02_blue_fire_r0'+(group+1)+'_grid_large_capture.png)'
+ el.style.backgroundSize=(w/781*100)+'% '+(h/438*100)+'%'
+ el.style.backgroundPosition=u/(w-781)*100+'% '+v/(h-438)*100+'%'
+}
+function label(i){return data[i>>2][4]+'　U'+(i%4+1)}
+function display(i){
+ current=(i+8)%8;paint($('scene'),current);$('front').textContent=label(current)+'　'+['左上','右上','左下','右下'][current%4]
+ $('note').textContent=notes[current];$('person').style.left=positions[current]+'%'
+ Array.from($('strip').children).forEach((btn,j)=>btn.setAttribute('aria-pressed',j===current))
+}
+for(let i=0;i<8;i++){const b=document.createElement('button'),p=document.createElement('span');p.className='frame';paint(p,i);b.append(p,label(i)+(i===7?' ✓':''));b.onclick=()=>display(i);$('strip').append(b)}
+$('swap').onclick=()=>{compare=!compare;$('reference').src='preview_r01/qa/t'+(compare?'10.5':'2.5')+'_1920.jpg';$('refname').textContent=$('reference').alt=compare?'第二镜　原构图试光':'第一镜　封门';$('swap').textContent=compare?'对照封门':'对照原试光';$('main').classList.remove('solo');$('solo').textContent='单图放大'}
+for(let id of ['person','cc'])$(id+'Btn').onclick=()=>{$(id).hidden=!$(id).hidden;$(id+'Btn').setAttribute('aria-pressed',!$(id).hidden)}
+$('solo').onclick=()=>{$('solo').textContent=$('main').classList.toggle('solo')?'并排对照':'单图放大'}
+document.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();display(current+(e.key==='ArrowLeft'?-1:1))}})
+display(7)
+</script></html>

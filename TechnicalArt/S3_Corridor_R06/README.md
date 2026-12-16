@@ -1,5 +1,7 @@
 # S3 第一节　点光接入说明 R06
 
+**2026-12-16　版本补记**　12 月 14 日暂存清单的 182 个路径已按文件大小与 SHA-256 复核，纳入本轮设计仓 LFS 范围。试玩已改为返场自动点火，见[R05 导读](../../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/README.md)。下文保留当次交付条件。
+
 2026-12-14　[浏览器对照](../../TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r06/index.html) · [时序和光源位置](../../TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r06/README.md) · [S3CorridorLights.cs](S3CorridorLights.cs)
 
 [本次保留在共享目录的媒体清单](SHARED_MEDIA_2026-12-14.tsv)按相对路径、字节数和 SHA-256 登记。此次 Git 同步不上传新 LFS 对象，单独克隆可能缺少试排图和实录。工作站按[执行单](../../CommandForAgentToInitialRun/2026-12-14_S3_Corridor_Section1_R01_Unity.md)取五图包，避免重复提交临时副本。

@@ -1,6 +1,18 @@
 # Agent 任务单索引与写法
 
-**2026-12-14　工作站当前执行入口，待接单**　[石廊第一节 Unity R01](2026-12-14_S3_Corridor_Section1_R01_Unity.md)。先推基线，不推 LFS。视频 R02 复测已并入本单，再按 R06 设计接入关卡并回传实机证据。
+**2026-12-16　当前唯一入口 · [森林与石廊 R06](2026-12-16_S3_Corridor_Playtest_R06_Unity.md)**　[负责人六项反馈](../ForDesignScreenShot/2026-12-16_for-s3-corridor-r05-feedback/README.md)已收齐。工作站 Docs/AI/UnityProjectContext.md 已登记，待接单。R05 已回报，旧单不重发。
+
+**2026-12-16　森林拾取与石廊试玩 R05 已回报，待负责人试玩**　[R05 录像导读](../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/README.md) · [原报](../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/S3_Corridor_Playtest_R05.md)。本轮[执行单](2026-12-16_S3_Corridor_Playtest_R05_Unity.md)已完成工作站复查。以下状态按制作日期保留。
+
+**2026-12-16　已接单并回报**　[石廊 R05 与森林铁十字拾取](2026-12-16_S3_Corridor_Playtest_R05_Unity.md) · [R04 四项反馈](../ForDesignScreenShot/2026-12-16_for-s3-corridor-r04-feedback/README.md) · [冷光四图](../TechnicalArt/unity_drop/2026-12-16_S3_Corridor_Playtest_R05/README.md)。已在网络工程 Docs/AI/UnityProjectContext.md 登记入口。推送基线 main 7b38355。回报 Docs/S3_Corridor_Playtest_R05.md。
+
+**2026-12-15　工作站已回报，待负责人试玩反馈**　[石廊第一节 R04 执行单](2026-12-15_S3_Corridor_Playtest_R04_Unity.md) · [实录与原报](../ForDesignScreenShot/2026-12-15_for-s3-corridor-playtest-r04/README.md) · [本轮反馈](../ForDesignScreenShot/2026-12-15_for-s3-corridor-r03-feedback/README.md) · [两张无字成画](../TechnicalArt/unity_drop/2026-12-15_S3_Corridor_Playtest_R04/README.md)。接续 R03，替换首步点火和 OP03 占位。回报 Docs/S3_Corridor_Playtest_R04.md。
+
+**2026-12-15　工作站已回报，待负责人试玩**　[石廊第一节 R03](2026-12-14_S3_Corridor_Playtest_R03_Unity.md) · [原报与实录](../ForDesignScreenShot/2026-12-15_for-s3-corridor-playtest-r03/README.md)。已含银簪 R02 核对。
+
+**2026-12-14　并入 R03**　[石廊银簪 R02 实机核对](2026-12-14_S3_Corridor_Hairpin_R02_Unity.md)。v3 贴图已预置，待核地面暖闪、回忆与返场。
+
+**2026-12-14　工作站已回报**　[石廊第一节 Unity R01](2026-12-14_S3_Corridor_Section1_R01_Unity.md) · [石廊与视频复测](../ForDesignScreenShot/2026-12-14_for-s3-corridor-section1-r01/README.md)。原实录为木簪占位。
 
 **2026-12-12 · S3 视频 R02 原记录，已并入上单**　[门外 MP4 重导与实测](2026-12-12_S3_Threshold_Video_R02_Unity.md)。已预放入工作站，保留 v3 文件名。
 

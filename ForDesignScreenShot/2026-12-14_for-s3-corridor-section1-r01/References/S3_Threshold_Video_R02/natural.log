@@ -1,0 +1,20 @@
+0.000 start 1920x1080 True
+0.608 ready (4.80, -0.26) 74976 notes False False cross True pulse True count 0
+4.186 move (23.50, 1.31)
+6.592 74976 notes True False cross True pulse True count 5
+7.487 move (27.19, 1.31)
+12.546 74976 notes True True cross True pulse True count 5
+14.124 door 74976 notes True True cross True pulse True count 5
+14.125 page 0 A cold light shone beneath the hill. music False 0
+14.184 frame -1->0 black 1
+14.225 frame 0->1 black 0.8933333
+15.385 outside A cold light shone beneath the hill. 0.2389297
+16.517 frame 55->56 black 0
+16.559 frame 56->57 black 0
+16.613 frame 57->0 black 0
+16.640 frame 0->1 black 0
+18.579 page 1 A cold light shone beneath the hill. music True 193804
+19.891 inside Her footsteps echoed down the passage. 0.3
+23.383 unload 74976 notes True True cross True pulse True count 5
+23.385 ending
+24.312 FINISHED MainMenu

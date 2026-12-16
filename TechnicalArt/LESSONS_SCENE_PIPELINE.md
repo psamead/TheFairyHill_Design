@@ -1,5 +1,7 @@
 # 经验库：2D 横版场景从出图到 Unity（《妖精丘陵》第一章，2026-10-26 ~ 10-30）
 
+**2026-12-16　可站立的隐板**　[制作记录 §3](S3_CORRIDOR_DESIGN_R03_R05_2026-12-16.md) · [脚步局部](../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/References/S3_Corridor_Playtest_R05/Steps.jpg)。承重碰撞体决定显影，当前鞋位决定光斑，历次落点决定波纹。用停步、折返和暂停区分这三个量。事件已录到但画面空白时，先查 CanvasRenderer 与网格材质的顶点色，再改亮度。此处适用于 URP 2D 的本轮实现。
+
 **2026-12-14　石缝与点光**　[接线](S3_Corridor_R06/README.md) · [试排](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r06/README.md)。光源位置跟墙的视差，亮度跟角色离入口的距离。相机还没动就走到 x=7.2 可检验两者是否混用。森林幸运草是柔光精灵，角色和铁十字用 Light2D。先看生成代码，再决定哪些物件要真正照亮材质。
 
 ## 2026-12-14　同一站位核对可见性与承重

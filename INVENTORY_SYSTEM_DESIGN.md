@@ -1,5 +1,7 @@
 # 妖精丘陵 · 背包系统（妮芙的小挎包）设计 v1（2026-10-26）
 
+**2026-12-16　Memories 回看 · 待 R06 实机验证**　[R06 唯一执行单](CommandForAgentToInitialRun/2026-12-16_S3_Corridor_Playtest_R06_Unity.md)。Relics 保存物品，Memories 按回忆分条。Iron Cross 收录四页。Silver Hairpin 收录画花、戴簪两页，首次拾取卡仅用于首播。退出回放回到暂停的挎包，不重复发物或推进剧情。
+
 ## 2026-12-14　牵挂与挎包（v2.4）
 
 [存在值规则](StoryDesign/S3_OVERLAP_EXISTENCE_2026-12-14.md)。沿用存在值和三叶草心形。牵挂是妮芙对家和朋友的联系，不增设第二条资源。每累计十枚三叶草恢复一格，交易后的上限仍有效。余额、拾取 ID 和累计里程分别保留。

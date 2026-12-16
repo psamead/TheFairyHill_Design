@@ -1,5 +1,7 @@
 <!-- 美术交接文件：给新对话（美术宣传 + 技术美术）、Codex 和日后追踪用。2026-10-12 由故事框架对话拆出。 -->
 
+**2026-12-16　美术交接**　[十页图解](TechnicalArt/石廊与铁十字_设计开发复盘_R03-R05_2026-12-16.docx) · [PDF](TechnicalArt/石廊与铁十字_设计开发复盘_R03-R05_2026-12-16.pdf) · [石廊制作与提示词记录](TechnicalArt/S3_CORRIDOR_DESIGN_R03_R05_2026-12-16.md) · [两段录像与时间表](ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/README.md)。森林卡用[竖版断绳源图](TechArtAsset/Scenes/S1b_ForestPath/props/F_prop_cross_src.png)。石廊用[冷光母版](MJ_ref/Slideshow/S3_Corridor_v1/01b_pulse_v1/README.md)分出底画、弧、环和星，峰值图用于比色。[拾簪第三镜](MJ_ref/Slideshow/S3_Hairpin_Memory_v1/README.md)保留 U3 动作、U2 侧脸，鬓发盖接缝。奥伊辛咖啡色眼睛，妮芙绿色。工作站已试装，实机亮度与字位待审。
+
 **2026-12-14　石廊第一节 · 负责人认可设计试排**　[五页图解](TechnicalArt/石廊第一节_从封门到拾簪_R06_2026-12-14.docx) · [R06 试排](TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r06/index.html) · [Unity 第一节 R01](CommandForAgentToInitialRun/2026-12-14_S3_Corridor_Section1_R01_Unity.md)。先推工作站现有 Git 基线，再查过门视频 R02，进入 38.4u 石廊，拾簪后到终点。共享包已校验，待工作站接单和实机回报。本轮不上传 LFS 对象，素材从共享目录取用。
 
 **2026-12-14　石廊第一节 R05**　[试排](TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r05/index.html) · [动作与照明](TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r05/README.md) · [石门框 MJ 准备词](TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r05/S3_gate_frame_r01_discord.txt)。负责人调整时序，门口暖光 → 急闭全黑 → 高处与门缝漏光 → 等首步 → 悬空蓝火起 → 十字微光随行。沿用隐板与牵挂。待负责人看样，未发 Unity 任务。

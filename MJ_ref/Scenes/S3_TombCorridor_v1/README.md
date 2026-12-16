@@ -1,5 +1,13 @@
 # 第二章 · 可操作石廊场景参考
 
+**2026-12-15　[试玩 R03 五张放大原图](Playtest_R03/README.md)**　两张蓝火 U3、沟壑 U1 和 U2、隐形石板 U3 均已归档。[封门四格](../../Slideshow/S3_Corridor_v1/README.md)另存于幻灯片目录。
+
+**2026-12-14　[试玩 R03 四组回图](Playtest_R03/README.md)**　蓝火双尖与侧卷、沟壑、隐形石板均为四格初选，待放大。[两页选图对照 Word](Playtest_R03/S3_R03_grid_review_r01.docx) · [PDF](Playtest_R03/S3_R03_grid_review_r01.pdf)
+
+**2026-12-14　[发簪 R05](Hairpin_R05/README.md)**　负责人选 U4 为主体，取 U1 的银色与红花。石廊正式采用[分层合成 v3](../../../TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_hairpin_r05/README.md)。
+
+**2026-12-14　奥伊芯发簪**　[木夹 R01](Hairpin_R01/README.md) 偏朴素，[木簪 R02](Hairpin_R02/README.md) 偏写实，[R03](Hairpin_R03/README.md) 的卷头不符合负责人期望。[R04](Hairpin_R04/README.md) 改试镂空凯尔特三角结与奥伊芯的花。确认人间不发光、里世界微亮。保留现有占位。
+
 **2026-12-14　门框 R01**　[负责人提供的 Discord 四格截图](S3_gate_frame_r01_grid_capture.png) · [R06 试摆](../../../TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r06/README.md)。左下 U3 取横梁与右柱，右上 U2 留作仰视参考。负责人已认可 R06 浏览器试排。保留 930 × 1096 四格截图供复现。两张放大原图均为 3584 × 5376 PNG，按横梁斜度和柱身裂纹核对后从 MJ_ref 根目录改名移入，移动前后 SHA-256 一致。[门框准备词](../../../TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r05/S3_gate_frame_r01_discord.txt)
 
 | 资产与用途 | 原下载名 | SHA-256 |

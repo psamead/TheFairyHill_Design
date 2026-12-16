@@ -1,0 +1,11 @@
+0.000 start 1280x720 True
+0.835 source -24490 S3_TombCorridor_BGM_v1_loop 0.3 156172
+3.334 Esc in U1 0.8429757
+3.935 ready S3 95014 notes False False cross True pulse True count 0 ID  pin False music -24490 S3_TombCorridor_BGM_v1_loop 0.3 293529 (2.70, 0.01) listeners 1 camera 1 players 1 global 1
+5.127 look True flash 0.3803088 age 0.6042566
+5.705 Esc in U4 0.1202839
+5.953 story loaded False lights 5 -24490 S3_TombCorridor_BGM_v1_loop 0.3 381964 frames WispB,WispB,WispC,WispC,WispB
+5.953 first step (2.81, 0.01) daylight 0.2397887
+6.481 unlocked True
+7.256 move (5.84, 0.09)
+7.257 FINISHED skip

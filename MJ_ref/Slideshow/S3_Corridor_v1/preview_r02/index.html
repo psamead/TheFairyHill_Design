@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>封门与里火 · 石廊第一节 R02 · U4</title>
+<style>
+*{box-sizing:border-box}body{background:radial-gradient(ellipse at 50% 0,#132a31,#060e12 72%);color:#eee3ca;margin:0;min-height:100vh;display:grid;place-items:center;font:14px/1.6 "Microsoft Yahei",sans-serif}main{width:min(96vw,1280px,max(780px,calc((100vh - 212px)*16/9)));padding:14px 0}header,section,footer{display:flex;gap:12px;align-items:center;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:10px}h1{font:normal 26px "STSong",SimSun,serif;letter-spacing:3px;margin:0}small,footer{color:#a0b8bb;letter-spacing:1px;font-size:12px}article{position:relative;width:100%;aspect-ratio:16/9;box-shadow:0 0 0 1px #435254;background:#010305;cursor:pointer}video,img{width:100%;height:100%;object-fit:contain;position:absolute;inset:0}img{pointer-events:none;opacity:0}section{margin:13px 0;gap:8px}button{color:inherit;background:#132328;border:1px solid #445658;border-radius:4px;padding:6px 13px;cursor:pointer;font:inherit}button:hover,button[aria-pressed=true]{border-color:#b7d8d9;background:#1b383e}button:focus-visible,input:focus-visible{outline:2px solid #eac47e}#play{background:#e4c68e;color:#152025;min-width:78px}input{flex:1;min-width:70px;accent-color:#ecc988;cursor:pointer}time{color:#d5c6a7;font-variant-numeric:tabular-nums}nav{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}nav button{padding:8px;border-color:transparent;border-top:2px solid #39545b;background:#101e23}nav button[aria-current=true]{border-top-color:#e4c68e;background:#192c31}nav span{font:13px monospace;color:#9cc9cf;margin-right:12px}footer{margin-top:12px;justify-content:space-between}a{color:#e3cb9c}@media(max-width:680px){nav span{display:block;margin:0}nav button{font-size:12px;padding:6px 0}button{padding:4px 8px}time{font-size:11px}section input{order:-1;flex-basis:100%}}
+</style>
+<main>
+<header><h1>封门与里火</h1><small>妖精丘陵　/　第二章 · 石廊第一节　　R02 · U4</small></header>
+<article id="stage" aria-label="石廊开场预览">
+<video playsinline preload="auto" src="S3_Corridor_clean_r02.mp4" poster="qa/t10.5_1920.jpg"></video>
+<img src="cap0.png" alt="The stone sealed the way back."><img src="cap1.png" alt="Then the stones lit up.">
+</article>
+<section>
+<button id="play">播放</button><button id="again">重播</button>
+<input id="seek" type="range" value="0" min="0" max="15" step="0.01" aria-label="进度"><time>00.0 / 15 s</time>
+<button id="cc" aria-pressed="true">字幕开</button><button id="sound">静音</button><button id="full">全屏</button>
+</section>
+<nav aria-label="定格对照"><button data-t="2.5"><span>02.50</span>石门封闭</button><button data-t="6.35"><span>06.35</span>胸前光脉</button><button data-t="10.5"><span>10.50</span>里火照廊</button><button data-t="13.7"><span>13.70</span>回到石廊</button></nav>
+<footer><div>点击分镜定格对照　·　播放时按任意键推进，Esc 跳至石廊</div><div><a href="../compare_02.html">选图对照</a>　·　<a href="../preview_r01/index.html">原试光版</a></div></footer>
+</main>
+<script>
+const $=s=>document.querySelector(s), v=$('video'), cap=document.querySelectorAll('img'), keys=[...document.querySelectorAll('nav button')],seek=$('#seek')
+let show=true,started=false
+function sync(){
+ const t=v.currentTime
+ seek.value=t;$('time').textContent=t.toFixed(1).padStart(4,'0')+' / 15 s'
+ $('#play').textContent=v.ended?'再看一次':v.paused?'播放':'暂停'
+ const opacity=(a,b,c,d)=>show&&started?Math.max(0,Math.min(1,(t-a)/(b-a),(d-t)/(d-c))):0
+ cap[0].style.opacity=opacity(1.25,1.57,5.01,5.22);cap[1].style.opacity=opacity(8.32,8.63,12.44,12.67)
+ const ix=!started?2:t<1?-1:t<5.42?0:t<8.1?1:t<12.91?2:3
+ keys.forEach((k,i)=>k.setAttribute('aria-current',i===ix))
+}
+function loop(){sync();if(!v.paused)requestAnimationFrame(loop)}
+function jump(t,run=false){started=true;v.pause();v.currentTime=t;if(run)v.play();sync()}
+v.onplay=()=>{started=true;loop()};v.onpause=v.onseeked=v.onended=sync
+$('#stage').onclick=$('#play').onclick=()=>v.paused?v.play():v.pause()
+$('#again').onclick=()=>jump(0,true);seek.oninput=()=>jump(+seek.value,!v.paused)
+$('#sound').onclick=()=>{v.muted=!v.muted;$('#sound').textContent=v.muted?'开声音':'静音'}
+$('#cc').onclick=()=>{show=!show;$('#cc').setAttribute('aria-pressed',show);$('#cc').textContent=show?'字幕开':'字幕关';if(!started)jump(10.5);sync()}
+$('#full').onclick=()=>$('#stage').requestFullscreen()
+keys.forEach(k=>k.onclick=()=>jump(+k.dataset.t))
+document.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.altKey||e.metaKey||e.repeat||['Tab','Shift','Control','Alt','Meta'].includes(e.key))return
+ if(e.key==='Escape'){if(!document.fullscreenElement)jump(12.93,true);return}
+ if(e.target===seek||e.target.matches('button:focus-visible')&&[' ','Enter'].includes(e.key))return
+ if(!v.paused){e.preventDefault();let t=v.currentTime;jump(t<1?1.4:t<5.42?5.42:t<8.1?8.1:t<12.91?12.93:15,t<12.91)}
+})
+sync()
+</script>
+</html>
