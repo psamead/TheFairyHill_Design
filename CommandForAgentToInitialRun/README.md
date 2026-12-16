@@ -1,5 +1,9 @@
 # Agent 任务单索引与写法
 
+**2026-12-17　[森林与石廊 R07](2026-12-17_S3_Corridor_Playtest_R07_Unity.md) 已回传，勿重复派单。**　[输入清单](../TechnicalArt/unity_drop/2026-12-17_S3_Corridor_Playtest_R07/README.md) · [三次回传与实录](../ForDesignScreenShot/2026-12-17_for-s3-corridor-playtest-r07/README.md) · [接续入口](../STORYBOARD_RESUME.md)。以下为历史记录。
+
+**2026-12-17　R06 已回报。** [实录与原报](../ForDesignScreenShot/2026-12-17_for-s3-corridor-playtest-r06/README.md) · [七项反馈与 R07 试排](../ForDesignScreenShot/2026-12-17_for-s3-corridor-r06-feedback/README.md)。未下发新单，不重复执行 R06。以下保留发布时状态。
+
 **2026-12-16　当前唯一入口 · [森林与石廊 R06](2026-12-16_S3_Corridor_Playtest_R06_Unity.md)**　[负责人六项反馈](../ForDesignScreenShot/2026-12-16_for-s3-corridor-r05-feedback/README.md)已收齐。工作站 Docs/AI/UnityProjectContext.md 已登记，待接单。工作站完成 R06、核验并交回报告后，按本单末节推送 Unity 工程。R05 已回报，旧单不重发。
 
 **2026-12-16　森林拾取与石廊试玩 R05 已回报，待负责人试玩**　[R05 录像导读](../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/README.md) · [原报](../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/S3_Corridor_Playtest_R05.md)。本轮[执行单](2026-12-16_S3_Corridor_Playtest_R05_Unity.md)已完成工作站复查。以下状态按制作日期保留。

@@ -1,5 +1,7 @@
 # 石廊第一节开场幻灯片
 
+**2026-12-17　冷光与里火**　沿用 U1 封门、01b 冷光和 U4 里火。黑场点光早于人物，实景扫光后进 U4。回到暗廊后先亮五火，最后恢复入口阳光。 [制作记录](../../../TechnicalArt/S3_CORRIDOR_DESIGN_R06_R07_2026-12-17.md) · [回传](../../../ForDesignScreenShot/2026-12-17_for-s3-corridor-playtest-r07/README.md)。R07 已接入并完成工作站模拟输入复测，待负责人试玩。较早状态按日期保留。
+
 **2026-12-16　森林拾取与石廊试玩 R05 已回报，待负责人试玩**　[R05 录像导读](../../../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/README.md) · [原报](../../../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/S3_Corridor_Playtest_R05.md)。本轮[执行单](../../../CommandForAgentToInitialRun/2026-12-16_S3_Corridor_Playtest_R05_Unity.md)已完成工作站复查。以下状态按制作日期保留。
 
 ## 01b · 封门后的铁十字脉动特写（2026-12-16，冷光展开设计通过）

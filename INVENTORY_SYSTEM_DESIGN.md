@@ -1,5 +1,7 @@
 # 妖精丘陵 · 背包系统（妮芙的小挎包）设计 v1（2026-10-26）
 
+**2026-12-17　回忆与遗物**　收断绳只开遗物，荆棘墙首次 Q 后打开 FP01–04。拾簪首播含 HM01，回看仅 HM02、HM03。回放暂停关卡，返回原行，不重复发物品、点火或播放获得音。新冒险清空。 [制作记录](TechnicalArt/S3_CORRIDOR_DESIGN_R06_R07_2026-12-17.md) · [回传](ForDesignScreenShot/2026-12-17_for-s3-corridor-playtest-r07/README.md)。R07 已接入并完成工作站模拟输入复测，待负责人试玩。较早状态按日期保留。
+
 **2026-12-16　Memories 回看 · 待 R06 实机验证**　[R06 唯一执行单](CommandForAgentToInitialRun/2026-12-16_S3_Corridor_Playtest_R06_Unity.md)。Relics 保存物品，Memories 按回忆分条。Iron Cross 收录四页。Silver Hairpin 收录画花、戴簪两页，首次拾取卡仅用于首播。退出回放回到暂停的挎包，不重复发物或推进剧情。
 
 ## 2026-12-14　牵挂与挎包（v2.4）

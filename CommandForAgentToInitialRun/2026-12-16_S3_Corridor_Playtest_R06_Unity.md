@@ -1,5 +1,9 @@
 # 2026-12-16　森林与石廊 R06 · 回忆回看、十字光和里世界石块
 
+**历史执行单。** 最新返修、回传和工作站发布要求见 [R07](2026-12-17_S3_Corridor_Playtest_R07_Unity.md)。
+
+**已执行，历史单。** 见 [R06 工作站回报](../ForDesignScreenShot/2026-12-17_for-s3-corridor-playtest-r06/README.md)和[本轮试玩反馈](../ForDesignScreenShot/2026-12-17_for-s3-corridor-r06-feedback/README.md)。后续预览尚未派单。
+
 **The Fairy Hills · TheFairyHill2D 工作站 Codex 执行。** 负责人试玩 R05 后提出六项修改。本单是本轮唯一执行入口，设计端未改场景、代码或素材。请在原工程接单、实施、编译并用 Play Mode 复核，交回两段有游戏声的录像与一份报告。当前为派发要求，实施和负责人验收另记。
 
 ## 先保护原工程

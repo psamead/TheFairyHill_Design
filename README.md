@@ -1,5 +1,9 @@
 # The Fairy Hills · Design Repository
 
+**2026-12-17　R07 已接入并完成工作站模拟输入复测，待负责人试玩。**　[十页图解](TechnicalArt/石廊光脉与拾取回忆_设计开发复盘_R06-R07_2026-12-17.docx) · [PDF](TechnicalArt/石廊光脉与拾取回忆_设计开发复盘_R06-R07_2026-12-17.pdf) · [制作记录与提示词](TechnicalArt/S3_CORRIDOR_DESIGN_R06_R07_2026-12-17.md) · [原报和录像](ForDesignScreenShot/2026-12-17_for-s3-corridor-playtest-r07/README.md) · [当前任务](STORYBOARD_RESUME.md)。工作站三次回传齐全。下方早期状态和授权按日期存档。
+
+**2026-12-17　R06 已回报，R07 预览待审，未派单。**　[七项反馈](ForDesignScreenShot/2026-12-17_for-s3-corridor-r06-feedback/README.md) · [三段预览与试听](ForDesignScreenShot/2026-12-17_for-s3-corridor-r06-feedback/preview_v1/README.md) · [R06 原报与录像](ForDesignScreenShot/2026-12-17_for-s3-corridor-playtest-r06/README.md)。两处拾取共用短音，石廊实景采用森林星芒设置。下方为历史记录。
+
 **2026-12-16　森林与石廊 R06 已登记，待工作站接单**　[六项试玩反馈](ForDesignScreenShot/2026-12-16_for-s3-corridor-r05-feedback/README.md) · [R06 唯一执行单](CommandForAgentToInitialRun/2026-12-16_S3_Corridor_Playtest_R06_Unity.md)。负责人已试玩 R05。下一轮检查挎包回忆回看、十字光扫过后点火、两章隐板及脚下提示。下方为历史记录。
 
 **新对话 15**　[当前任务与暂停项](STORYBOARD_RESUME.md) · [换对话规则见第 5.7 节](AGENT_PROCESS_GUIDELINES.md)

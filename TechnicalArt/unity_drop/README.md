@@ -1,5 +1,7 @@
 # Unity 美术素材临时交接区
 
+**2026-12-17　[R07 输入包](2026-12-17_S3_Corridor_Playtest_R07/README.md)**　[工作站核验](../../ForDesignScreenShot/2026-12-17_for-s3-corridor-playtest-r07/References/S3_Corridor_Playtest_R07/Inputs.csv) 22 项复制和 48 项原有输入全部匹配。[三次回传](../../ForDesignScreenShot/2026-12-17_for-s3-corridor-playtest-r07/README.md)已到。
+
 **2026-12-16　森林拾取与石廊试玩 R05 已回报，待负责人试玩**　[R05 录像导读](../../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/README.md) · [原报](../../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/S3_Corridor_Playtest_R05.md)。本轮[执行单](../../CommandForAgentToInitialRun/2026-12-16_S3_Corridor_Playtest_R05_Unity.md)已完成工作站复查。以下状态按制作日期保留。
 
 **2026-12-16　[石廊 R05 铁十字冷光四图](2026-12-16_S3_Corridor_Playtest_R05/README.md)**　无字底画、青色断弧、光环、星芒，交由工作站导入。

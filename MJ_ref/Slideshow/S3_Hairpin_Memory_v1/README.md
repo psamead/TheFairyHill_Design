@@ -1,5 +1,7 @@
 # 拾簪回忆 · 短了一瓣
 
+**2026-12-17　银簪回看**　HM01 卡仅在获得时出现，HM02–03 收入 Memories。拾簪新增与铁十字相同的短声，回放不重播。 [制作记录](../../../TechnicalArt/S3_CORRIDOR_DESIGN_R06_R07_2026-12-17.md) · [回传](../../../ForDesignScreenShot/2026-12-17_for-s3-corridor-playtest-r07/README.md)。R07 已接入并完成工作站模拟输入复测，待负责人试玩。较早状态按日期保留。
+
 **2026-12-16　森林拾取与石廊试玩 R05 已回报，待负责人试玩**　[R05 录像导读](../../../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/README.md) · [原报](../../../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/S3_Corridor_Playtest_R05.md)。本轮[执行单](../../../CommandForAgentToInitialRun/2026-12-16_S3_Corridor_Playtest_R05_Unity.md)已完成工作站复查。以下状态按制作日期保留。
 
 **2026-12-15　[R03 三镜连看](preview_r03.html) · 戴簪镜修订待审**　[第三镜无字成图](S3_hairpin_wearing_r03_composite_v1.png) · [PhotoCraft](S3_hairpin_wearing_r03_composite_v1.pcraft) · [分层 PSD](S3_hairpin_wearing_r03_composite_v1.psd) · [鬓发标注](S3_hairpin_wearing_r03_owner_hair.png) · [字幕标注](S3_hairpin_wearing_r03_owner_caption.png)

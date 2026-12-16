@@ -1,5 +1,7 @@
 # MJ_ref 图片资产清单（ASSETS）
 
+**2026-12-17　既有选图复用**　U1、01b、U4 与拾簪双人画沿用原件。新增审片资料与短音见制作记录第 6 节，无新 MJ 生成。 [制作记录](../TechnicalArt/S3_CORRIDOR_DESIGN_R06_R07_2026-12-17.md) · [回传](../ForDesignScreenShot/2026-12-17_for-s3-corridor-playtest-r07/README.md)。R07 已接入并完成工作站模拟输入复测，待负责人试玩。较早状态按日期保留。
+
 **2026-12-16　总表增补与变更记录**　[十页图解](../TechnicalArt/石廊与铁十字_设计开发复盘_R03-R05_2026-12-16.docx) · [PDF](../TechnicalArt/石廊与铁十字_设计开发复盘_R03-R05_2026-12-16.pdf) · [石廊制作与提示词记录](../TechnicalArt/S3_CORRIDOR_DESIGN_R03_R05_2026-12-16.md) · [两段录像与时间表](../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/README.md)。附录 B 索引对应图解，第 7 节附原词路径。以下编号按各自镜次解释。
 
 | 用途 | 使用版本 | 本轮变化 |

@@ -1,5 +1,9 @@
 # ForDesignScreenShot · 设计核对截图
 
+**2026-12-17　[R07 三次回传及原速实录](2026-12-17_for-s3-corridor-playtest-r07/README.md)**　[R06 原报](2026-12-17_for-s3-corridor-playtest-r06/README.md) · [试玩意见与已认可的三片](2026-12-17_for-s3-corridor-r06-feedback/README.md)。初次交付 132 项已核，原工程模拟输入，待负责人试玩。
+
+**2026-12-17**　[R06 实录与原报](2026-12-17_for-s3-corridor-playtest-r06/README.md) · [负责人七项反馈](2026-12-17_for-s3-corridor-r06-feedback/README.md) · [R07 预览待审](2026-12-17_for-s3-corridor-r06-feedback/preview_v1/README.md)。[图号及 SHA-256](2026-12-17_for-s3-corridor-r06-feedback/ORIGINALS.md)含补充星芒圈注。
+
 **2026-12-16　[R05 负责人试玩反馈 · 六项](2026-12-16_for-s3-corridor-r05-feedback/README.md)**　[根目录 20 张原图去向与 SHA-256](2026-12-16_for-s3-corridor-r05-feedback/ROOT_ARCHIVE.md) · [R06 执行单](../CommandForAgentToInitialRun/2026-12-16_S3_Corridor_Playtest_R06_Unity.md)。11 张复用 R04 已归档原件，7.PNG 补入 R04，4.PNG 与 13–19 归入本轮。图片保存在共享目录，本次只推普通 Git 文件。
 
 **2026-12-16　森林拾取与石廊试玩 R05 已回报，待负责人试玩**　[R05 录像导读](2026-12-16_for-s3-corridor-playtest-r05/README.md) · [原报](2026-12-16_for-s3-corridor-playtest-r05/S3_Corridor_Playtest_R05.md)。本轮[执行单](../CommandForAgentToInitialRun/2026-12-16_S3_Corridor_Playtest_R05_Unity.md)已完成工作站复查。以下状态按制作日期保留。

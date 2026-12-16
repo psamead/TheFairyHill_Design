@@ -1,12 +1,14 @@
 # 妖精丘陵：新对话接续入口
 
-## 当前任务 · 2026-12-16 · 15 · R06 已登记，待工作站回报
+## 当前任务 · 2026-12-17 · 15 · 设计端 R07 回传已核，待负责人试玩
 
-负责人已说「发完了」并授权派单。[六项试玩反馈](ForDesignScreenShot/2026-12-16_for-s3-corridor-r05-feedback/README.md)已归入[R06 唯一执行单](CommandForAgentToInitialRun/2026-12-16_S3_Corridor_Playtest_R06_Unity.md)。工作站 Docs/AI/UnityProjectContext.md 顶部已登记共享入口。设计端只写了接单提示，未改 Unity 实现。未收到接单回执前，不推定进程启动。不要重复派 R05 或 R06。
+[十页图解](TechnicalArt/石廊光脉与拾取回忆_设计开发复盘_R06-R07_2026-12-17.docx) · [PDF](TechnicalArt/石廊光脉与拾取回忆_设计开发复盘_R06-R07_2026-12-17.pdf) · [制作记录与提示词](TechnicalArt/S3_CORRIDOR_DESIGN_R06_R07_2026-12-17.md) · [原报和录像](ForDesignScreenShot/2026-12-17_for-s3-corridor-playtest-r07/README.md)
 
-**下一步**　读取工作站 Docs/S3_Corridor_Playtest_R06.md 和 Docs/References/S3_Corridor_Playtest_R06/。收到后按[截图归档规则](ForDesignScreenShot/README.md)复制报告和实录，按[反馈表](ForDesignScreenShot/2026-12-16_for-s3-corridor-r05-feedback/README.md)逐项复查，再交负责人试玩。重点区分首播与回看、环内与环外亮度、空板与静止承重。两章提示英文和衰减节奏待看实机。
+**第一步**　先看[三次回传](ForDesignScreenShot/2026-12-17_for-s3-corridor-playtest-r07/README.md)。R06 已由负责人看片并提出七项意见，R07 三段设计预览已认可。[本轮唯一执行单](CommandForAgentToInitialRun/2026-12-17_S3_Corridor_Playtest_R07_Unity.md)已完成回传，不重发。实机待负责人确认两处拾取音量、森林宽坑文字、石廊封门到点火的节奏、弱阳光和最右边连跳。分批发图先接收，等说发完再一起整理。
 
-**基线与权限**　原工程本地 R05 渲染修正 a70757b、报告 21b3502。R05 [录像时间表](ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/README.md)仅供对照。设计仓普通文件已推送至 6194a9b。负责人追加授权由工作站 Codex 在完成 R06、验证和回报后推送 Unity 工程普通 Git 提交。两仓均不推 LFS。工作站先查整个待推历史，缺对象或无法核实时保留关联提交并回报，详见 R06 末节。共享目录可读取未发布的原图和影音。
+**工作站**　清单 22 + 48 全部匹配。首次交付 132 项和内部 130 项已在设计端核过。原工程模拟输入，无新增错误。工作站报告普通阶段 d7b1a61，最终 7d0ba2f，11 个 LFS 对象已读回。工程提交和上传由工作站独立执行。
+
+**设计仓**　负责人已授权本仓文档与积存媒体。先完成图文、共享知识库和校验，再推普通 Git 验证远端，最后上传 LFS 和关联指针。以 git log、远端 main 与对象结果辨认完成度，不把工作站哈希当作设计仓提交。若负责人通知暂停，保留工作区、暂存、提交、缓存与已传对象，等本人回到原网络明确继续后再核差额。保留原图，在用图不动，确认弃用才归入 deprecated 并追记来源和原因。
 
 ### 已完成的 R05 资料与历史记录
 

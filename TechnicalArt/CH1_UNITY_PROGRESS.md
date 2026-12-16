@@ -1,5 +1,7 @@
 # Chapter 1 Unity Progress — S1 Village and Forest Path
 
+**2026-12-17　森林 R06–R07**　两坑共用落脚反馈，森林沿用幸运草色。居中提示、挂环镂空、短音与四页回放已复测。宽坑底色与听感待确认。 [制作记录](../TechnicalArt/S3_CORRIDOR_DESIGN_R06_R07_2026-12-17.md) · [回传](../ForDesignScreenShot/2026-12-17_for-s3-corridor-playtest-r07/README.md)。R07 已接入并完成工作站模拟输入复测，待负责人试玩。较早状态按日期保留。
+
 **2026-12-16　负责人试玩后追加 [R06](../CommandForAgentToInitialRun/2026-12-16_S3_Corridor_Playtest_R06_Unity.md)**　森林铁十字回忆可从 Memories 重看，坑内落脚显板、步行泛起黄绿色涟漪，站定后逐渐转暗，脚下有英文提示。以上为待实现要求。
 
 **2026-12-16　Ch1_S1b_ForestPath**　[R05 录像导读](../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/README.md) · [原报](../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/S3_Corridor_Playtest_R05.md)。柴堆拾取点沿用 (48.50, 0.03)。卡片 0.4 秒入、3.6 秒读、0.4 秒出，暂停移动并隐藏 HUD。放开按键后提示 G，再按才开挎包。Q 和四页暖光不变。回村重入不会重复拾取。检查使用模拟输入，负责人手感待验。

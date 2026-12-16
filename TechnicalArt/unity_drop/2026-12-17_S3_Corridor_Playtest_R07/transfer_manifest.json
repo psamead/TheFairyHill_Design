@@ -1,0 +1,435 @@
+{
+  "date": "2026-12-17",
+  "project": "TheFairyHill2D",
+  "baseline": "bd7b798",
+  "wav_master": {
+    "path": "ForDesignScreenShot/2026-12-17_for-s3-corridor-r06-feedback/preview_v1/Pickup_front_v1.wav",
+    "sha256": "864a0a9f076129c3775b4484ca44857255059b838c29fa55a858718cca667291"
+  },
+  "audio": {
+    "codec_name": "vorbis",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "0.490000"
+  },
+  "copied": [
+    {
+      "source": "ForDesignScreenShot/2026-12-17_for-s3-corridor-r06-feedback/preview_v1/flare_comparison.jpg",
+      "stage": "TechnicalArt/unity_drop/2026-12-17_S3_Corridor_Playtest_R07/Review/flare_comparison.jpg",
+      "target": "Docs/References/S3_Corridor_R07_Input/Review/flare_comparison.jpg",
+      "bytes": 58094,
+      "sha256": "2954339a88710ed26633d3fc8c3cdde41cc91293dc0a12654cc3d5b97b20518c",
+      "role": "design preview only"
+    },
+    {
+      "source": "ForDesignScreenShot/2026-12-17_for-s3-corridor-r06-feedback/preview_v1/R07_corridor_light_v2.mp4",
+      "stage": "TechnicalArt/unity_drop/2026-12-17_S3_Corridor_Playtest_R07/Review/R07_corridor_light_v2.mp4",
+      "target": "Docs/References/S3_Corridor_R07_Input/Review/R07_corridor_light_v2.mp4",
+      "bytes": 7801457,
+      "sha256": "552a5ec7648196e66e7951bd072fd2b266929ec434560c087a204befa51aa674",
+      "role": "design preview only"
+    },
+    {
+      "source": "ForDesignScreenShot/2026-12-17_for-s3-corridor-r06-feedback/preview_v1/R07_flare_comparison.mp4",
+      "stage": "TechnicalArt/unity_drop/2026-12-17_S3_Corridor_Playtest_R07/Review/R07_flare_comparison.mp4",
+      "target": "Docs/References/S3_Corridor_R07_Input/Review/R07_flare_comparison.mp4",
+      "bytes": 3608866,
+      "sha256": "72e6de4f6f0b0d5495c516740d78147e0d07d49b5bb42c4775fb8d5e29a18e45",
+      "role": "design preview only"
+    },
+    {
+      "source": "ForDesignScreenShot/2026-12-17_for-s3-corridor-r06-feedback/preview_v1/R07_pickups_hints_v1.mp4",
+      "stage": "TechnicalArt/unity_drop/2026-12-17_S3_Corridor_Playtest_R07/Review/R07_pickups_hints_v1.mp4",
+      "target": "Docs/References/S3_Corridor_R07_Input/Review/R07_pickups_hints_v1.mp4",
+      "bytes": 1744370,
+      "sha256": "fb137dd7bc5450ef7b4112758855f0ee3ef393a437955ac99a034ceca1d997cb",
+      "role": "design preview only"
+    },
+    {
+      "source": "ForDesignScreenShot/2026-12-17_for-s3-corridor-r06-feedback/01_cross_clasp.png",
+      "stage": "TechnicalArt/unity_drop/2026-12-17_S3_Corridor_Playtest_R07/Owner/01_cross_clasp.png",
+      "target": "Docs/References/S3_Corridor_R07_Input/Owner/01_cross_clasp.png",
+      "bytes": 129835,
+      "sha256": "85cbf26b386936ee9cdd96354b63f6b757985cf8fc1002f1991e49cd960601c2",
+      "role": "owner reference only"
+    },
+    {
+      "source": "ForDesignScreenShot/2026-12-17_for-s3-corridor-r06-feedback/02_door_fade.png",
+      "stage": "TechnicalArt/unity_drop/2026-12-17_S3_Corridor_Playtest_R07/Owner/02_door_fade.png",
+      "target": "Docs/References/S3_Corridor_R07_Input/Owner/02_door_fade.png",
+      "bytes": 743635,
+      "sha256": "f81ae471558d24dd8267ba89437428fffab9834b4dcfeede9366e81433acc927",
+      "role": "owner reference only"
+    },
+    {
+      "source": "ForDesignScreenShot/2026-12-17_for-s3-corridor-r06-feedback/03_blue_portrait.png",
+      "stage": "TechnicalArt/unity_drop/2026-12-17_S3_Corridor_Playtest_R07/Owner/03_blue_portrait.png",
+      "target": "Docs/References/S3_Corridor_R07_Input/Owner/03_blue_portrait.png",
+      "bytes": 647642,
+      "sha256": "e354d7c015f35ab2e6eb366fe9182e42b975eb1a170a2ecae1efd9da303107de",
+      "role": "owner reference only"
+    },
+    {
+      "source": "ForDesignScreenShot/2026-12-17_for-s3-corridor-r06-feedback/04_early_sun.png",
+      "stage": "TechnicalArt/unity_drop/2026-12-17_S3_Corridor_Playtest_R07/Owner/04_early_sun.png",
+      "target": "Docs/References/S3_Corridor_R07_Input/Owner/04_early_sun.png",
+      "bytes": 1015794,
+      "sha256": "877769cc457e2242c595fe8b40d97815ce587000c3fdc4f0e5b4479a3f73b206",
+      "role": "owner reference only"
+    },
+    {
+      "source": "ForDesignScreenShot/2026-12-17_for-s3-corridor-r06-feedback/05_dark_return.png",
+      "stage": "TechnicalArt/unity_drop/2026-12-17_S3_Corridor_Playtest_R07/Owner/05_dark_return.png",
+      "target": "Docs/References/S3_Corridor_R07_Input/Owner/05_dark_return.png",
+      "bytes": 930153,
+      "sha256": "0ae625a3644b0a4aeae32c4be0aa838894fafb113eb37aa695da654261bd253a",
+      "role": "owner reference only"
+    },
+    {
+      "source": "ForDesignScreenShot/2026-12-17_for-s3-corridor-r06-feedback/06_corridor_hint.png",
+      "stage": "TechnicalArt/unity_drop/2026-12-17_S3_Corridor_Playtest_R07/Owner/06_corridor_hint.png",
+      "target": "Docs/References/S3_Corridor_R07_Input/Owner/06_corridor_hint.png",
+      "bytes": 1216918,
+      "sha256": "924cc8a8167b48e0df12da608fcdad48ccb35956d5485757a20bb63342a2f691",
+      "role": "owner reference only"
+    },
+    {
+      "source": "ForDesignScreenShot/2026-12-17_for-s3-corridor-r06-feedback/07_forest_hint.png",
+      "stage": "TechnicalArt/unity_drop/2026-12-17_S3_Corridor_Playtest_R07/Owner/07_forest_hint.png",
+      "target": "Docs/References/S3_Corridor_R07_Input/Owner/07_forest_hint.png",
+      "bytes": 2676560,
+      "sha256": "4a710047ca9f6de4cb0a36804f72b5987409041eb3b3734f3dddc5c995844e20",
+      "role": "owner reference only"
+    },
+    {
+      "source": "ForDesignScreenShot/2026-12-17_for-s3-corridor-r06-feedback/08_forest_flare.png",
+      "stage": "TechnicalArt/unity_drop/2026-12-17_S3_Corridor_Playtest_R07/Owner/08_forest_flare.png",
+      "target": "Docs/References/S3_Corridor_R07_Input/Owner/08_forest_flare.png",
+      "bytes": 1017606,
+      "sha256": "31884c25867b1cfbe10a316434f8cda83bebe96b2cf4c51fb042e7dd4f284acf",
+      "role": "owner reference only"
+    },
+    {
+      "source": "ForDesignScreenShot/2026-12-17_for-s3-corridor-r06-feedback/09_corridor_flare.png",
+      "stage": "TechnicalArt/unity_drop/2026-12-17_S3_Corridor_Playtest_R07/Owner/09_corridor_flare.png",
+      "target": "Docs/References/S3_Corridor_R07_Input/Owner/09_corridor_flare.png",
+      "bytes": 148223,
+      "sha256": "dfcbb8c53fe4a459794ee9e7df9e5ceeaaa0b55e5797a8277be6c46af2c41b67",
+      "role": "owner reference only"
+    },
+    {
+      "source": "ForDesignScreenShot/2026-12-17_for-s3-corridor-r06-feedback/10_end_edge.png",
+      "stage": "TechnicalArt/unity_drop/2026-12-17_S3_Corridor_Playtest_R07/Owner/10_end_edge.png",
+      "target": "Docs/References/S3_Corridor_R07_Input/Owner/10_end_edge.png",
+      "bytes": 2351987,
+      "sha256": "fab1f5468efa27a1f0e810ad19be3ef82dbcf56c4cf59c1d0717dcd43b790819",
+      "role": "owner reference only"
+    },
+    {
+      "source": "ForDesignScreenShot/2026-12-17_for-s3-corridor-r06-feedback/12_u4_transition.png",
+      "stage": "TechnicalArt/unity_drop/2026-12-17_S3_Corridor_Playtest_R07/Owner/12_u4_transition.png",
+      "target": "Docs/References/S3_Corridor_R07_Input/Owner/12_u4_transition.png",
+      "bytes": 1145386,
+      "sha256": "5f1302bfd60d2442577eb04475bc67b93eda086e3355c759fc7d84758d2be18a",
+      "role": "owner reference only"
+    },
+    {
+      "source": "ForDesignScreenShot/2026-12-17_for-s3-corridor-r06-feedback/13_lit_return.png",
+      "stage": "TechnicalArt/unity_drop/2026-12-17_S3_Corridor_Playtest_R07/Owner/13_lit_return.png",
+      "target": "Docs/References/S3_Corridor_R07_Input/Owner/13_lit_return.png",
+      "bytes": 1059600,
+      "sha256": "8f004a87cb89f1855844a7c39b1c0f58e395463e004d9be773d157c79a5e7baa",
+      "role": "owner reference only"
+    },
+    {
+      "source": "ForDesignScreenShot/2026-12-17_for-s3-corridor-r06-feedback/14_hairpin_pickup.png",
+      "stage": "TechnicalArt/unity_drop/2026-12-17_S3_Corridor_Playtest_R07/Owner/14_hairpin_pickup.png",
+      "target": "Docs/References/S3_Corridor_R07_Input/Owner/14_hairpin_pickup.png",
+      "bytes": 185176,
+      "sha256": "3fde0bc28dd51efe62702dbf9c65fd8f60a7695a5c4621e5c6d1aaad8edbeab5",
+      "role": "owner reference only"
+    },
+    {
+      "source": "ForDesignScreenShot/2026-12-17_for-s3-corridor-r06-feedback/15_live_star_markup.png",
+      "stage": "TechnicalArt/unity_drop/2026-12-17_S3_Corridor_Playtest_R07/Owner/15_live_star_markup.png",
+      "target": "Docs/References/S3_Corridor_R07_Input/Owner/15_live_star_markup.png",
+      "bytes": 77738,
+      "sha256": "a4d636d04cfe71680a1a09918a3f4c8a79c9b4184db803b7ad92f1e555f8ceb0",
+      "role": "owner reference only"
+    },
+    {
+      "source": "ForDesignScreenShot/2026-12-17_for-s3-corridor-r06-feedback/16_forest_star_markup.png",
+      "stage": "TechnicalArt/unity_drop/2026-12-17_S3_Corridor_Playtest_R07/Owner/16_forest_star_markup.png",
+      "target": "Docs/References/S3_Corridor_R07_Input/Owner/16_forest_star_markup.png",
+      "bytes": 542508,
+      "sha256": "ace29dc9be994cde46532e63e3ff12442c5c76797eddbf5367c72f6320b7c8f8",
+      "role": "owner reference only"
+    },
+    {
+      "source": "TechnicalArt/UNITY_AGENT_RULES.md",
+      "stage": "TechnicalArt/unity_drop/2026-12-17_S3_Corridor_Playtest_R07/Rules/UNITY_AGENT_RULES.md",
+      "target": "Docs/References/S3_Corridor_R07_Input/Rules/UNITY_AGENT_RULES.md",
+      "bytes": 7173,
+      "sha256": "a85efefce1bca8147f5af7f9318f73df5cbf6e98f7479ffcbfc75ad76fdc5e70",
+      "role": "local reference only"
+    },
+    {
+      "source": "AGENT_PROCESS_GUIDELINES.md",
+      "stage": "TechnicalArt/unity_drop/2026-12-17_S3_Corridor_Playtest_R07/Rules/AGENT_PROCESS_GUIDELINES.md",
+      "target": "Docs/References/S3_Corridor_R07_Input/Rules/AGENT_PROCESS_GUIDELINES.md",
+      "bytes": 31668,
+      "sha256": "1fd0445548dd5a45d4acf35ccfbf50d4e967fcab460ca26c57ee0879c15195f7",
+      "role": "local reference only"
+    },
+    {
+      "source": "TechnicalArt/unity_drop/2026-12-17_S3_Corridor_Playtest_R07/Audio/SFX_pickup_front_R07.ogg",
+      "stage": "TechnicalArt/unity_drop/2026-12-17_S3_Corridor_Playtest_R07/Audio/SFX_pickup_front_R07.ogg",
+      "target": "Assets/_Project/Audio/SFX/SFX_pickup_front_R07.ogg",
+      "bytes": 14778,
+      "sha256": "c0908ee202aa319f2bd634fc1f674d761fc594c68b210664bd015ac10b759bb7",
+      "role": "runtime audio, first 0.490 s with fade 0.395 to 0.490"
+    }
+  ],
+  "already_local": [
+    {
+      "path": "Assets/_Project/Art/UI/F_prop_cross_src.png",
+      "bytes": 1489671,
+      "sha256": "381f8887b839a0d7aedf2686a39d749a8474b837cdf1e1d487fa4c63a85bf3d5"
+    },
+    {
+      "path": "Assets/_Project/Art/Storyboards/S3_Corridor/01b_Arc_cyan_v1.png",
+      "bytes": 64807,
+      "sha256": "16ae41ce9060e5bfe1f39f016b6f560fb834bfd9d9ea162d619c3ea8e7acace3"
+    },
+    {
+      "path": "Assets/_Project/Art/Storyboards/S3_Corridor/01b_Ring_cyan_v1.png",
+      "bytes": 220971,
+      "sha256": "aec4d96ed79eebbf1089a7f1de4092b4875e65da8b2f50a77d2a283965792428"
+    },
+    {
+      "path": "Assets/_Project/Art/Storyboards/S3_Corridor/01b_Star_cyan_v1.png",
+      "bytes": 80613,
+      "sha256": "f7a6270a220eab5ba30d59feff6046fc7046d249db8b53bff886a336408ff7a0"
+    },
+    {
+      "path": "Assets/_Project/Art/Storyboards/S3_Corridor/S3_corridor_01b_U3_cold_v1.png",
+      "bytes": 7217990,
+      "sha256": "cf92efff826620bd7901637be08f878c148024cc0f0a916e4a467e7a968a5850"
+    },
+    {
+      "path": "Assets/_Project/Art/Backgrounds/S3_TombCorridor/Beam.png",
+      "bytes": 84781,
+      "sha256": "714b6e903321c561f234dffd9ff83f5351656d67b69bc4d0e7ce521444714c2d"
+    },
+    {
+      "path": "Assets/_Project/Art/Backgrounds/S3_TombCorridor/DeepEast.png",
+      "bytes": 429216,
+      "sha256": "332a4c4fdeb542a19fa06ec3cbf854cb45b6864b45567517e8bf1b6d12dd00a1"
+    },
+    {
+      "path": "Assets/_Project/Art/Backgrounds/S3_TombCorridor/DeepWest.png",
+      "bytes": 462573,
+      "sha256": "eac0ee0a3035ee730e6fb66549a5eb53e638bd5b9706d48d074e28f74366d37d"
+    },
+    {
+      "path": "Assets/_Project/Art/Backgrounds/S3_TombCorridor/Glow.png",
+      "bytes": 17945,
+      "sha256": "4432ebc2086e3794f9cb46096b9d72fcc7db5c817e79f75630df6cf4c65b9719"
+    },
+    {
+      "path": "Assets/_Project/Art/Backgrounds/S3_TombCorridor/Hairpin.png",
+      "bytes": 222125,
+      "sha256": "5f0431337f88c51a9105883b48bc55ebc620a97621359b7d45268a2f5312c9fd"
+    },
+    {
+      "path": "Assets/_Project/Art/Backgrounds/S3_TombCorridor/HiddenStone.png",
+      "bytes": 284028,
+      "sha256": "57eda26e13a56ee18c007e70f39a3234381c81f6ced90b49535a15836e7bc1e5"
+    },
+    {
+      "path": "Assets/_Project/Art/Backgrounds/S3_TombCorridor/Lintel.png",
+      "bytes": 410712,
+      "sha256": "173d0f5b57c41abecc87b60248bee2f383b63d1cad4afc2fc8ba394d8ff9684f"
+    },
+    {
+      "path": "Assets/_Project/Art/Backgrounds/S3_TombCorridor/PulseRing.png",
+      "bytes": 28608,
+      "sha256": "ac84251c505f55abb0ad2355683d6d095f1db3749d64f40e25e2ed3b437dfae7"
+    },
+    {
+      "path": "Assets/_Project/Art/Backgrounds/S3_TombCorridor/RecessFar.png",
+      "bytes": 493327,
+      "sha256": "48cfe3cb251b822703b8ded1072d04833ac76899e9f82284044a14660fc81113"
+    },
+    {
+      "path": "Assets/_Project/Art/Backgrounds/S3_TombCorridor/RecessNear.png",
+      "bytes": 471805,
+      "sha256": "dc9eea9031a5f36d2ced9422c2515db0992e9556c4192734ee9692121eb9646e"
+    },
+    {
+      "path": "Assets/_Project/Art/Backgrounds/S3_TombCorridor/Road0.png",
+      "bytes": 1317959,
+      "sha256": "575fcf4aae8e8884bfa61de219e1eb0b380f73dd2971137105a17fcd4ea9b310"
+    },
+    {
+      "path": "Assets/_Project/Art/Backgrounds/S3_TombCorridor/Road1.png",
+      "bytes": 1316284,
+      "sha256": "cb5d684270c76e2974ae01f93ba6454b4f0b98db9cc96bcad02e7b3188b55b26"
+    },
+    {
+      "path": "Assets/_Project/Art/Backgrounds/S3_TombCorridor/ShallowEast.png",
+      "bytes": 505245,
+      "sha256": "1972c592930b81a4eeac69b165db4063f648aff5ece2dbc51b26d439ab710d97"
+    },
+    {
+      "path": "Assets/_Project/Art/Backgrounds/S3_TombCorridor/ShallowWest.png",
+      "bytes": 502605,
+      "sha256": "407c88ba536b9d2b0a124a33439ddea82d4b5053988a008791722da93d494f4b"
+    },
+    {
+      "path": "Assets/_Project/Art/Backgrounds/S3_TombCorridor/Slab.png",
+      "bytes": 471928,
+      "sha256": "bec793905cda39d6469d9f835e7e26e80ebacf1b7bf6cc99f1ee96155df34b3e"
+    },
+    {
+      "path": "Assets/_Project/Art/Backgrounds/S3_TombCorridor/StoneRim.png",
+      "bytes": 21444,
+      "sha256": "0b14a40241b0032402e7894d5c61665dca576d62a65f95afdd5183c57fe4221b"
+    },
+    {
+      "path": "Assets/_Project/Art/Backgrounds/S3_TombCorridor/Wall.png",
+      "bytes": 7799391,
+      "sha256": "57f4f1aa310ed2f867bcfbc852fcd07ff5a8191726055fc4c7a4c0f034d76045"
+    },
+    {
+      "path": "Assets/_Project/Art/Backgrounds/S3_TombCorridor/Wisp.png",
+      "bytes": 11742,
+      "sha256": "ececa4f6f5e9b2b8a82585dd0c02e18ee4b4f0cf27531c7a1b704a7148e59796"
+    },
+    {
+      "path": "Assets/_Project/Art/Backgrounds/S3_TombCorridor/WispB.png",
+      "bytes": 12417,
+      "sha256": "8d07e9c2dbf470ea6064f4b069028532fa766bf5ae271bafc7402525e3738a5e"
+    },
+    {
+      "path": "Assets/_Project/Art/Backgrounds/S3_TombCorridor/WispC.png",
+      "bytes": 11916,
+      "sha256": "63ae572f2d4aebc43542c14cf753ca49132ea3c34a3d1a0b591b40bf09be9337"
+    },
+    {
+      "path": "Assets/_Project/Art/Storyboards/Iron_Pulse_Memory/FP01_U3_cross_entrusted_composite_v4.png",
+      "bytes": 7035744,
+      "sha256": "2a62caef86e26cf7283bbd745f182f63743326af8a191f26818aa5ad240f8212"
+    },
+    {
+      "path": "Assets/_Project/Art/Storyboards/Iron_Pulse_Memory/FP02_U3_fallen_cross_composite_v2.png",
+      "bytes": 3379884,
+      "sha256": "dc0110ed422825658830b4c34d1ea451c8f8f6aa33059f01cd5eaf45d0dfee43"
+    },
+    {
+      "path": "Assets/_Project/Art/Storyboards/Iron_Pulse_Memory/FP03_U1_broken_halo_v1.png",
+      "bytes": 139363,
+      "sha256": "5cd8c30e2cbf9e47da81f1e0415079b3844c8ae63ccecc4d0191f894cf4edf68"
+    },
+    {
+      "path": "Assets/_Project/Art/Storyboards/Iron_Pulse_Memory/FP03_U1_chest_glow_composite_v1.png",
+      "bytes": 2714762,
+      "sha256": "e03fd520b865a5a8909323a6490b64f7f99cf97d831f1d7baa5e78c574e9d393"
+    },
+    {
+      "path": "Assets/_Project/Art/Storyboards/Iron_Pulse_Memory/FP03_U1_cross_star_v1.png",
+      "bytes": 167159,
+      "sha256": "09c4865a3dc2f9a31f65aa8acde8582d6ec25ee6681f4165093fc7906908ed82"
+    },
+    {
+      "path": "Assets/_Project/Art/Storyboards/Iron_Pulse_Memory/FP03_U1_lens_ring_v2.png",
+      "bytes": 303167,
+      "sha256": "185c188531350efb2e71983f2875c187a92eb4e9e9cbf73ebeaa85d136f49ed5"
+    },
+    {
+      "path": "Assets/_Project/Art/Storyboards/Iron_Pulse_Memory/FP04_U3_U1_forest_release_trial_v1.png",
+      "bytes": 929918,
+      "sha256": "696ca3f7a1e897e0f7ffa7fa186cd69cfa4619fafae4c6e3045214c2bf50d551"
+    },
+    {
+      "path": "Assets/_Project/Art/Storyboards/Iron_Pulse_Memory/FP04_U3_U1_halo_v1.png",
+      "bytes": 38868,
+      "sha256": "bc219d4c0cde74c7e020466e1ee02891fc8cb08066319e8ec9d7a05a09548739"
+    },
+    {
+      "path": "Assets/_Project/Art/Storyboards/Iron_Pulse_Memory/FP04_U3_U1_star_v1.png",
+      "bytes": 139637,
+      "sha256": "b405dc552e3074b0fa655fbd9ba722dcdd95138e510e31d70aa4832ed1f885a9"
+    },
+    {
+      "path": "Assets/_Project/Art/Storyboards/S3_Hairpin_Memory/S3_HM_02_Painting_R02.png",
+      "bytes": 3499309,
+      "sha256": "3ea4db7f0f571099f652d3da91141fd81f72125311c961dadea0d72d6afba585"
+    },
+    {
+      "path": "Assets/_Project/Art/Storyboards/S3_Hairpin_Memory/S3_HM_03_Wearing_R03.png",
+      "bytes": 3661313,
+      "sha256": "04491dc0639decbbbd6f113b9bbd4232a6bf094e9cdc63609cf24154a51c9313"
+    },
+    {
+      "path": "Assets/_Project/Audio/SFX/S3_Answer.wav",
+      "bytes": 192044,
+      "sha256": "b75f4ceb02391342f66eb4733e3b33948658eada0e1137bec86dc0cf3cc0955a"
+    },
+    {
+      "path": "Assets/_Project/Audio/SFX/S3_Door.wav",
+      "bytes": 192044,
+      "sha256": "3f08c9e790c24aad7a7ee0027dd7cb26aea556da3f5320a4fe6aa59e3c09b99b"
+    },
+    {
+      "path": "Assets/_Project/Audio/SFX/S3_Ignition.wav",
+      "bytes": 32684,
+      "sha256": "d6f6d82f42af54efc6ae0897c133904feb3dad86b03646424a76f95424825bcd"
+    },
+    {
+      "path": "Assets/_Project/Audio/SFX/S3_Stone.wav",
+      "bytes": 192044,
+      "sha256": "499f535b6ecf412232c811f0f54b3a7794b693773ef9ecbaffdc576bc7a85ce9"
+    },
+    {
+      "path": "Assets/_Project/Audio/SFX/SFX_cross_pickup.ogg",
+      "bytes": 58320,
+      "sha256": "c5a57d73da46e4a81d13fc10c31fb65a32b6886b128b8522292dc1f132300481"
+    },
+    {
+      "path": "Assets/_Project/Audio/Music/Chapter_II/S3_TombCorridor_BGM_v1_loop.ogg",
+      "bytes": 1169485,
+      "sha256": "573c54edca57b8759973c41c6e660eb5793af83925f8cb5895397fc749a2d56b"
+    },
+    {
+      "path": "Assets/_Project/Shaders/ChestMemoryTransition.shader",
+      "bytes": 4120,
+      "sha256": "7cbbcf2de971a6d526aae8d57aede64fdcae8e8cc97c23630268a78bfbfcdfd2"
+    },
+    {
+      "path": "Assets/_Project/Data/Layouts/S3_TombCorridor_layout_r01.json",
+      "bytes": 568,
+      "sha256": "5c22869d054bbdef9e0d0b959df795e03779fcd210a5ebda6a960207154230ca"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/ChestMemoryTransition.cs",
+      "bytes": 2804,
+      "sha256": "cdca92710a0089f9b84c7f41f4ef2073e08706cc808e6eab25f8968511a7eece"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/S3ColdPulse.cs",
+      "bytes": 2134,
+      "sha256": "88bb209f21f20a3b84ad62870bcc70858328fd8f8c3bdf4c5ade92d610f042ab"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/S3PulseShadow.cs",
+      "bytes": 2058,
+      "sha256": "7c0971aad0b2fe6d0126fb8715f8e24a7835e9b45adfb87c22e12690fb24d3c8"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/BrokenCordImage.cs",
+      "bytes": 1290,
+      "sha256": "8e76cbdeeb13fab731d4ad3fd9459d5c007d7589591548190280d926b11e579d"
+    }
+  ]
+}
