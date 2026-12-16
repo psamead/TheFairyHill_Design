@@ -6,7 +6,7 @@
 
 **下一步**　读取工作站 Docs/S3_Corridor_Playtest_R06.md 和 Docs/References/S3_Corridor_Playtest_R06/。收到后按[截图归档规则](ForDesignScreenShot/README.md)复制报告和实录，按[反馈表](ForDesignScreenShot/2026-12-16_for-s3-corridor-r05-feedback/README.md)逐项复查，再交负责人试玩。重点区分首播与回看、环内与环外亮度、空板与静止承重。两章提示英文和衰减节奏待看实机。
 
-**基线与权限**　原工程本地 R05 渲染修正 a70757b、报告 21b3502。R05 [录像时间表](ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/README.md)仅供对照。负责人已授权本轮整理核查后推送设计仓既有与新增普通 Git 文件。LFS 上传及其指针提交仍暂停，网络工程不推送。共享目录可读取未发布的原图和影音。
+**基线与权限**　原工程本地 R05 渲染修正 a70757b、报告 21b3502。R05 [录像时间表](ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/README.md)仅供对照。设计仓普通文件已推送至 6194a9b。负责人追加授权由工作站 Codex 在完成 R06、验证和回报后推送 Unity 工程普通 Git 提交。两仓均不推 LFS。工作站先查整个待推历史，缺对象或无法核实时保留关联提交并回报，详见 R06 末节。共享目录可读取未发布的原图和影音。
 
 ### 已完成的 R05 资料与历史记录
 
