@@ -1,0 +1,236 @@
+0.000 start 1920x1080 True
+1.840 mixBytes 48000 Stereo
+1.843 claim 0.000235699990298599 0 0 False (4.80, -0.26) 
+1.843 display 0.00224629999138415 grass 0 False 0 0 sizes 1 0.65
+2.429 ready (4.80, -0.26) 207188 notes False False grass 0 fires 0 front False pin False
+2.910 claim 1.06852269999217 1 0 False (7.49, -0.26) (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05)
+2.910 display 1.06931829999667 grass 1 False 1 0 sizes 1 0.65
+3.428 claim 1.58644789998652 2 0 False (10.40, -0.26) (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01)
+3.428 display 1.58710170001723 grass 2 False 2 0 sizes 1 0.65
+4.070 claim 2.22932460001903 3 0 False (13.98, 0.29) (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02)
+4.071 display 2.23029660002794 grass 3 False 3 0 sizes 1 0.65
+4.605 claim 2.76429810002446 4 0 False (17.01, 1.08) (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03)
+4.606 display 2.7649059999967 grass 4 False 4 0 sizes 1 0.65
+5.224 claim 3.38285950000864 5 0 False (20.47, 1.31) (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04)
+5.225 display 3.38338389998535 grass 5 False 5 0 sizes 1 0.65
+6.007 move (23.50, 1.31)
+6.020 display 4.17840219999198 hidden False 5 0 sizes 1 0.65
+8.416 display 6.5749273999827 grass 5 False 5 0 sizes 1 0.65
+8.422 207188 notes True False grass 5 fires 0 front False pin False
+9.328 move (27.19, 1.31)
+9.331 display 7.48999360000016 hidden False 5 0 sizes 1 0.65
+14.390 display 12.5489093000069 grass 5 False 5 0 sizes 1 0.65
+14.393 207188 notes True True grass 5 fires 0 front False pin False
+15.047 display 13.2053949999972 hidden False 5 0 sizes 1 0.65
+16.002 door 207188 notes True True grass 5 fires 0 front False pin False
+16.004 page 0 A cold light shone beneath the hill. music 
+17.302 outside A cold light shone beneath the hill. 0.2431973
+17.319 snap outside 15.4781887999852
+20.499 page 1 A cold light shone beneath the hill. music -118848 S3_TombCorridor_BGM_v1_loop 0.3 193804
+21.794 inside Her footsteps echoed down the passage. 0.3 -118848 S3_TombCorridor_BGM_v1_loop 0.3 251193
+21.802 snap inside 19.9608055999852
+25.562 unload 207188 notes True True grass 5 fires 0 front False pin False
+26.305 snap gate 24.4639447000227
+26.306 source -118848 S3_TombCorridor_BGM_v1_loop 0.3 446879
+26.307 gate lit=0 plumes=0 sparks=0 cues=0 left=False x=2.7 age=0 chest=0 seep=0 alpha=0 HUD=False -118848 S3_TombCorridor_BGM_v1_loop 0.3 446879
+27.241 U1 lit=0 plumes=0 sparks=0 cues=0 left=False x=2.7 age=0 chest=0 seep=0 alpha=0.002668527 HUD=False -118848 S3_TombCorridor_BGM_v1_loop 0.3 488275
+28.330 stable U1 The stone sealed the way back. size=42 lines=1 center=(1360.00, 475.00, 0.00) nav=20 0.8745098 alpha=1
+28.333 snap sealed 26.4915479000192
+32.023 gate lit=0 plumes=0 sparks=0 cues=0 left=False x=2.7 age=0 chest=0 seep=0 alpha=0.0005745183 HUD=False -118848 S3_TombCorridor_BGM_v1_loop 0.3 699014
+32.033 cold lit=0 plumes=0 sparks=0 cues=0 left=False x=2.7 age=0 chest=0 seep=0 alpha=1 HUD=False -118848 S3_TombCorridor_BGM_v1_loop 0.3 699955
+32.222 01b 0.1906088 portrait=0 center=(944.12, 532.06, 0.00) size=(33.88, 33.88) ring=(220.19, 220.19) white=0 nav=0
+32.224 snap cold0 30.3829325999832
+32.851 01b 0.820556 portrait=0 center=(944.12, 532.06, 0.00) size=(33.88, 33.88) ring=(220.19, 220.19) white=0 nav=0
+32.854 snap cold1 31.012619199988
+33.354 01b 1.321272 portrait=0.07382718 center=(944.12, 532.06, 0.00) size=(33.88, 33.88) ring=(220.19, 220.19) white=0 nav=0
+33.357 snap cold2 31.5160754999961
+33.882 01b 1.850951 portrait=0.5963972 center=(944.12, 532.06, 0.00) size=(33.88, 33.88) ring=(220.19, 220.19) white=0 nav=0
+33.884 snap cold3 32.0430421000347
+34.491 01b 2.460537 portrait=1 center=(944.12, 532.06, 0.00) size=(33.88, 33.88) ring=(220.19, 220.19) white=0 nav=0
+34.494 snap cold4 32.6526219000225
+34.863 01b 2.832302 portrait=1 center=(944.12, 532.06, 0.00) size=(325.97, 325.97) ring=(220.19, 220.19) white=0 nav=0
+34.866 snap cold5 33.0247471000184
+35.701 01b 3.670274 portrait=1 center=(944.12, 532.06, 0.00) size=(1408.47, 1408.47) ring=(696.47, 696.47) white=0 nav=0
+35.703 snap cold6 33.8623222000315
+36.592 01b 4.561127 portrait=1 center=(944.12, 532.06, 0.00) size=(3641.66, 3641.66) ring=(3197.04, 3197.04) white=1 nav=0
+36.594 snap cold7 34.7531381000299
+37.062 pulse lit=0 plumes=0 sparks=0 cues=0 left=False x=2.7 age=0 chest=0 seep=0 alpha=0 HUD=False -118848 S3_TombCorridor_BGM_v1_loop 0.3 921043
+37.305 sweep 0.2439136 center=(288.15, 398.47, 0.00) R=0 corner=1768.451 fires=0 day=0
+37.308 snap beat1 35.4664299000287
+37.374 snap pulse 35.5328932999982
+37.521 sweep 0.460019 center=(288.15, 398.85, 0.00) R=0 corner=1768.304 fires=0 day=0
+37.523 snap pause 35.6822430000175
+37.852 sweep 0.7912253 center=(288.15, 399.36, 0.00) R=62.48068 corner=1768.107 fires=0 day=0
+37.855 snap rise 36.0134916999959
+38.032 sweep 0.9712245 center=(288.15, 399.44, 0.00) R=231.3408 corner=1768.077 fires=0 day=0
+38.034 snap beat2 36.1933397999965
+38.502 sweep 1.440664 center=(288.15, 398.87, 0.00) R=853.8358 corner=1768.298 fires=0 day=0
+38.504 snap wave 36.6630174000165
+39.052 sweep 1.990727 center=(288.15, 398.24, 0.00) R=1789.876 corner=1768.538 fires=0 day=0
+39.054 snap corner 37.2130042000208
+39.148 sweep 2.086559 center=(288.15, 398.29, 0.00) R=1919.72 corner=1768.52 fires=0 day=0
+39.150 snap beyond 37.3087360000354
+39.572 sweep 2.510832 center=(288.15, 398.94, 0.00) R=1919.468 corner=1768.268 fires=0 day=0
+39.575 snap darkHold 37.7335561999935
+39.779 gate lit=0 plumes=0 sparks=0 cues=0 left=False x=2.7 age=0 chest=0.44 seep=0 alpha=0 HUD=False -118848 S3_TombCorridor_BGM_v1_loop 0.3 1041465
+40.026 U4 lit=0 plumes=0 sparks=0 cues=0 left=False x=2.7 age=0 chest=0.44 seep=0 alpha=0.001664352 HUD=False -118848 S3_TombCorridor_BGM_v1_loop 0.3 1051814
+41.129 stable U4 Then the stones lit up. size=42 lines=1 center=(1310.00, 872.00, 0.00) nav=20 0.8745098 alpha=1
+41.132 snap firepage 39.2912624999881
+44.824 return lit=0 plumes=0 sparks=0 cues=0 left=False x=2.7 age=0 chest=0.44 seep=0 alpha=0 HUD=False -118848 S3_TombCorridor_BGM_v1_loop 0.3 1264435
+44.827 snap dark 42.9856061000028
+45.467 return lit=0 plumes=1 sparks=1 cues=1 left=False x=2.7 age=0.002378097 chest=0.44 seep=0 alpha=0 HUD=False -118848 S3_TombCorridor_BGM_v1_loop 0.3 1291718
+45.468 ignite 0 x=4.7 age=0.002378097
+45.474 return lit=1 plumes=1 sparks=1 cues=1 left=False x=2.7 age=0.0103056 chest=0.44 seep=0 alpha=0 HUD=False -118848 S3_TombCorridor_BGM_v1_loop 0.3 1291718
+45.646 return lit=1 plumes=1 sparks=1 cues=1 left=True x=2.7 age=0.16183 chest=0.44 seep=0 alpha=0 HUD=False -118848 S3_TombCorridor_BGM_v1_loop 0.3 1300185
+45.786 return lit=1 plumes=2 sparks=2 cues=2 left=True x=2.7 age=0.3222921 chest=0.44 seep=0 alpha=0 HUD=False -118848 S3_TombCorridor_BGM_v1_loop 0.3 1305830
+45.787 ignite 1 x=12.6 age=0.3222921
+45.792 return lit=2 plumes=2 sparks=2 cues=2 left=True x=2.7 age=0.3283645 chest=0.44 seep=0 alpha=0 HUD=False -118848 S3_TombCorridor_BGM_v1_loop 0.3 1306771
+45.795 snap look 43.9533661000314
+45.816 steady 0 age=0.3522649
+46.107 return lit=2 plumes=3 sparks=3 cues=3 left=True x=2.7 age=0.6413893 chest=0.44 seep=0 alpha=0 HUD=False -118848 S3_TombCorridor_BGM_v1_loop 0.3 1319942
+46.108 ignite 2 x=19 age=0.6413893
+46.111 snap look 44.2695578000275
+46.115 return lit=3 plumes=3 sparks=3 cues=3 left=True x=2.7 age=0.6507642 chest=0.44 seep=0 alpha=0 HUD=False -118848 S3_TombCorridor_BGM_v1_loop 0.3 1320883
+46.137 steady 1 age=0.6717244
+46.411 return lit=3 plumes=3 sparks=3 cues=3 left=False x=2.7 age=0.9347425 chest=0.44 seep=0 alpha=0 HUD=False -118848 S3_TombCorridor_BGM_v1_loop 0.3 1334054
+46.471 return lit=4 plumes=4 sparks=4 cues=4 left=False x=2.7 age=1.004911 chest=0.44 seep=0 alpha=0 HUD=False -118848 S3_TombCorridor_BGM_v1_loop 0.3 1335935
+46.472 ignite 3 x=28.6 age=1.004911
+46.472 steady 2 age=1.004911
+46.745 return lit=4 plumes=5 sparks=5 cues=5 left=False x=2.7 age=1.281106 chest=0.44 seep=0 alpha=0 HUD=False -118848 S3_TombCorridor_BGM_v1_loop 0.3 1348166
+46.745 ignite 4 x=35.5 age=1.281106
+46.751 return lit=5 plumes=5 sparks=5 cues=5 left=False x=2.7 age=1.287054 chest=0.44 seep=0 alpha=0 HUD=False -118848 S3_TombCorridor_BGM_v1_loop 0.3 1348166
+46.776 steady 3 age=1.311919
+47.097 steady 4 age=1.630929
+47.101 unload lit=5 plumes=5 sparks=5 cues=5 left=False x=2.7 age=1.633567 chest=0.44 seep=0 alpha=0 HUD=False -118848 S3_TombCorridor_BGM_v1_loop 0.3 1364159
+47.104 ready S3 207188 notes True True grass 5 fires 0 front False pin False music -118848 S3_TombCorridor_BGM_v1_loop 0.3 1364159 (2.70, 0.01) listeners 1 camera 1 players 1 global 1
+47.105 story loaded=False flames=5 lights=5 age=1.6387 left=False chest=0.44 sunlight=False door=(0.72, 3.17, 0.00) curtain=0 HUD=True leaks=0
+47.110 display 45.2689629000379 grass 5 False 5 0 sizes 1 0.65
+47.349 warm first age=1.883483 day=3.636441E-07 complete=1
+47.409 snap still 45.5681814000127
+49.915 snap warm 48.0740224000183
+50.147 claim 48.3063043000293 5 1 True (4.04, 0.01) (Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 1)
+50.321 display 48.4799246999901 fire 1 False 5 1 sizes 0.8233457 0.8266543
+51.166 move (5.61, 0.07)
+51.168 snap one 49.3272562000202
+52.167 move (9.08, -0.45)
+52.168 run (9.08, -0.45)
+52.255 jump (9.53, -0.45) speed 5.6
+52.664 claim 50.8229858999839 5 2 True (11.88, 1.81) (Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 1);(Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 2)
+52.667 display 50.825911300024 fire 2 False 5 2 sizes 0.65 1
+52.849 air (12.44, 1.48)
+53.329 land (14.93, 0.29) True
+53.333 snap near 51.4919668000075
+53.671 land stone 0 (16.05, -1.32) other=0 support=Stone 15.4
+53.852 fade 1 mesh=195
+53.856 snap land0 52.014619500027
+54.100 snap rings0 52.2584930000012
+56.433 snap rest0 54.5916450000368
+56.957 hint 0 center=(960.00, 540.00) anchor=(0.50, 0.50) pivot=(0.50, 0.50) offset=(0.00, 0.00)
+56.958 rest stone 0 (16.05, -1.32) 0.24 foot=(16.05, -1.32, 0.00) other=0 grounded=True
+56.993 display 55.1520236000069 fire 2 True 5 2 sizes 0.65 1
+57.006 display 55.164952000021 hidden True 5 2 sizes 0.65 1
+57.204 pause True 0.24 clock=58.93694
+57.879 paused hint hidden
+57.880 pause hold (16.05, -1.32) clock=58.93694
+57.888 display 56.0464664000319 hidden False 5 2 sizes 0.65 1
+57.892 display 56.0504060999956 fire 2 False 5 2 sizes 0.65 1
+58.126 resume False
+58.470 walk (15.59, -1.32) ground=True
+58.472 snap left0 56.6313181000296
+59.010 walk (16.51, -1.32) ground=True
+59.013 snap right0 57.1715902999858
+59.470 walk (15.78, -1.32) ground=True
+59.470 moving ripple 1560 other=0
+59.471 run (15.78, -1.32)
+59.566 jump (16.22, -1.32) speed 5.6
+60.049 claim 58.2078601000248 5 3 True (18.29, 0.92) (Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 1);(Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 2);(Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 3)
+60.052 display 58.2109190000338 fire 3 False 5 3 sizes 0.65 1
+60.153 air (18.85, 0.35)
+60.611 land (19.80, 0.29) True
+60.612 off hidden
+60.612 off stone 0 visibility=0 other=0 (19.80, 0.29)
+60.615 snap off0 58.7736581999925
+61.732 move (23.72, -0.40)
+61.735 snap prompt 59.8937078000163
+62.636 before pin (23.72, -0.40) 207188 notes True True grass 5 fires 3 front True pin False
+62.644 display 60.8029762000078 hidden False 5 3 sizes 0.65 1
+63.306 snap bend 61.465028400009
+63.845 memory 1 S3_HM_01_Relic_R08 caption=One petal was always shorter. frame=True
+64.970 stable 1 size=44 center=(960.00, 162.00, 0.00) lines=1 alpha=1 nav=True
+64.973 snap memory1 63.1318312000367
+67.745 memory 2 S3_HM_02_Painting_R08 caption= frame=False
+68.872 stable 2 size=44 center=(960.00, 162.00, 0.00) lines=0 alpha=1 nav=True
+68.875 snap memory2 67.0339333000011
+71.143 memory 3 S3_HM_03_Wearing_R08 caption=She liked it that way. frame=False
+72.267 stable 3 size=45 center=(1489.00, 317.00, 0.00) lines=1 alpha=1 nav=True
+72.269 snap memory3 70.4278808000381
+76.155 released pin (23.72, -0.40) 0
+76.166 display 74.3250812999904 fire 3 False 5 3 sizes 0.65 1
+76.414 pin True at (23.72, -0.40) modal False age 30.02732 207188 notes True True grass 5 fires 3 front True pin True
+76.417 snap return 74.5753659000038
+76.421 display 74.5793648000108 fire 3 True 5 3 sizes 0.65 1
+76.427 display 74.5860915000085 hidden True 5 3 sizes 0.65 1
+77.018 snap relics 75.1769080000231
+77.019 Relics <size=115%><color=#F3D791>Iron Cross</color></size> I left it with her. The cord has snapped, but the iron is whole. | <size=115%><color=#F3D791>Silver Hairpin</color></size> One petal was always shorter.
+77.974 click Memories (756.00, 738.00, 0.00)
+77.985 ray (846.00, 710.00) hit=Memories (UnityEngine.GameObject)
+78.473 snap both 76.6320161999902
+79.176 before (23.72, -0.40) 207188 notes True True grass 5 fires 3 front True pin True
+79.177 click Silver Hairpin (323.00, 460.00, 0.00)
+79.178 ray (953.00, 391.00) hit=Silver Hairpin (UnityEngine.GameObject)
+80.316 replay 0 S3_HM_02_Painting_R08  pause=0
+80.355 snap pin0 78.5136772000114
+83.177 replay 1 S3_HM_03_Wearing_R08 <align=center>She liked it that way. pause=0
+83.179 snap pin1 81.3381140999845
+87.703 after (23.72, -0.40) 207188 notes True True grass 5 fires 3 front True pin True pause=0 selected=Silver Hairpin (UnityEngine.GameObject)
+87.705 snap pinReturn 85.8642404000275
+88.487 click Note (1013.00, 738.00, 0.00)
+88.487 ray (1078.00, 710.00) hit=Note (UnityEngine.GameObject)
+88.971 snap notes 87.1302997000166
+88.972 click Memories (756.00, 738.00, 0.00)
+88.973 ray (846.00, 710.00) hit=Memories (UnityEngine.GameObject)
+89.457 display 87.6161007999908 hidden False 5 3 sizes 0.65 1
+89.463 display 87.6214985999977 fire 3 False 5 3 sizes 0.65 1
+91.008 claim 89.1663529000361 5 4 True (27.98, -0.04) (Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 1);(Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 2);(Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 3);(Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 4)
+91.011 display 89.1694140000036 fire 4 False 5 4 sizes 0.65 1
+91.653 move (30.21, 0.21)
+91.656 snap wide 89.8143796999939
+92.109 land stone 1 (32.34, -1.60) other=0 support=Stone 31
+92.316 fade 1 mesh=195
+92.320 snap land1 90.4785732000018
+92.564 snap rings1 90.7229979000404
+94.898 snap rest1 93.0564061999903
+95.419 hint 1 center=(960.00, 540.00) anchor=(0.50, 0.50) pivot=(0.50, 0.50) offset=(0.00, 0.00)
+95.419 rest stone 1 (32.34, -1.60) 0.24 foot=(32.34, -1.60, 0.00) other=0 grounded=True
+95.424 display 93.5827132000122 fire 4 True 5 4 sizes 0.65 1
+95.429 display 93.5880965000251 hidden True 5 4 sizes 0.65 1
+95.670 pause True 0.24 clock=83.43669
+96.343 paused hint hidden
+96.343 pause hold (32.34, -1.60) clock=83.43669
+96.347 display 94.5058384999866 hidden False 5 4 sizes 0.65 1
+96.351 display 94.5096750000375 fire 4 False 5 4 sizes 0.65 1
+96.617 resume False
+97.172 walk (31.38, -1.60) ground=True
+97.175 snap left1 95.3339948999928
+98.073 walk (33.12, -1.60) ground=True
+98.076 snap right1 96.2351002999931
+98.713 walk (31.97, -1.60) ground=True
+98.713 moving ripple 1560 other=0
+98.714 run (31.97, -1.60)
+98.799 jump (32.42, -1.60) speed 5.6
+99.251 claim 97.4093095000135 5 5 True (34.86, 0.60) (Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 1);(Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 2);(Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 3);(Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 4);(Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 5)
+99.254 display 97.412536000018 fire 5 False 5 5 sizes 0.65 1
+99.381 air (35.53, 0.21)
+99.833 land (36.48, 0.21) True
+99.834 off hidden
+99.834 off stone 1 visibility=0 other=0 (36.48, 0.21)
+99.837 snap off1 97.9954852000228
+100.035 display 98.1936389000039 hidden False 5 5 sizes 0.65 1
+100.960 arrived at (37.60, 0.21) end True
+100.967 ending 207188 notes True True grass 5 fires 5 front True pin True
+100.970 snap end 99.1291297000134
+101.828 listener switch gap 20372 samples
+103.382 snap menu 101.541186799994
+103.423 saved 2875 failures 0 time 101.52075960004 mixBytes 39009440
+103.425 menu S3 lights 0 state False
+103.426 FINISHED MainMenu

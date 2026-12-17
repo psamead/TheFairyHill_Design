@@ -1,6 +1,18 @@
 # 妖精丘陵：新对话接续入口
 
-## 当前任务 · 2026-12-17 · 15 · 设计端 R07 回传已核，待负责人试玩
+## 当前任务 · 2026-12-18 · 15 · 设计端已整理 R08，待负责人验收
+
+《妖精丘陵》设计端。负责人已让工作站执行 R08，本次要求整理人读资料、Agent 交接、知识库与提示词经验。工作站已交付，设计端已核对清单、两段视频解码和计数记录。**下一步先读[回传导读](ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/README.md)，等负责人看样意见。不要重发 R08。** 分批反馈先收齐再整理。
+
+[八页 Word](TechnicalArt/石门、里火与银簪_设计与实测图解_R08_2026-12-18.docx)　[PDF](TechnicalArt/石门、里火与银簪_设计与实测图解_R08_2026-12-18.pdf)　[设计与实现记录](TechnicalArt/S3_CORRIDOR_DESIGN_R08_2026-12-18.md)　[已执行原单](CommandForAgentToInitialRun/2026-12-18_S3_Corridor_Playtest_R08_Unity.md)　[工作站原报](ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/S3_Corridor_Playtest_R08.md)
+
+R07 的声音、灯光和宽坑文字已认可，右端暂通过。R08 只收集里火，无充能。先看正常片 25–48 秒门面和 60–87 秒银簪，再看交替片 6–25 秒两个方向、暂停与快速反转。模拟输入已走通，需负责人确认观感、原速听感和实际手感。
+
+负责人已授权设计仓 R08 先推普通 Git 文档，核对远端后再推 LFS 素材与关联指针。完成度以远端 main 和对象核验为准。如要求暂停，保留提交、缓存和已传对象，等明确继续再核差额。工作站回执记录本地 main 1ff5dc6，未推 Git 或 LFS，设计仓授权不延伸至工程。共享知识库已更新 TheFairyHill2D/S3 Corridor Fire and Hairpin 2026-12-18。
+
+## 历史接续记录
+
+### 2026-12-17 · 15 · 设计端 R07 回传已核，待负责人试玩
 
 [十页图解](TechnicalArt/石廊光脉与拾取回忆_设计开发复盘_R06-R07_2026-12-17.docx) · [PDF](TechnicalArt/石廊光脉与拾取回忆_设计开发复盘_R06-R07_2026-12-17.pdf) · [制作记录与提示词](TechnicalArt/S3_CORRIDOR_DESIGN_R06_R07_2026-12-17.md) · [原报和录像](ForDesignScreenShot/2026-12-17_for-s3-corridor-playtest-r07/README.md)
 

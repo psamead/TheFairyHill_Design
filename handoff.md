@@ -1,5 +1,9 @@
 # HANDOFF — 《妖精丘陵 The Fairy Hills》
 
+**2026-12-18　R08 已回传，待负责人验收。**　[制作记录与提示词](TechnicalArt/S3_CORRIDOR_DESIGN_R08_2026-12-18.md)　[录像与实测](ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/README.md)　[当前任务](STORYBOARD_RESUME.md)
+
+设计端保管手稿、版本和验收记录。工作站已执行[唯一原单](CommandForAgentToInitialRun/2026-12-18_S3_Corridor_Playtest_R08_Unity.md)，原工程编译与模拟输入已回报。授权和待办以接续入口为准。不要重发、删图或恢复上传。 下方按日期保留旧记录。
+
 **15 · 交接**　以[唯一接续条目](STORYBOARD_RESUME.md)为准。工作站已回传原报、录像、[Git](ForDesignScreenShot/2026-12-17_for-s3-corridor-playtest-r07/02_Git.md) 与 [LFS](ForDesignScreenShot/2026-12-17_for-s3-corridor-playtest-r07/03_LFS.md) 结果。工程 main 为 7d0ba2f，勿重复发单。设计仓另按本轮授权先交付、再推普通 Git、最后推 LFS 和指针，进度以本仓实际分支与远端为准。
 
 **2026-12-17　R07 已接入并完成工作站模拟输入复测，待负责人试玩。**　[十页图解](TechnicalArt/石廊光脉与拾取回忆_设计开发复盘_R06-R07_2026-12-17.docx) · [PDF](TechnicalArt/石廊光脉与拾取回忆_设计开发复盘_R06-R07_2026-12-17.pdf) · [制作记录与提示词](TechnicalArt/S3_CORRIDOR_DESIGN_R06_R07_2026-12-17.md) · [原报和录像](ForDesignScreenShot/2026-12-17_for-s3-corridor-playtest-r07/README.md) · [当前任务](STORYBOARD_RESUME.md)。工作站三次回传齐全。下方早期状态和授权按日期存档。

@@ -1,5 +1,7 @@
 # Midjourney prompting — lessons from Lantern Keeper and Fairy Hills
 
+**2026-12-18　R08 已回传，待负责人验收。**　只需可动石面时，先约束单件、正视、直边、平底，再用入口第二镜 v7 借线色。U1 留作厚度对照，U3 的内部石纹已用在移动面。排除项仍可能留下底座，按实际裁区选格。 见第 7 节及[英文准备稿](MJ_ref/Scenes/S3_TombCorridor_v1/S3_gate_slab_r01_discord.txt)。截图仅能核实局部，勿记成完整提交。　[制作记录与提示词](TechnicalArt/S3_CORRIDOR_DESIGN_R08_2026-12-18.md)　[录像与实测](ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/README.md)　[当前任务](STORYBOARD_RESUME.md) 下方保留各阶段记录。
+
 **2026-12-17　哪些问题交给提示词**　先限定正视机位、吊坠角度、人物分工与远处通路。挂环孔交给遮罩，光心、旋转与顺序交给材质和演出。本轮沿用既有选图，未新增生成。原始 Prompt、提交证据及准备稿见下方 12 月 16 日第 7 节入口。 [制作记录](TechnicalArt/S3_CORRIDOR_DESIGN_R06_R07_2026-12-17.md) · [回传](ForDesignScreenShot/2026-12-17_for-s3-corridor-playtest-r07/README.md)。R07 已接入并完成工作站模拟输入复测，待负责人试玩。较早状态按日期保留。
 
 **2026-12-16　石廊与拾簪**　[第 7 节完整原文、回图与选图](TechnicalArt/S3_CORRIDOR_DESIGN_R03_R05_2026-12-16.md)。锁正面吊坠时先约束相机等高正视，再限定只有吊坠轻斜。线条对、角度偏时单独补构图参考。试色和闪光从稳定底画分层处理。挑通道时用缩小图检查最后一处光之后的路面。双人镜先按动作与对视选底，再借另一格的侧脸，逐人核对眼色。记录镜次、轮次和 U 位，准备稿参数单列。

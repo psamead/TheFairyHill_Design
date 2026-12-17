@@ -1,5 +1,7 @@
 # 森林和石廊 R07 · 实录导读与三次回传
 
+**2026-12-18　R07 复核**　负责人认可 R07 的声音、光照和森林宽坑提示可读性。石廊右端防坠暂通过，若再出现坠落再查。 新工作转入[R08](../../CommandForAgentToInitialRun/2026-12-18_S3_Corridor_Playtest_R08_Unity.md)。下方保留当时的记录，不重复执行。
+
 2026-12-17　R07 已接入并完成工作站模拟输入复测，待负责人试玩。[执行单](../../CommandForAgentToInitialRun/2026-12-17_S3_Corridor_Playtest_R07_Unity.md) · [工作站原报](S3_Corridor_Playtest_R07.md) · [设计预览](../2026-12-17_for-s3-corridor-r06-feedback/preview_v1/README.md) · [制作复盘](../../TechnicalArt/S3_CORRIDOR_DESIGN_R06_R07_2026-12-17.md)
 
 | 录像 | 建议复看位置（秒） |

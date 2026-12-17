@@ -1,5 +1,7 @@
 # Agent 任务单索引与写法
 
+**2026-12-18　R08 已回传，待负责人验收。**　[原单已执行](2026-12-18_S3_Corridor_Playtest_R08_Unity.md)，不重复派发。[制作记录与提示词](../TechnicalArt/S3_CORRIDOR_DESIGN_R08_2026-12-18.md)　[录像与实测](../ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/README.md)　[当前任务](../STORYBOARD_RESUME.md) 下方按日期保留旧记录。
+
 **2026-12-17　[森林与石廊 R07](2026-12-17_S3_Corridor_Playtest_R07_Unity.md) 已回传，勿重复派单。**　[输入清单](../TechnicalArt/unity_drop/2026-12-17_S3_Corridor_Playtest_R07/README.md) · [三次回传与实录](../ForDesignScreenShot/2026-12-17_for-s3-corridor-playtest-r07/README.md) · [接续入口](../STORYBOARD_RESUME.md)。以下为历史记录。
 
 **2026-12-17　R06 已回报。** [实录与原报](../ForDesignScreenShot/2026-12-17_for-s3-corridor-playtest-r06/README.md) · [七项反馈与 R07 试排](../ForDesignScreenShot/2026-12-17_for-s3-corridor-r06-feedback/README.md)。未下发新单，不重复执行 R06。以下保留发布时状态。

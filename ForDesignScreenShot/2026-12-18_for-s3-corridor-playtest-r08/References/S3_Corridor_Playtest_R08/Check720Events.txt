@@ -1,0 +1,83 @@
+0.000 start 1280x720 True
+0.807 claim 0.000412499997764826 0 0 False (4.80, -0.26) 
+0.808 display 0.00141369999619201 grass 0 False 0 0 sizes 1 0.65
+1.288 switch during flight 211472 notes False False grass 1 fires 0 front False pin False
+1.290 claim 0.483542200003285 1 0 False (7.49, -0.26) (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05)
+1.290 display 0.484016000002157 hidden False 1 0 sizes 1 0.65
+2.261 ignite 0 x=4.7 age=1.63
+2.262 ignite 1 x=12.6 age=1.63
+2.262 ignite 2 x=19 age=1.63
+2.263 ignite 3 x=28.6 age=1.63
+2.263 ignite 4 x=35.5 age=1.63
+2.264 steady 0 age=1.63
+2.264 steady 1 age=1.63
+2.265 steady 2 age=1.63
+2.265 steady 3 age=1.63
+2.266 steady 4 age=1.63
+2.350 display 1.54388379998272 grass 1 False 1 0 sizes 1 0.65
+2.511 warm first age=1.880289 day=2.50969E-09 complete=1
+3.278 skip 211472 notes False False grass 1 fires 0 front False pin False (2.70, 0.01)
+3.362 Pre 211472 notes False False grass 1 fires 0 front False pin False
+3.589 claim 2.78220800001873 1 1 True (4.04, 0.01) (Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 1)
+3.660 switch during fire 211472 notes False False grass 1 fires 1 front True pin False
+3.667 display 2.86048899998423 hidden False 1 1 sizes 0.9618112 0.6881888
+7.254 display 6.4474025000236 grass 1 False 1 1 sizes 0.9520086 0.6979914
+7.344 display 6.53761990001658 fire 1 False 1 1 sizes 0.8218153 0.8281847
+8.127 back 211472 notes False False grass 1 fires 1 front True pin False (4.80, -0.26)
+9.429 move (8.61, -0.26)
+9.429 revisited S2 point 211472 notes False False grass 1 fires 1 front True pin False
+9.502 Equal 211472 notes False False grass 1 fires 1 front True pin False
+9.523 display 8.71657709998544 hidden False 1 1 sizes 0.65 1
+10.345 display 9.53886319999583 fire 1 False 1 1 sizes 0.65 1
+11.272 skip 211472 notes False False grass 1 fires 1 front True pin False (2.70, 0.01)
+12.357 move (5.28, 0.04)
+12.358 revisited S3 point 211472 notes False False grass 1 fires 1 front True pin False plume (0.00, 0.00, 0.00) residual 0.2948644
+12.445 Revisit 211472 notes False False grass 1 fires 1 front True pin False
+12.547 claim 11.7409805000061 2 1 False (5.84, 0.09) (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_0)
+12.629 claim 11.822874000005 3 1 False (6.28, 0.13) (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_0);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_1)
+12.688 claim 11.8814461000147 4 1 False (6.62, 0.16) (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_0);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_1);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_2)
+12.724 display 11.9172854999779 grass 4 False 4 1 sizes 0.8269089 0.8230911
+12.769 claim 11.9622790999711 5 1 False (7.07, 0.21) (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_0);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_1);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_2);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_3)
+12.772 display 11.9655650000204 grass 5 False 5 1 sizes 0.8964198 0.7535802
+12.847 claim 12.0407482999726 6 1 False (7.52, 0.25) (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_0);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_1);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_2);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_3);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_4)
+12.851 display 12.0443869999726 grass 6 False 6 1 sizes 0.9822993 0.6677007
+12.928 claim 12.1214135999908 7 1 False (7.96, 0.29) (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_0);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_1);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_2);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_3);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_4);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_5)
+12.932 display 12.1254525000113 grass 7 False 7 1 sizes 1 0.65
+13.007 claim 12.2010024000192 8 1 False (8.41, 0.18) (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_0);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_1);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_2);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_3);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_4);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_5);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_6)
+13.011 display 12.2043584000203 grass 8 False 8 1 sizes 1 0.65
+13.088 claim 12.2813315999811 9 1 False (8.86, -0.21) (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_0);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_1);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_2);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_3);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_4);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_5);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_6);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_7)
+13.091 display 12.2845454000053 grass 9 False 9 1 sizes 1 0.65
+13.347 claim 12.5402928999974 10 1 False (9.31, -0.45) (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_0);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_1);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_2);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_3);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_4);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_5);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_6);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_7);(Assets/Scenes/Ch2_S3_TombCorridor.unity, TEMP_720_8)
+13.350 display 12.5436613999773 grass 10 False 10 1 sizes 1 0.65
+14.168 move (9.98, -0.45)
+14.251 Ten 211472 notes False False grass 10 fires 1 front False pin False
+14.251 ten 211472 notes False False grass 10 fires 1 front False pin False
+15.139 display 14.3323302000063 hidden False 10 1 sizes 1 0.65
+17.109 Card 211472 notes False False grass 10 fires 1 front False pin True
+18.256 Page2 211472 notes False False grass 10 fires 1 front False pin True
+18.663 display 17.85665099998 grass 10 False 10 1 sizes 1 0.65
+19.267 skip pin 211472 notes False False grass 10 fires 1 front False pin True
+19.272 display 18.4657848000061 hidden False 10 1 sizes 1 0.65
+22.843 display 22.0366827999824 grass 10 False 10 1 sizes 1 0.65
+23.721 back 211472 notes False False grass 10 fires 1 front False pin True (4.80, -0.26)
+23.737 display 22.9312001999933 grass 10 True 10 1 sizes 1 0.65
+23.743 display 22.9369580000057 hidden True 10 1 sizes 1 0.65
+23.970 click Memories (504.00, 492.00, 0.00)
+23.971 ray (564.00, 473.33) hit=Memories (UnityEngine.GameObject)
+24.456 before (4.80, -0.26) 211472 notes False False grass 10 fires 1 front False pin True
+24.457 click Silver Hairpin (215.33, 306.67, 0.00)
+24.457 ray (635.33, 260.67) hit=Silver Hairpin (UnityEngine.GameObject)
+25.542 replay 0 S3_HM_02_Painting_R08  pause=0
+25.640 pin0 211472 notes False False grass 10 fires 1 front False pin True
+26.491 replay 1 S3_HM_03_Wearing_R08 <align=center>She liked it that way. pause=0
+26.593 pin1 211472 notes False False grass 10 fires 1 front False pin True
+27.361 after (4.80, -0.26) 211472 notes False False grass 10 fires 1 front False pin True pause=0 selected=Silver Hairpin (UnityEngine.GameObject)
+27.436 pinReturn 211472 notes False False grass 10 fires 1 front False pin True
+28.222 display 27.4152994999895 hidden False 10 1 sizes 1 0.65
+28.225 display 27.4184386999696 grass 10 False 10 1 sizes 1 0.65
+29.112 Restored 211472 notes False False grass 10 fires 1 front False pin True
+29.129 display 28.3229941999889 hidden False 10 1 sizes 1 0.65
+29.961 display 29.1548066000105 grass 10 False 10 1 sizes 1 0.65
+30.887 skip 211472 notes False False grass 10 fires 1 front False pin True (2.70, 0.01)
+30.887 reentry pin active=False 211472 notes False False grass 10 fires 1 front False pin True
+30.888 FINISHED revisit

@@ -1,5 +1,47 @@
 # MJ_ref 图片资产清单（ASSETS）
 
+**2026-12-18　R08 已回传，待负责人验收。**　U3 在工程裁取内部石面。手修版用于两幅回忆，获得卡独立。HUD 参考稿只用于布局，运行图使用现有资源。　[制作记录与提示词](../TechnicalArt/S3_CORRIDOR_DESIGN_R08_2026-12-18.md)　[录像与实测](../ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/README.md)　[当前任务](../STORYBOARD_RESUME.md) 下方保留各阶段记录。
+
+**2026-12-18　[幸运草与里火 HUD R01](../TechArtAsset/UI/HUD/Shamrock_OtherworldFire_R01/README.md)**　幸运草用于今后购买物品，里火单独累计。共用原幸运草位置，分别计数。当前拾取的图标翻到前方并显示数量，另一枚退后、缩小、变淡且隐藏数字。原稿供布局参考，运行时由 Unity 实现。
+
+总表增补与变更记录。otherworldfire.psd 已从根目录移入 HUD 专目录，按 _m 归档，保留原三层。[Word](../TechnicalArt/石廊拾取_R08_里火收集与翻转计数_2026-12-18.docx) · [PDF](../TechnicalArt/石廊拾取_R08_里火收集与翻转计数_2026-12-18.pdf)
+
+**2026-12-18　HM02 画簪 R05 v2**　沿用手修单体，等比旋转约 72°，取消布面压窄，HM01、HM03 保持原样。[局部](../MJ_ref/Slideshow/S3_Hairpin_Memory_v1/S3_hairpin_painting_r05_detail_v2.png) · [全图](../MJ_ref/Slideshow/S3_Hairpin_Memory_v1/S3_hairpin_painting_r05_composite_v2.png) · [PSD](../MJ_ref/Slideshow/S3_Hairpin_Memory_v1/S3_hairpin_painting_r05_composite_v2.psd) · [PhotoCraft](../MJ_ref/Slideshow/S3_Hairpin_Memory_v1/S3_hairpin_painting_r05_composite_v2.pcraft)。原 R05 v1 留作对照。
+
+**2026-12-18　银簪分镜选版已确认**　HM01 获得卡用[大花版](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-18_hairpin_r06/S3_Oisin_hairpin_r06_HM01_relic_v1.png)，HM02 画簪与 HM03 戴簪用[负责人手修版](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-18_hairpin_r06/S3_Oisin_hairpin_r06_composite_v1_m.psd)。[三处对照](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-18_hairpin_r06/S3_Oisin_hairpin_r06_HM01_HM03_review_v2.png) · [文件与核验](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-18_hairpin_r06/README.md) · [Word](../TechnicalArt/银簪选版_获得卡与回忆画_附录B与提示词第7章_2026-12-18.docx) · [PDF](../TechnicalArt/银簪选版_获得卡与回忆画_附录B与提示词第7章_2026-12-18.pdf)。R08 已用画簪 R05 v2、戴簪 R05 v1，待负责人复核。
+
+总表增补与变更记录。flowerHairstick.psd 改名为 S3_Oisin_hairpin_r06_composite_v1_m.psd，移入银簪 R06 母版目录，附同名原生稿及透明图。新增 HM01 横版与三镜对照，未重新生成。
+
+- HM02 画簪，五层　[PSD](Slideshow/S3_Hairpin_Memory_v1/S3_hairpin_painting_r05_composite_v1.psd) · [PhotoCraft](Slideshow/S3_Hairpin_Memory_v1/S3_hairpin_painting_r05_composite_v1.pcraft) · [PNG](Slideshow/S3_Hairpin_Memory_v1/S3_hairpin_painting_r05_composite_v1.png)
+- HM03 戴簪，九层　[PSD](Slideshow/S3_Hairpin_Memory_v1/S3_hairpin_wearing_r05_composite_v1.psd) · [PhotoCraft](Slideshow/S3_Hairpin_Memory_v1/S3_hairpin_wearing_r05_composite_v1.pcraft) · [PNG](Slideshow/S3_Hairpin_Memory_v1/S3_hairpin_wearing_r05_composite_v1.png)
+
+**2026-12-18　[银簪 R06 与回忆画 R04](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-18_hairpin_r06/README.md)**　[全形与局部](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-18_hairpin_r06/S3_Oisin_hairpin_r06_review_v1.png) · [Word](../TechnicalArt/银簪大花与两幅回忆画_附录B与提示词第7章增补_2026-12-18.docx) · [PDF](../TechnicalArt/银簪大花与两幅回忆画_附录B与提示词第7章增补_2026-12-18.pdf)。红花加大，左右沿用 v3 圆环和「8」字连接。此处为早期试装，后续采用 R05 两幅回忆。
+
+总表增补与变更记录。新增四张参考截图、三组分层候选和一张合看图。未替换现用图。
+
+| 版本 | 文件 |
+|---|---|
+| 单体 | [PNG](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-18_hairpin_r06/S3_Oisin_hairpin_r06_composite_v1.png) · [PhotoCraft](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-18_hairpin_r06/S3_Oisin_hairpin_r06_composite_v1.pcraft) · [分层 PSD](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-18_hairpin_r06/S3_Oisin_hairpin_r06_composite_v1.psd) |
+| 画簪 | [PNG](../MJ_ref/Slideshow/S3_Hairpin_Memory_v1/S3_hairpin_painting_r04_composite_v1.png) · [PhotoCraft](../MJ_ref/Slideshow/S3_Hairpin_Memory_v1/S3_hairpin_painting_r04_composite_v1.pcraft) · [分层 PSD](../MJ_ref/Slideshow/S3_Hairpin_Memory_v1/S3_hairpin_painting_r04_composite_v1.psd) |
+| 戴簪 | [PNG](../MJ_ref/Slideshow/S3_Hairpin_Memory_v1/S3_hairpin_wearing_r04_composite_v1.png) · [PhotoCraft](../MJ_ref/Slideshow/S3_Hairpin_Memory_v1/S3_hairpin_wearing_r04_composite_v1.pcraft) · [分层 PSD](../MJ_ref/Slideshow/S3_Hairpin_Memory_v1/S3_hairpin_wearing_r04_composite_v1.psd) |
+
+**2026-12-18　总表增补与变更记录 · 银簪草图 R06**　[原名、截图及校验值](Scenes/S3_TombCorridor_v1/Hairpin_R06/README.md) · 附录 B 与提示词第 7 章增补 [Word](../TechnicalArt/银簪改稿_R06_附录B与提示词第7章增补_2026-12-18.docx) · [PDF](../TechnicalArt/银簪改稿_R06_附录B与提示词第7章增补_2026-12-18.pdf)。三份双层 PDN 从根目录移入，另存三张标注和两张纹样参考。现用 v3 保留，未新增 MJ 出图。
+
+| 负责人手稿 | 用途 |
+|---|---|
+| [单体](Scenes/S3_TombCorridor_v1/Hairpin_R06/S3_hairpin_r06_owner_single.pdn) | 银结造型 |
+| [画簪](Scenes/S3_TombCorridor_v1/Hairpin_R06/S3_hairpin_r06_owner_HM02_painting.pdn) | HM02 布面比例与角度 |
+| [戴簪](Scenes/S3_TombCorridor_v1/Hairpin_R06/S3_hairpin_r06_owner_HM03_position.pdn) | HM03 青线仅标移动位置 |
+
+**2026-12-17　总表增补与变更记录 · 石廊落门石板 R01**　[原名与 SHA-256](Scenes/S3_TombCorridor_v1/README.md) · [准备词](Scenes/S3_TombCorridor_v1/S3_gate_slab_r01_discord.txt) · [附录 B 与提示词第 7 章](../TechnicalArt/石廊落门_R01_附录B与提示词第7章增补_2026-12-17.docx) · [PDF](../TechnicalArt/石廊落门_R01_附录B与提示词第7章增补_2026-12-17.pdf)。两张原图由 MJ_ref 根目录改名移入，保留现有关卡门框与所有旧图。
+
+| 素材 | 来源 | 归档状态 |
+|---|---|---|
+| [落门 U1](Scenes/S3_TombCorridor_v1/S3_gate_slab_r01_U1_download_v1.png) | 左上放大，2560 × 7616 | 厚底座，候选 |
+| [落门 U3](Scenes/S3_TombCorridor_v1/S3_gate_slab_r01_U3_download_v1.png) | 左下放大，2560 × 7616 | 正面较平，候选 |
+| [四格原截图](Scenes/S3_TombCorridor_v1/S3_gate_slab_r01_grid_capture.png) | Discord，1397 × 1077 | 格位核对，未定稿 |
+
+
 **2026-12-17　既有选图复用**　U1、01b、U4 与拾簪双人画沿用原件。新增审片资料与短音见制作记录第 6 节，无新 MJ 生成。 [制作记录](../TechnicalArt/S3_CORRIDOR_DESIGN_R06_R07_2026-12-17.md) · [回传](../ForDesignScreenShot/2026-12-17_for-s3-corridor-playtest-r07/README.md)。R07 已接入并完成工作站模拟输入复测，待负责人试玩。较早状态按日期保留。
 
 **2026-12-16　总表增补与变更记录**　[十页图解](../TechnicalArt/石廊与铁十字_设计开发复盘_R03-R05_2026-12-16.docx) · [PDF](../TechnicalArt/石廊与铁十字_设计开发复盘_R03-R05_2026-12-16.pdf) · [石廊制作与提示词记录](../TechnicalArt/S3_CORRIDOR_DESIGN_R03_R05_2026-12-16.md) · [两段录像与时间表](../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/README.md)。附录 B 索引对应图解，第 7 节附原词路径。以下编号按各自镜次解释。

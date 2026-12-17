@@ -1,0 +1,6 @@
+Slab (1.86, 6.48, 0.20) True Fire 1 (4.70, 1.78, 0.00),Fire 2 (12.60, 2.06, 0.00),Fire 3 (19.00, 2.06, 0.00),Fire 4 (28.60, 1.83, 0.00),Fire 5 (35.50, 1.98, 0.00)
+GateStone_R08 (x:0.00, y:0.00, width:1426.00, height:4968.00) RGB24
+S3_HM_01_Relic_R08 (x:0.00, y:0.00, width:960.00, height:480.00) RGBA32
+S3_HM_02_Painting_R08 (x:0.00, y:0.00, width:5824.00, height:3264.00) RGB24
+S3_HM_03_Wearing_R08 (x:0.00, y:0.00, width:5824.00, height:3264.00) RGB24
+(1.86, 6.48, 0.20) saved True

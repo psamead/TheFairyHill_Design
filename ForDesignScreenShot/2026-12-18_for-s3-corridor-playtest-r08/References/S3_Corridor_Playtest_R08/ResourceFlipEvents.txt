@@ -1,0 +1,89 @@
+0.000 start 1920x1080 True
+0.814 mixBytes 48000 Stereo
+0.815 claim 0.000323300017043948 0 0 False (4.80, -0.26) 
+0.816 display 0.00129310000920668 grass 0 False 0 0 sizes 1 0.65
+1.844 claim 1.0293357000337 1 0 False (7.49, -0.26) (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05)
+1.845 display 1.02992150001228 grass 1 False 1 0 sizes 1 0.65
+2.366 claim 1.55181450000964 2 0 False (10.40, -0.26) (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01)
+2.367 display 1.5525159999961 grass 2 False 2 0 sizes 1 0.65
+3.004 claim 2.18921680003405 3 0 False (13.98, 0.29) (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02)
+3.005 display 2.19010310003068 grass 3 False 3 0 sizes 1 0.65
+3.542 claim 2.72769859997788 4 0 False (17.01, 1.08) (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03)
+3.543 display 2.72836130001815 grass 4 False 4 0 sizes 1 0.65
+4.166 claim 3.3514101000037 5 0 False (20.47, 1.31) (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04)
+4.167 display 3.35206250002375 grass 5 False 5 0 sizes 1 0.65
+5.255 move (22.38, 1.31)
+5.260 snap five 4.44510509999236
+5.399 display 4.58442480000667 hidden False 5 0 sizes 1 0.65
+6.237 ignite 0 x=4.7 age=1.63
+6.238 ignite 1 x=12.6 age=1.63
+6.239 ignite 2 x=19 age=1.63
+6.239 ignite 3 x=28.6 age=1.63
+6.240 ignite 4 x=35.5 age=1.63
+6.241 steady 0 age=1.63
+6.242 steady 1 age=1.63
+6.242 steady 2 age=1.63
+6.243 steady 3 age=1.63
+6.244 steady 4 age=1.63
+6.401 display 5.58636319998186 grass 5 False 5 0 sizes 1 0.65
+6.484 skip 208730 notes False False grass 5 fires 0 front False pin False active Ch2_S3_TombCorridor lights 5
+6.487 warm first age=1.881401 day=5.884363E-08 complete=1
+7.491 snap before 6.6767921000137
+7.727 claim 6.91202410002006 5 1 True (4.04, 0.01) (Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 1)
+7.902 display 7.08695490000537 fire 1 False 5 1 sizes 0.8220788 0.8279212
+9.194 move (4.72, 0.01)
+9.197 snap dwell 8.38264550000895
+10.046 move (2.70, 0.01)
+11.296 move (6.84, 0.19)
+11.296 repeat 208730 notes False False grass 5 fires 1 front True pin False
+11.299 snap repeat 10.4845536000212
+12.111 move (9.08, -0.45)
+12.113 run (9.08, -0.45)
+12.198 jump (9.53, -0.45) speed 5.6
+12.604 claim 11.7896924000233 5 2 True (11.88, 1.83) (Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 1);(Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 2)
+12.609 display 11.7943670999957 fire 2 False 5 2 sizes 0.65 1
+12.781 air (12.78, 1.23)
+13.235 land (15.01, 0.29) True
+13.238 snap two 12.4233991000219
+14.105 claim 13.2900169999921 6 2 False (15.58, -1.32) (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04);(Assets/Scenes/Ch2_S3_TombCorridor.unity, R08_TEMP_15.98)
+14.281 display 13.4665389999864 grass 6 False 6 2 sizes 0.8268812 0.8231187
+15.469 move (16.03, -1.32)
+15.472 snap six 14.6576706999913
+16.048 claim 15.2336468999856 6 3 True (18.29, 0.92) (Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 1);(Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 2);(Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 3)
+16.289 display 15.4746690000175 grass 6 True 6 3 sizes 0.9315812 0.7184188
+16.297 display 15.4820765000186 hidden True 6 3 sizes 0.9315812 0.7184188
+16.450 pause True 208730 notes False False grass 6 fires 3 front True pin False x (18.85, 0.35) time 19.44232
+16.454 snap pause 15.6393070999766
+17.304 hold (18.85, 0.35) time 19.44232
+17.310 display 16.4951666999841 hidden False 6 3 sizes 0.9315812 0.7184188
+17.319 display 16.5046273000189 grass 6 False 6 3 sizes 0.9315812 0.7184188
+17.396 display 16.581182199996 fire 3 False 6 3 sizes 0.8164961 0.8335039
+18.376 resume (18.85, 0.29) 208730 notes False False grass 6 fires 3 front True pin False
+18.378 snap three 17.5636701000039
+18.747 claim 17.9324154999922 7 3 False (20.98, 0.18) (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04);(Assets/Scenes/Ch2_S3_TombCorridor.unity, R08_TEMP_15.98);(Assets/Scenes/Ch2_S3_TombCorridor.unity, R08_TEMP_21.43)
+18.926 display 18.1117716000299 grass 7 False 7 3 sizes 0.8279812 0.8220188
+19.150 claim 18.3350947999861 8 3 False (22.21, -0.40) (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04);(Assets/Scenes/Ch2_S3_TombCorridor.unity, R08_TEMP_15.98);(Assets/Scenes/Ch2_S3_TombCorridor.unity, R08_TEMP_21.43);(Assets/Scenes/Ch2_S3_TombCorridor.unity, R08_TEMP_22.67)
+19.155 display 18.3406652000267 grass 8 False 8 3 sizes 1 0.65
+19.368 claim 18.5531766000204 9 3 False (23.44, -0.40) (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04);(Assets/Scenes/Ch2_S3_TombCorridor.unity, R08_TEMP_15.98);(Assets/Scenes/Ch2_S3_TombCorridor.unity, R08_TEMP_21.43);(Assets/Scenes/Ch2_S3_TombCorridor.unity, R08_TEMP_22.67);(Assets/Scenes/Ch2_S3_TombCorridor.unity, R08_TEMP_23.88)
+19.374 display 18.5589907999965 grass 9 False 9 3 sizes 1 0.65
+19.611 claim 18.79656659998 10 3 False (24.79, -0.40) (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04);(Assets/Scenes/Ch2_S3_TombCorridor.unity, R08_TEMP_15.98);(Assets/Scenes/Ch2_S3_TombCorridor.unity, R08_TEMP_21.43);(Assets/Scenes/Ch2_S3_TombCorridor.unity, R08_TEMP_22.67);(Assets/Scenes/Ch2_S3_TombCorridor.unity, R08_TEMP_23.88);(Assets/Scenes/Ch2_S3_TombCorridor.unity, R08_TEMP_25.2)
+19.615 display 18.8002723000245 grass 10 False 10 3 sizes 1 0.65
+20.975 move (25.68, -0.40)
+20.978 snap ten 20.1634442000068
+21.367 claim 20.5526439999812 10 4 True (27.92, -0.05) (Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 1);(Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 2);(Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 3);(Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 4)
+21.467 claim 20.6520857000141 11 4 False (28.47, 0.05) (Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_05);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_01);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_02);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_03);(Assets/Scenes/Ch2_S2_TombEntrance.unity, ShamrockLight_04);(Assets/Scenes/Ch2_S3_TombCorridor.unity, R08_TEMP_15.98);(Assets/Scenes/Ch2_S3_TombCorridor.unity, R08_TEMP_21.43);(Assets/Scenes/Ch2_S3_TombCorridor.unity, R08_TEMP_22.67);(Assets/Scenes/Ch2_S3_TombCorridor.unity, R08_TEMP_23.88);(Assets/Scenes/Ch2_S3_TombCorridor.unity, R08_TEMP_25.2);(Assets/Scenes/Ch2_S3_TombCorridor.unity, R08_TEMP_28.94)
+21.470 display 20.6552802000078 grass 11 False 11 4 sizes 0.9344984 0.7155016
+23.194 move (30.70, 0.21)
+23.197 snap rapid 22.3822322000051
+23.197 rapid 208730 notes False False grass 11 fires 4 front False pin False
+24.341 move (32.26, -1.60)
+24.341 run (32.26, -1.60)
+24.441 jump (32.71, -1.60) speed 5.6
+24.887 claim 24.0727784999763 11 5 True (34.86, 0.60) (Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 1);(Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 2);(Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 3);(Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 4);(Assets/Scenes/Ch2_S3_TombCorridor.unity, Fire 5)
+25.060 air (35.53, 0.21)
+25.070 display 24.2555468999781 fire 5 False 11 5 sizes 0.8188517 0.8311483
+25.512 land (36.71, 0.21) True
+25.515 snap last 24.700256799988
+25.515 final 208730 notes False False grass 11 fires 5 front True pin False
+26.424 saved 704 failures 0 time 25.5550519999815 mixBytes 9764864
+26.426 FINISHED resource

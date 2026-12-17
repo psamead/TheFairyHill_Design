@@ -1,5 +1,9 @@
 # ForDesignScreenShot · 设计核对截图
 
+**2026-12-18　R08 已回传，待负责人验收。**　[制作记录与提示词](../TechnicalArt/S3_CORRIDOR_DESIGN_R08_2026-12-18.md)　[录像与实测](2026-12-18_for-s3-corridor-playtest-r08/README.md)　[当前任务](../STORYBOARD_RESUME.md) 下方按日期保留旧记录。
+
+2026-12-18　[幸运草与里火翻转标注 R01](2026-12-18_for-shamrock-otherworld-fire-hud-r01/README.md) · 设计参考。
+
 **2026-12-17　[R07 三次回传及原速实录](2026-12-17_for-s3-corridor-playtest-r07/README.md)**　[R06 原报](2026-12-17_for-s3-corridor-playtest-r06/README.md) · [试玩意见与已认可的三片](2026-12-17_for-s3-corridor-r06-feedback/README.md)。初次交付 132 项已核，原工程模拟输入，待负责人试玩。
 
 **2026-12-17**　[R06 实录与原报](2026-12-17_for-s3-corridor-playtest-r06/README.md) · [负责人七项反馈](2026-12-17_for-s3-corridor-r06-feedback/README.md) · [R07 预览待审](2026-12-17_for-s3-corridor-r06-feedback/preview_v1/README.md)。[图号及 SHA-256](2026-12-17_for-s3-corridor-r06-feedback/ORIGINALS.md)含补充星芒圈注。

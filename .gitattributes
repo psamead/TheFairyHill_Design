@@ -271,3 +271,110 @@ ForDesignScreenShot/2026-12-17_for-s3-corridor-r06-feedback/preview_v1/mix.ps1 -
 ForDesignScreenShot/2026-12-17_for-s3-corridor-r06-feedback/preview_v1/mix_light_v2.ps1 -text
 TechnicalArt/unity_drop/2026-12-17_S3_Corridor_Playtest_R07/Rules/AGENT_PROCESS_GUIDELINES.md -text
 TechnicalArt/unity_drop/2026-12-17_S3_Corridor_Playtest_R07/Rules/UNITY_AGENT_RULES.md -text
+
+# 2026-12-18 R08 preserve exact workstation evidence and transfer checksums
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/** -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/S3_Corridor_Playtest_R08.md -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/00_Received.md -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/01_Delivery.md -text
+TechnicalArt/unity_drop/2026-12-18_S3_Corridor_Playtest_R08/Rules/** -text
+TechnicalArt/unity_drop/2026-12-18_S3_Corridor_Playtest_R08/transfer_manifest.json -text
+TechnicalArt/unity_drop/2026-12-18_S3_Corridor_Playtest_R08/SHA256SUMS.txt -text
+
+# R08 design sources, illustrated guides, staged art and review media
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Check720_Card.png filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Check720_Equal.png filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Check720_Page2.png filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Check720_Pre.png filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Check720_Restored.png filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Check720_Revisit.png filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Check720_Ten.png filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Check720_pin0.png filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Check720_pin1.png filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Check720_pinReturn.png filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Corridor_Equal5.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Corridor_Exit.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Corridor_FirstFire.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Corridor_GateClosed.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Corridor_GateLate.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Corridor_GateMid.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Corridor_HM01.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Corridor_HM02.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Corridor_HM03.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Corridor_Ignition.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Corridor_Memories.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Corridor_R08.mp4 filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Corridor_Relics.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Corridor_Replay02.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Corridor_Replay03.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Flip_Reversal.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Flip_ToFireAfter.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Flip_ToFireBefore.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Flip_ToFireMiddle.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Flip_ToGrassAfter.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Flip_ToGrassBefore.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Flip_ToGrassMiddle.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Flip_before.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Flip_dwell.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Flip_last.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Flip_pause.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Flip_rapid.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Flip_repeat.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Flip_six.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Flip_ten.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Flip_three.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/Flip_two.jpg filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/References/S3_Corridor_Playtest_R08/ResourceFlip_R08.mp4 filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-r07-feedback/01_Gate_slab.png filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-r07-feedback/02_Shamrock_HUD.png filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-r07-feedback/03_Wearing_baseline.png filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-r07-feedback/04_Celtic_knot_reference.png filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-r07-feedback/05_Interlace_reference.png filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-r07-feedback/06_Symbols_reference.png filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-r07-feedback/07_Painting_baseline.png filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-r07-feedback/08_IrishRoadTrip_reference.png filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-s3-corridor-r07-feedback/09_Fire_HUD_markup.png filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-shamrock-otherworld-fire-hud-r01/01_S3_shamrock_current.png filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-shamrock-otherworld-fire-hud-r01/02_OtherworldFire_front_owner.png filter=lfs diff=lfs merge=lfs -text
+ForDesignScreenShot/2026-12-18_for-shamrock-otherworld-fire-hud-r01/03_Swap_direction_owner.png filter=lfs diff=lfs merge=lfs -text
+StoryDesign/银簪上的结与两个人的牵挂_设计参考_2026-12-18.docx filter=lfs diff=lfs merge=lfs -text
+StoryDesign/银簪上的结与两个人的牵挂_设计参考_2026-12-18.pdf filter=lfs diff=lfs merge=lfs -text
+TechArtAsset/Scenes/S3_TombCorridor/2026-12-18_hairpin_r06/S3_Oisin_hairpin_r06_HM01_HM03_review_v2.png filter=lfs diff=lfs merge=lfs -text
+TechArtAsset/Scenes/S3_TombCorridor/2026-12-18_hairpin_r06/S3_Oisin_hairpin_r06_HM01_relic_v1.png filter=lfs diff=lfs merge=lfs -text
+TechArtAsset/Scenes/S3_TombCorridor/2026-12-18_hairpin_r06/S3_Oisin_hairpin_r06_composite_v1.pcraft filter=lfs diff=lfs merge=lfs -text
+TechArtAsset/Scenes/S3_TombCorridor/2026-12-18_hairpin_r06/S3_Oisin_hairpin_r06_composite_v1.png filter=lfs diff=lfs merge=lfs -text
+TechArtAsset/Scenes/S3_TombCorridor/2026-12-18_hairpin_r06/S3_Oisin_hairpin_r06_composite_v1.psd filter=lfs diff=lfs merge=lfs -text
+TechArtAsset/Scenes/S3_TombCorridor/2026-12-18_hairpin_r06/S3_Oisin_hairpin_r06_composite_v1_m.pcraft filter=lfs diff=lfs merge=lfs -text
+TechArtAsset/Scenes/S3_TombCorridor/2026-12-18_hairpin_r06/S3_Oisin_hairpin_r06_composite_v1_m.png filter=lfs diff=lfs merge=lfs -text
+TechArtAsset/Scenes/S3_TombCorridor/2026-12-18_hairpin_r06/S3_Oisin_hairpin_r06_composite_v1_m.psd filter=lfs diff=lfs merge=lfs -text
+TechArtAsset/Scenes/S3_TombCorridor/2026-12-18_hairpin_r06/S3_Oisin_hairpin_r06_review_v1.png filter=lfs diff=lfs merge=lfs -text
+TechArtAsset/UI/HUD/Shamrock_OtherworldFire_R01/UI_HUD_Shamrock_OtherworldFire_R01_m.pcraft filter=lfs diff=lfs merge=lfs -text
+TechArtAsset/UI/HUD/Shamrock_OtherworldFire_R01/UI_HUD_Shamrock_OtherworldFire_R01_m.png filter=lfs diff=lfs merge=lfs -text
+TechArtAsset/UI/HUD/Shamrock_OtherworldFire_R01/UI_HUD_Shamrock_OtherworldFire_R01_m.psd filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/unity_drop/2026-12-18_S3_Corridor_Playtest_R08/Art/S3_HM_01_Relic_R08.png filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/unity_drop/2026-12-18_S3_Corridor_Playtest_R08/Art/S3_HM_02_Painting_R08.png filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/unity_drop/2026-12-18_S3_Corridor_Playtest_R08/Art/S3_HM_03_Wearing_R08.png filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/unity_drop/2026-12-18_S3_Corridor_Playtest_R08/Gate/S3_gate_slab_r01_U1_download_v1.png filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/unity_drop/2026-12-18_S3_Corridor_Playtest_R08/Gate/S3_gate_slab_r01_U3_download_v1.png filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/unity_drop/2026-12-18_S3_Corridor_Playtest_R08/Review/01_Gate_slab.png filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/unity_drop/2026-12-18_S3_Corridor_Playtest_R08/Review/02_Shamrock_HUD.png filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/unity_drop/2026-12-18_S3_Corridor_Playtest_R08/Review/03_Fire_front.png filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/unity_drop/2026-12-18_S3_Corridor_Playtest_R08/Review/04_Flip_arrow.png filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/unity_drop/2026-12-18_S3_Corridor_Playtest_R08/Review/05_Wearing_before.png filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/unity_drop/2026-12-18_S3_Corridor_Playtest_R08/Review/06_Painting_before.png filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/unity_drop/2026-12-18_S3_Corridor_Playtest_R08/Review/07_Painting_detail.png filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/unity_drop/2026-12-18_S3_Corridor_Playtest_R08/Review/08_HUD_HM02.pdf filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/石廊拾取_R08_里火收集与翻转计数_2026-12-18.docx filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/石廊拾取_R08_里火收集与翻转计数_2026-12-18.pdf filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/石廊拾取_里火与幸运草翻转及画簪修订_2026-12-18.docx filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/石廊拾取_里火与幸运草翻转及画簪修订_2026-12-18.pdf filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/石廊落门_R01_附录B与提示词第7章增补_2026-12-17.docx filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/石廊落门_R01_附录B与提示词第7章增补_2026-12-17.pdf filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/石门、里火与银簪_设计与实测图解_R08_2026-12-18.docx filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/石门、里火与银簪_设计与实测图解_R08_2026-12-18.pdf filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/银簪大花与两幅回忆画_附录B与提示词第7章增补_2026-12-18.docx filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/银簪大花与两幅回忆画_附录B与提示词第7章增补_2026-12-18.pdf filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/银簪改稿_R06_附录B与提示词第7章增补_2026-12-18.docx filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/银簪改稿_R06_附录B与提示词第7章增补_2026-12-18.pdf filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/银簪选版_获得卡与回忆画_附录B与提示词第7章_2026-12-18.docx filter=lfs diff=lfs merge=lfs -text
+TechnicalArt/银簪选版_获得卡与回忆画_附录B与提示词第7章_2026-12-18.pdf filter=lfs diff=lfs merge=lfs -text

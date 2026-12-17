@@ -1,5 +1,7 @@
 # Chapter 1 Unity Progress — S1 Village and Forest Path
 
+**2026-12-18　R08 已回传，待负责人验收。**　[制作记录与提示词](S3_CORRIDOR_DESIGN_R08_2026-12-18.md)　[录像与实测](../ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/README.md)　[当前任务](../STORYBOARD_RESUME.md)　原工程已接入五处里火、双向计数、U3 门面和三幅银簪图。首次导入曾超时，后续检查成功。 下方按日期保留旧记录。
+
 **2026-12-17　森林 R06–R07**　两坑共用落脚反馈，森林沿用幸运草色。居中提示、挂环镂空、短音与四页回放已复测。宽坑底色与听感待确认。 [制作记录](../TechnicalArt/S3_CORRIDOR_DESIGN_R06_R07_2026-12-17.md) · [回传](../ForDesignScreenShot/2026-12-17_for-s3-corridor-playtest-r07/README.md)。R07 已接入并完成工作站模拟输入复测，待负责人试玩。较早状态按日期保留。
 
 **2026-12-16　负责人试玩后追加 [R06](../CommandForAgentToInitialRun/2026-12-16_S3_Corridor_Playtest_R06_Unity.md)**　森林铁十字回忆可从 Memories 重看，坑内落脚显板、步行泛起黄绿色涟漪，站定后逐渐转暗，脚下有英文提示。以上为待实现要求。

@@ -1,5 +1,19 @@
 # 拾簪回忆 · 短了一瓣
 
+**2026-12-18　R08 已回传，待负责人验收。**　画簪用手修等比 R05 v2，戴簪用 R05 v1。首播前有独立大花卡，回看只播放这两幅。　[制作记录与提示词](../../../TechnicalArt/S3_CORRIDOR_DESIGN_R08_2026-12-18.md)　[录像与实测](../../../ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/README.md)　[当前任务](../../../STORYBOARD_RESUME.md) 下方保留各阶段记录。
+
+**2026-12-18　HM02 画簪 R05 v2**　沿用手修单体，等比旋转约 72°，取消布面压窄，HM01、HM03 保持原样。[局部](../../../MJ_ref/Slideshow/S3_Hairpin_Memory_v1/S3_hairpin_painting_r05_detail_v2.png) · [全图](../../../MJ_ref/Slideshow/S3_Hairpin_Memory_v1/S3_hairpin_painting_r05_composite_v2.png) · [PSD](../../../MJ_ref/Slideshow/S3_Hairpin_Memory_v1/S3_hairpin_painting_r05_composite_v2.psd) · [PhotoCraft](../../../MJ_ref/Slideshow/S3_Hairpin_Memory_v1/S3_hairpin_painting_r05_composite_v2.pcraft)。原 R05 v1 留作对照。 [Word](../../../TechnicalArt/石廊拾取_R08_里火收集与翻转计数_2026-12-18.docx) · [PDF](../../../TechnicalArt/石廊拾取_R08_里火收集与翻转计数_2026-12-18.pdf)
+
+**2026-12-18　银簪分镜选版已确认**　HM01 获得卡用[大花版](../../../TechArtAsset/Scenes/S3_TombCorridor/2026-12-18_hairpin_r06/S3_Oisin_hairpin_r06_HM01_relic_v1.png)，HM02 画簪与 HM03 戴簪用[负责人手修版](../../../TechArtAsset/Scenes/S3_TombCorridor/2026-12-18_hairpin_r06/S3_Oisin_hairpin_r06_composite_v1_m.psd)。[三处对照](../../../TechArtAsset/Scenes/S3_TombCorridor/2026-12-18_hairpin_r06/S3_Oisin_hairpin_r06_HM01_HM03_review_v2.png) · [文件与核验](../../../TechArtAsset/Scenes/S3_TombCorridor/2026-12-18_hairpin_r06/README.md) · [Word](../../../TechnicalArt/银簪选版_获得卡与回忆画_附录B与提示词第7章_2026-12-18.docx) · [PDF](../../../TechnicalArt/银簪选版_获得卡与回忆画_附录B与提示词第7章_2026-12-18.pdf)。R08 已用画簪 R05 v2、戴簪 R05 v1，待负责人复核。
+
+- HM02 画簪，五层　[PSD](S3_hairpin_painting_r05_composite_v1.psd) · [PhotoCraft](S3_hairpin_painting_r05_composite_v1.pcraft) · [PNG](S3_hairpin_painting_r05_composite_v1.png)
+- HM03 戴簪，九层　[PSD](S3_hairpin_wearing_r05_composite_v1.psd) · [PhotoCraft](S3_hairpin_wearing_r05_composite_v1.pcraft) · [PNG](S3_hairpin_wearing_r05_composite_v1.png)
+
+**2026-12-18　[银簪 R06 与回忆画 R04](../../../TechArtAsset/Scenes/S3_TombCorridor/2026-12-18_hairpin_r06/README.md)**　[全形与局部](../../../TechArtAsset/Scenes/S3_TombCorridor/2026-12-18_hairpin_r06/S3_Oisin_hairpin_r06_review_v1.png) · [Word](../../../TechnicalArt/银簪大花与两幅回忆画_附录B与提示词第7章增补_2026-12-18.docx) · [PDF](../../../TechnicalArt/银簪大花与两幅回忆画_附录B与提示词第7章增补_2026-12-18.pdf)。红花加大，左右沿用 v3 圆环和「8」字连接。此处为早期试装，后续采用 R05 两幅回忆。
+
+- HM02 画簪　[PNG](S3_hairpin_painting_r04_composite_v1.png) · [PhotoCraft](S3_hairpin_painting_r04_composite_v1.pcraft) · [分层 PSD](S3_hairpin_painting_r04_composite_v1.psd)
+- HM03 戴簪　[PNG](S3_hairpin_wearing_r04_composite_v1.png) · [PhotoCraft](S3_hairpin_wearing_r04_composite_v1.pcraft) · [分层 PSD](S3_hairpin_wearing_r04_composite_v1.psd)
+
 **2026-12-17　银簪回看**　HM01 卡仅在获得时出现，HM02–03 收入 Memories。拾簪新增与铁十字相同的短声，回放不重播。 [制作记录](../../../TechnicalArt/S3_CORRIDOR_DESIGN_R06_R07_2026-12-17.md) · [回传](../../../ForDesignScreenShot/2026-12-17_for-s3-corridor-playtest-r07/README.md)。R07 已接入并完成工作站模拟输入复测，待负责人试玩。较早状态按日期保留。
 
 **2026-12-16　森林拾取与石廊试玩 R05 已回报，待负责人试玩**　[R05 录像导读](../../../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/README.md) · [原报](../../../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/S3_Corridor_Playtest_R05.md)。本轮[执行单](../../../CommandForAgentToInitialRun/2026-12-16_S3_Corridor_Playtest_R05_Unity.md)已完成工作站复查。以下状态按制作日期保留。

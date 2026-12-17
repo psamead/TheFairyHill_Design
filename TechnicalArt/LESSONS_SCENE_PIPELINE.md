@@ -1,5 +1,7 @@
 # 经验库：2D 横版场景从出图到 Unity（《妖精丘陵》第一章，2026-10-26 ~ 10-30）
 
+**2026-12-18　R08 已回传，待负责人验收。**　只需可动石面时，先约束单件、正视、直边、平底，再用入口第二镜 v7 借线色。U1 留作厚度对照，U3 的内部石纹已用在移动面。排除项仍可能留下底座，按实际裁区选格。 可见图和遮罩分离，分别检查移动中、暗场后和暖光下的纹理。　[制作记录与提示词](S3_CORRIDOR_DESIGN_R08_2026-12-18.md)　[录像与实测](../ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/README.md)　[当前任务](../STORYBOARD_RESUME.md) 下方保留各阶段记录。
+
 **2026-12-17　同一机位下分别验光与碰撞**　暖光要独立于光圈显影。固定人物检呼吸，走远折返检衰减。最右端覆盖有无道具、空中转向与落地结算。基线未复现坠落，不给旧版定因。 [制作记录](../TechnicalArt/S3_CORRIDOR_DESIGN_R06_R07_2026-12-17.md) · [回传](../ForDesignScreenShot/2026-12-17_for-s3-corridor-playtest-r07/README.md)。R07 已接入并完成工作站模拟输入复测，待负责人试玩。较早状态按日期保留。
 
 **2026-12-16　可站立的隐板**　[制作记录 §3](S3_CORRIDOR_DESIGN_R03_R05_2026-12-16.md) · [脚步局部](../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/References/S3_Corridor_Playtest_R05/Steps.jpg)。承重碰撞体决定显影，当前鞋位决定光斑，历次落点决定波纹。用停步、折返和暂停区分这三个量。事件已录到但画面空白时，先查 CanvasRenderer 与网格材质的顶点色，再改亮度。此处适用于 URP 2D 的本轮实现。

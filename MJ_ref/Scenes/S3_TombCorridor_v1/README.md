@@ -1,5 +1,20 @@
 # 第二章 · 可操作石廊场景参考
 
+**2026-12-18　R08 已回传，待负责人验收。**　移动门面取 U3 的 (350,830) 起 1426 × 4968 像素，原件未改。U1 保留作备选。　[制作记录与提示词](../../../TechnicalArt/S3_CORRIDOR_DESIGN_R08_2026-12-18.md)　[录像与实测](../../../ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/README.md)　[当前任务](../../../STORYBOARD_RESUME.md) 下方保留各阶段记录。
+
+**2026-12-18　[银簪 R06 手稿](Hairpin_R06/README.md)**　单体稿看造型，画簪稿看布面关系，戴簪青线只标位置。v3 留作旧版对照。
+
+**2026-12-17　落门石板 R01 · 试玩 R08 反馈 01**　石廊入口垂直落下的单块封门石。原门框与封门插画保持原位。两份 2560 × 7616 PNG 来自负责人在 Discord 放大下载的原件，按四格的裂纹、底沿和轮廓核对，从 MJ_ref 根目录原样移入，移动前后 SHA-256 相同。四格截图 1397 × 1077 另从聊天附件复制。
+
+| 来源与格位 | 原文件名 | SHA-256 |
+|---|---|---|
+| [左上 U1](S3_gate_slab_r01_U1_download_v1.png) | psamead_One_isolated_massive_rectangular_stone_slab_used_to_sea_75a732f3-f456-4f65-b30d-0055385d2c16.png | 387B6BEAA32C7BF48C8F88F92DF9F5AC5506828343999D4CF1E239CF4CE81A36 |
+| [左下 U3](S3_gate_slab_r01_U3_download_v1.png) | psamead_One_isolated_massive_rectangular_stone_slab_used_to_sea_800e1b1e-ec63-429f-a060-031a9700a9d2.png | BA487D32917D20D6C0392E5F42A0BF1F8E47FF7BDA3C43B4945854BBD5DF35D3 |
+| [四格截图](S3_gate_slab_r01_grid_capture.png) | codex-clipboard-8ebe5e31-a1e8-4604-828f-b7738aa78169.png | 14FAA711AA3B1EB0DA3D580BC65050B3A33495D78F8CC068419885E237F27993 |
+
+左下 U3 立面较直，建议先比对门洞。左上 U1 厚度更明显，保留作对照。这里保存两张完整原图，R08 只将 U3 的内部石面裁出接入 Unity。[Discord 准备词](S3_gate_slab_r01_discord.txt)使用既有入口第二镜 v7 作笔触参考，参数为 --ar 1:3 --v 8.2 --raw --s 80 --sw 90。截图仅能核对部分提交文字。[附录 B 与提示词第 7 章增补](../../../TechnicalArt/石廊落门_R01_附录B与提示词第7章增补_2026-12-17.docx) · [PDF](../../../TechnicalArt/石廊落门_R01_附录B与提示词第7章增补_2026-12-17.pdf)。
+
+
 **2026-12-15　[试玩 R03 五张放大原图](Playtest_R03/README.md)**　两张蓝火 U3、沟壑 U1 和 U2、隐形石板 U3 均已归档。[封门四格](../../Slideshow/S3_Corridor_v1/README.md)另存于幻灯片目录。
 
 **2026-12-14　[试玩 R03 四组回图](Playtest_R03/README.md)**　蓝火双尖与侧卷、沟壑、隐形石板均为四格初选，待放大。[两页选图对照 Word](Playtest_R03/S3_R03_grid_review_r01.docx) · [PDF](Playtest_R03/S3_R03_grid_review_r01.pdf)
