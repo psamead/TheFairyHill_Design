@@ -1,0 +1,7 @@
+Corridor 47.08266666666667 gaps [(4.693, 0.085), (0.0, 0.0), (31.417, 0.0), (31.417, 0.0), (31.417, 0.0)]
+Corridor S3_Door.wav [6.4747] max 0.644
+Corridor S3_Answer.wav [14.4533] max 0.33
+Corridor S3_Ignition.wav [24.5227 24.8427 25.1627 25.4613 25.824 ] max 0.698
+Corridor S3_Stone.wav [ 9.7303 10.0968 20.6961] max 0.239
+Forest 63.552 gaps [(26.599, 0.0), (0.0, 0.0), (42.368, 0.0), (42.368, 0.0), (42.368, 0.0)]
+Forest SFX_pickup_front_R07.ogg [1.1667] max 0.985

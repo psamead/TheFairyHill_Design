@@ -1,5 +1,7 @@
 # 幸运草与里火 · HUD 翻转布局 R01
 
+**2026-12-19　R09 工作站已回传，待负责人试玩。** 草与火分别累计，只显示前排数字。里火三种火形加白芯，蓝光范围 150，后排无光无动画。暂不充能。 后排缩至 65%，不透明度 45%。R01 只供位置参考。 [设计与开发记录](../../../../TechnicalArt/S3_CORRIDOR_DESIGN_R09_2026-12-19.md) · [影片时间与数据](../../../../ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r09/README.md) · [当前任务](../../../../STORYBOARD_RESUME.md) 以下按日期留档。
+
 **2026-12-18　R08 已回传，待负责人验收。**　工作站已按下图在原工程演示双向翻转。草与里火独立累计，不做充能。后排左移 30、下移 27，缩至 65%、不透明度 45%。　[制作记录与提示词](../../../../TechnicalArt/S3_CORRIDOR_DESIGN_R08_2026-12-18.md)　[录像与实测](../../../../ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/README.md)　[当前任务](../../../../STORYBOARD_RESUME.md) 下方保留各阶段记录。
 
 2026-12-18　负责人布局稿，已在 Unity R08 模拟输入中复核。[手修 PSD](UI_HUD_Shamrock_OtherworldFire_R01_m.psd) · [PhotoCraft](UI_HUD_Shamrock_OtherworldFire_R01_m.pcraft) · [原尺寸预览](UI_HUD_Shamrock_OtherworldFire_R01_m.png) · [换位箭头与截图](../../../../ForDesignScreenShot/2026-12-18_for-shamrock-otherworld-fire-hud-r01/README.md) · [Word](../../../../TechnicalArt/石廊拾取_R08_里火收集与翻转计数_2026-12-18.docx) · [PDF](../../../../TechnicalArt/石廊拾取_R08_里火收集与翻转计数_2026-12-18.pdf)

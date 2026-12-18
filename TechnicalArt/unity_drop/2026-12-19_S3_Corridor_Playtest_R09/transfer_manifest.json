@@ -1,0 +1,137 @@
+{
+  "id": "2026-12-19_S3_Corridor_Playtest_R09",
+  "baseline": "1ff5dc683e75eb66ad6767e060f44aaaa71e4f54",
+  "copied": [
+    {
+      "source": "MJ_ref/Slideshow/Iron_Pulse_Memory_v1/FP02_U3_fallen_cross_composite_v3.png",
+      "target": "Docs/References/S3_Corridor_R09_Input/Art/FP02_U3_fallen_cross_composite_v3.png",
+      "bytes": 4006528,
+      "sha256": "1C025AF7ED9B2153D62EDA5E64FED30F6F29BFAE54CC2ED49982D3C7E38DB8A9"
+    },
+    {
+      "source": "ForDesignScreenShot/2026-12-19_for-s3-corridor-r08-feedback/preview_v1/Fire_HUD_R09.mp4",
+      "target": "Docs/References/S3_Corridor_R09_Input/Review/01_Fire_HUD_R09.mp4",
+      "bytes": 1811680,
+      "sha256": "7EA6259106EE228DD8684E2FB43E4922CE148FDF9D710F31F5C56F6A8962C3F1"
+    },
+    {
+      "source": "ForDesignScreenShot/2026-12-19_for-s3-corridor-r08-feedback/preview_v1/Fire_particles_025x.mp4",
+      "target": "Docs/References/S3_Corridor_R09_Input/Review/02_Fire_particles_025x.mp4",
+      "bytes": 443027,
+      "sha256": "F70956E9FB620A64B5471FA7951DEB200F8429122F9F2E3B4AFE1F25CABD7225"
+    },
+    {
+      "source": "ForDesignScreenShot/2026-12-19_for-s3-corridor-r08-feedback/preview_v1/FP02_view.png",
+      "target": "Docs/References/S3_Corridor_R09_Input/Review/03_FP02_view.png",
+      "bytes": 1964973,
+      "sha256": "3723EBC285C9FDAD183460E014E0292413CF131931D8FB1AA73BA86D3A609B05"
+    },
+    {
+      "source": "ForDesignScreenShot/2026-12-19_for-s3-corridor-r08-feedback/preview_v1/FP02_compare.png",
+      "target": "Docs/References/S3_Corridor_R09_Input/Review/04_FP02_compare.png",
+      "bytes": 911198,
+      "sha256": "856877052292D78F10251277BA0B5F680FCE8CF0CFFACAA4A49B07944F4ED913"
+    },
+    {
+      "source": "ForDesignScreenShot/2026-12-19_for-s3-corridor-r08-feedback/preview_v1/Fire_HUD_frame.png",
+      "target": "Docs/References/S3_Corridor_R09_Input/Review/05_Fire_HUD_frame.png",
+      "bytes": 1541867,
+      "sha256": "45A1E639E0A498127267B5260041B8E79DE3BA350ABB877A519C902080D30741"
+    },
+    {
+      "source": "TechnicalArt/UNITY_AGENT_RULES.md",
+      "target": "Docs/References/S3_Corridor_R09_Input/Rules/UNITY_AGENT_RULES.md",
+      "bytes": 7173,
+      "sha256": "A85EFEFCE1BCA8147F5AF7F9318F73DF5CBF6E98F7479FFCBFC75AD76FDC5E70"
+    },
+    {
+      "source": "TechnicalArt/SLIDESHOW_PRODUCTION_RULES.md",
+      "target": "Docs/References/S3_Corridor_R09_Input/Rules/SLIDESHOW_PRODUCTION_RULES.md",
+      "bytes": 3952,
+      "sha256": "19F30B763E413B62EBB0CB9C0FA5FCE52B998D9E3F4026BF05DD368E90DD029B"
+    },
+    {
+      "source": "ForDesignScreenShot/2026-12-19_for-s3-corridor-r08-feedback/01_Fire_front.png",
+      "target": "Docs/References/S3_Corridor_R09_Input/Review/Feedback/01_Fire_front.png",
+      "bytes": 1152864,
+      "sha256": "E62BDDD5961E0620AF8F3494D03913D786DCE1085D8A29431EE50DB81F052BCE"
+    },
+    {
+      "source": "ForDesignScreenShot/2026-12-19_for-s3-corridor-r08-feedback/02_Fire_front_markup.png",
+      "target": "Docs/References/S3_Corridor_R09_Input/Review/Feedback/02_Fire_front_markup.png",
+      "bytes": 929456,
+      "sha256": "BFFA6A2B0F1F5BF28E0C7D6025EDA7966B6D1A7A01375367299C27990A34CE85"
+    },
+    {
+      "source": "ForDesignScreenShot/2026-12-19_for-s3-corridor-r08-feedback/03_Shamrock_scale.png",
+      "target": "Docs/References/S3_Corridor_R09_Input/Review/Feedback/03_Shamrock_scale.png",
+      "bytes": 1539307,
+      "sha256": "A2C24FBCEB8E6A982F9DAC514D0F3FEB62CA9B9EBAAE04A4994CB7A5E9D979A0"
+    },
+    {
+      "source": "ForDesignScreenShot/2026-12-19_for-s3-corridor-r08-feedback/04_Fire_rear.png",
+      "target": "Docs/References/S3_Corridor_R09_Input/Review/Feedback/04_Fire_rear.png",
+      "bytes": 1126519,
+      "sha256": "8E5B556F9E918E8254E2FAC6B91AF26964AC0E2506BF3B08748A889EB58036C5"
+    },
+    {
+      "source": "ForDesignScreenShot/2026-12-19_for-s3-corridor-r08-feedback/05_Fire_rear_markup.png",
+      "target": "Docs/References/S3_Corridor_R09_Input/Review/Feedback/05_Fire_rear_markup.png",
+      "bytes": 873335,
+      "sha256": "9E014EDA4A86629CFD05A50B791827980283DEF733A1A4B144A39FA90D50E8CE"
+    },
+    {
+      "source": "ForDesignScreenShot/2026-12-19_for-s3-corridor-r08-feedback/06_FP02_cross_markup.png",
+      "target": "Docs/References/S3_Corridor_R09_Input/Review/Feedback/06_FP02_cross_markup.png",
+      "bytes": 837936,
+      "sha256": "31EE179199A892EA2B1DFD8662D6A74A01BE3BC57A78C0596F4FA3E99511D9FC"
+    }
+  ],
+  "existing": [
+    {
+      "path": "Assets/_Project/Art/Backgrounds/S3_TombCorridor/Wisp.png",
+      "bytes": 11742,
+      "sha256": "ECECA4F6F5E9B2B8A82585DD0C02E18EE4B4F0CF27531C7A1B704A7148E59796"
+    },
+    {
+      "path": "Assets/_Project/Art/Backgrounds/S3_TombCorridor/WispB.png",
+      "bytes": 12417,
+      "sha256": "8D07E9C2DBF470EA6064F4B069028532FA766BF5AE271BAFC7402525E3738A5E"
+    },
+    {
+      "path": "Assets/_Project/Art/Backgrounds/S3_TombCorridor/WispC.png",
+      "bytes": 11916,
+      "sha256": "63AE572F2D4AEBC43542C14CF753CA49132EA3C34A3D1A0B591B40BF09BE9337"
+    },
+    {
+      "path": "Assets/_Project/Art/FX/Shamrock/FX_shamrock_128.png",
+      "bytes": 24325,
+      "sha256": "0C2A55F6EB88198B7A03D6D656B3518D9E08F7701462299C4382879B84C8FF9F"
+    },
+    {
+      "path": "Assets/_Project/Art/FX/Shamrock/FX_shamrock_256.png",
+      "bytes": 78408,
+      "sha256": "F406575B4D409091B2C626EA5E39437E3C2C8429080DA70ECCCAF29D851B7B01"
+    },
+    {
+      "path": "Assets/_Project/Art/FX/Shamrock/FX_shamrock_glow.png",
+      "bytes": 25424,
+      "sha256": "AD89FD2C9D08D47A2149D768D44FCEAA17844B978F92F5E7B191A9F0A8520927"
+    },
+    {
+      "path": "Assets/_Project/Art/Backgrounds/S3_TombCorridor/Glow.png",
+      "bytes": 17945,
+      "sha256": "4432EBC2086E3794F9CB46096B9D72FCC7DB5C817E79F75630DF6CF4C65B9719"
+    },
+    {
+      "path": "Assets/_Project/Art/Storyboards/Iron_Pulse_Memory/FP02_U3_fallen_cross_composite_v2.png",
+      "bytes": 3379884,
+      "sha256": "DC0110ED422825658830B4C34D1EA451C8F8F6AA33059F01CD5EAF45D0DFEE43"
+    },
+    {
+      "path": "Assets/_Project/Resources/FirstIronPulseStory.asset",
+      "bytes": 3008,
+      "sha256": "DE715FD27667BF0DC90FA2CB0443E9896A375E290503185162D0560729F9A1EC"
+    }
+  ]
+}

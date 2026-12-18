@@ -1,5 +1,7 @@
 # 妖精丘陵 The Fairy Hills · 设计仓库
 
+**2026-12-19　R09 工作站已回传，待负责人试玩。** [七页图解 PDF](TechnicalArt/森林铁十字与石廊里火_设计与开发图解_R09_2026-12-19.pdf) · [Word](TechnicalArt/森林铁十字与石廊里火_设计与开发图解_R09_2026-12-19.docx) · [设计与开发记录](TechnicalArt/S3_CORRIDOR_DESIGN_R09_2026-12-19.md) · [影片时间与数据](ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r09/README.md) · [当前任务](STORYBOARD_RESUME.md) 下方为历史记录。
+
 **2026-12-18　R08 已回传，待负责人验收。**　[八页设计图解](TechnicalArt/石门、里火与银簪_设计与实测图解_R08_2026-12-18.pdf)　[可编辑 Word](TechnicalArt/石门、里火与银簪_设计与实测图解_R08_2026-12-18.docx)　[制作记录与提示词](TechnicalArt/S3_CORRIDOR_DESIGN_R08_2026-12-18.md)　[录像与实测](ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/README.md)　[当前任务](STORYBOARD_RESUME.md) 下方按日期保留旧记录。
 
 **2026-12-17　R07 已接入并完成工作站模拟输入复测，待负责人试玩。**　[十页图解](TechnicalArt/石廊光脉与拾取回忆_设计开发复盘_R06-R07_2026-12-17.docx) · [PDF](TechnicalArt/石廊光脉与拾取回忆_设计开发复盘_R06-R07_2026-12-17.pdf) · [制作记录与提示词](TechnicalArt/S3_CORRIDOR_DESIGN_R06_R07_2026-12-17.md) · [原报和录像](ForDesignScreenShot/2026-12-17_for-s3-corridor-playtest-r07/README.md) · [当前任务](STORYBOARD_RESUME.md)。工作站三次回传齐全。下方早期状态和授权按日期存档。

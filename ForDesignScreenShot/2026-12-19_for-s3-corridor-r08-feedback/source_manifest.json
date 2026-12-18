@@ -1,0 +1,32 @@
+[
+  {
+    "original": "1.PNG",
+    "name": "01_Fire_front.png",
+    "sha256": "E62BDDD5961E0620AF8F3494D03913D786DCE1085D8A29431EE50DB81F052BCE"
+  },
+  {
+    "original": "1a.png",
+    "name": "02_Fire_front_markup.png",
+    "sha256": "BFFA6A2B0F1F5BF28E0C7D6025EDA7966B6D1A7A01375367299C27990A34CE85"
+  },
+  {
+    "original": "4.PNG",
+    "name": "03_Shamrock_scale.png",
+    "sha256": "A2C24FBCEB8E6A982F9DAC514D0F3FEB62CA9B9EBAAE04A4994CB7A5E9D979A0"
+  },
+  {
+    "original": "3.PNG",
+    "name": "04_Fire_rear.png",
+    "sha256": "8E5B556F9E918E8254E2FAC6B91AF26964AC0E2506BF3B08748A889EB58036C5"
+  },
+  {
+    "original": "3a.png",
+    "name": "05_Fire_rear_markup.png",
+    "sha256": "9E014EDA4A86629CFD05A50B791827980283DEF733A1A4B144A39FA90D50E8CE"
+  },
+  {
+    "original": "2.PNG",
+    "name": "06_FP02_cross_markup.png",
+    "sha256": "31EE179199A892EA2B1DFD8662D6A74A01BE3BC57A78C0596F4FA3E99511D9FC"
+  }
+]

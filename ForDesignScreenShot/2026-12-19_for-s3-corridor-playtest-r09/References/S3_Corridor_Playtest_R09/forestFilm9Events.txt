@@ -1,0 +1,44 @@
+0.000 start 1920x1080 True
+0.803 staged (45.60, 0.00) 225296 cross False pulse False grass 0 fire 0
+0.808 mixBytes 48000 Stereo
+1.593 snap discovery 0.784317500016186
+1.975 acquired (47.73, 0.00) paused=True HUD=False trigger=False
+2.362 full 0.9994555
+3.064 snap card 2.25559100002283
+6.371 release (47.73, 0.00) HUD=True state=225296 cross True pulse False grass 1 fire 0
+7.484 snap lesson 6.67596430005506
+7.486 lesson Iron Cross found. Press <link="key">G</link> to open your satchel.
+10.135 satchel=True cross=True
+10.137 snap satchel 9.32885230000829
+10.140 click Memories (756.00, 738.00, 0.00)
+10.625 snap locked 9.81652930000564
+11.430 click Relics (332.00, 738.00, 0.00)
+14.972 Q lesson True at (49.00, 0.00)
+14.974 snap Q 14.1654728000285
+15.223 gold page 0 14.4141991000506
+23.034 gold page 1 22.2257429000456
+24.625 FP02 FP02_U3_fallen_cross_composite_v3 caption The cord Oisín had woven was torn. / She had come this way. lines 2 aspect True rect (x:-963.53, y:-540.00, width:1927.06, height:1080.00)
+24.627 snap FP02 23.8188634000253
+27.045 gold page 2 26.2365770000033
+31.247 gold page 3 30.4383220000309
+42.065 wall cleared=True 225296 cross True pulse True grass 1 fire 0
+43.869 snap wall 43.0600063000456
+44.118 click Memories (756.00, 738.00, 0.00)
+44.605 snap unlocked 43.7963634000043
+45.407 before (49.00, 0.00) 225296 cross True pulse True grass 1 fire 0
+45.408 click Iron Cross (323.00, 623.00, 0.00)
+46.493 replay 0 FP01_U3_cross_entrusted_composite_v4 <align=center><color=#5A392B>The iron cross was
+a family heirloom. Niamh
+had asked Oisín to keep it safe. pause=0
+46.495 snap iron0 45.6866610000143
+50.533 replay 1 FP02_U3_fallen_cross_composite_v3 The cord Oisín had woven was torn.
+She had come this way. pause=0
+50.536 snap iron1 49.7273539000307
+54.550 replay 2 FP03_U1_chest_glow_composite_v1 <align=center><color=#655642>The iron cross began to glow. pause=0
+54.553 snap iron2 53.7440677000559
+58.751 replay 3 FP04_U3_U1_forest_release_trial_v1 In its light,<pos=46%>the thorn fell away. pause=0
+58.753 snap iron3 57.9446213000338
+62.880 after (49.00, 0.00) 225296 cross True pulse True grass 1 fire 0 pause=0 selected=Iron Cross (UnityEngine.GameObject)
+62.882 snap ironReturn 62.0733513000305
+64.795 saved 1798 failures 0 time 63.9038857000414 mixBytes 24436736
+64.800 FINISHED forest

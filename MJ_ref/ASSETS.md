@@ -1,5 +1,7 @@
 # MJ_ref 图片资产清单（ASSETS）
 
+**2026-12-19　R09 工作站已回传，待负责人试玩。** FP02_U3_fallen_cross_composite_v3.png 为运行图，v2 保留追溯。HUD 复用工程的 Wisp 三图和 Glow。 [设计与开发记录](../TechnicalArt/S3_CORRIDOR_DESIGN_R09_2026-12-19.md) · [影片时间与数据](../ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r09/README.md) · [当前任务](../STORYBOARD_RESUME.md) 以下按日期留档。
+
 **2026-12-18　R08 已回传，待负责人验收。**　U3 在工程裁取内部石面。手修版用于两幅回忆，获得卡独立。HUD 参考稿只用于布局，运行图使用现有资源。　[制作记录与提示词](../TechnicalArt/S3_CORRIDOR_DESIGN_R08_2026-12-18.md)　[录像与实测](../ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/README.md)　[当前任务](../STORYBOARD_RESUME.md) 下方保留各阶段记录。
 
 **2026-12-18　[幸运草与里火 HUD R01](../TechArtAsset/UI/HUD/Shamrock_OtherworldFire_R01/README.md)**　幸运草用于今后购买物品，里火单独累计。共用原幸运草位置，分别计数。当前拾取的图标翻到前方并显示数量，另一枚退后、缩小、变淡且隐藏数字。原稿供布局参考，运行时由 Unity 实现。

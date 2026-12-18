@@ -1,5 +1,7 @@
 # ForDesignScreenShot · 设计核对截图
 
+**2026-12-19　R09 工作站已回传，待负责人试玩。** [七页图解 PDF](../TechnicalArt/森林铁十字与石廊里火_设计与开发图解_R09_2026-12-19.pdf) · [Word](../TechnicalArt/森林铁十字与石廊里火_设计与开发图解_R09_2026-12-19.docx) · [设计与开发记录](../TechnicalArt/S3_CORRIDOR_DESIGN_R09_2026-12-19.md) · [影片时间与数据](2026-12-19_for-s3-corridor-playtest-r09/README.md) · [当前任务](../STORYBOARD_RESUME.md) 下方为历史记录。
+
 **2026-12-18　R08 已回传，待负责人验收。**　[制作记录与提示词](../TechnicalArt/S3_CORRIDOR_DESIGN_R08_2026-12-18.md)　[录像与实测](2026-12-18_for-s3-corridor-playtest-r08/README.md)　[当前任务](../STORYBOARD_RESUME.md) 下方按日期保留旧记录。
 
 2026-12-18　[幸运草与里火翻转标注 R01](2026-12-18_for-shamrock-otherworld-fire-hud-r01/README.md) · 设计参考。

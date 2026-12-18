@@ -8,6 +8,8 @@
 
 # DESIGN_CHANGES：设定变更记录与流程
 
+**2026-12-19　R09 工作站已回传，待负责人试玩。** 森林断绳回忆 FP02 改用无字 v3。保留英文两行与 4 秒，原道具等比旋转，挂环透出林地。首播和回看均已复核。草与火分别累计，只显示前排数字。里火三种火形加白芯，蓝光范围 150，后排无光无动画。暂不充能。 [设计与开发记录](TechnicalArt/S3_CORRIDOR_DESIGN_R09_2026-12-19.md) · [影片时间与数据](ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r09/README.md) · [当前任务](STORYBOARD_RESUME.md) 以下按日期留档。
+
 **2026-12-14　R06 设计确认**　[五页图解](TechnicalArt/石廊第一节_从封门到拾簪_R06_2026-12-14.docx) · [R06 试排](TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r06/index.html) · [Unity 第一节 R01](CommandForAgentToInitialRun/2026-12-14_S3_Corridor_Section1_R01_Unity.md)。沿用故事 v2.4。门落后留出黑场和待步，首步引火，铁十字应光。门框另取 U3，U2 留作仰视参考。点光脚本只通过独立编译，新增关卡与 R02 复测合并派单。
 
 ## 2026-11-30　第一章试玩修订与文档变更

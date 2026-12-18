@@ -1,5 +1,7 @@
 # 开场故事画与章节过渡知识库
 
+**2026-12-19　R09 工作站已回传，待负责人试玩。** 卡片遮罩不会改变整张故事画。分别核对首播、重播与跳过，然后登记图片版本和字幕时长。 [设计与开发记录](S3_CORRIDOR_DESIGN_R09_2026-12-19.md) · [影片时间与数据](../ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r09/README.md) · [当前任务](../STORYBOARD_RESUME.md) 以下按日期留档。
+
 **2026-12-18　R08 已回传，待负责人验收。**　首播和回看分开列镜次。获得卡负责辨认物件，回忆用笔尖和卷发来交代关系。分别检查物件比例、前景遮挡和回看不重复奖励。　[制作记录与提示词](S3_CORRIDOR_DESIGN_R08_2026-12-18.md)　[录像与实测](../ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/README.md)　[当前任务](../STORYBOARD_RESUME.md) 下方保留各阶段记录。
 
 **2026-12-17　给动画和游戏画面各留一条时间轴**　两段影片的起点不同。比较点光、人物、旋转、环越角、五火亮稳、第一束暖光的顺序。插画进出先隔离实景人影，画外点火读事件记录。 [制作记录](../TechnicalArt/S3_CORRIDOR_DESIGN_R06_R07_2026-12-17.md) · [回传](../ForDesignScreenShot/2026-12-17_for-s3-corridor-playtest-r07/README.md)。R07 已接入并完成工作站模拟输入复测，待负责人试玩。较早状态按日期保留。

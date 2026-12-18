@@ -1,6 +1,24 @@
 # 妖精丘陵：新对话接续入口
 
-## 当前任务 · 2026-12-18 · 15 · 设计端已整理 R08，待负责人验收
+## 当前任务 · 2026-12-19 · 15 → 16 · 森林铁十字与石廊里火试玩反馈
+
+《妖精丘陵》设计端。负责人已确认三项设计预览，已让工作站执行 R09，实测、工程 Git 与 LFS 回执均已收到。**下一步先读[回传导读](ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r09/README.md)，等负责人晚些时候给试玩意见。** 分批发图时先接收，等说「发完了」再合并，不抢先开工或派单。尚未确认最终画面、听感与实体键鼠手感。旧单勿重发。ForDesignScreenShot 根目录所有新截图（含 1–6.PNG 和后续补图）先留原位，等负责人说明，不属 R09 交付。
+
+[七页图解 PDF](TechnicalArt/森林铁十字与石廊里火_设计与开发图解_R09_2026-12-19.pdf) · [Word](TechnicalArt/森林铁十字与石廊里火_设计与开发图解_R09_2026-12-19.docx) · [制作与提示词](TechnicalArt/S3_CORRIDOR_DESIGN_R09_2026-12-19.md) · [反馈和预览](ForDesignScreenShot/2026-12-19_for-s3-corridor-r08-feedback/README.md) · [已执行单](CommandForAgentToInitialRun/2026-12-19_S3_Corridor_Playtest_R09_Unity.md) · [工作站原报](ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r09/S3_Corridor_Playtest_R09.md)
+
+- 森林看 22–26 秒和约 50 秒，FP02 无字 v3 等比、挂环透底。回忆页与获得卡分开。石廊看 27–35、37–39、40–47 秒，前火跃动，后火静止。场景演出只点火，实际碰到才加数。草、火独立，暂不充能。42.40 秒收火后约 0.10 秒拾草导致折返，火 4 已记。测试临时草未进正式关卡。
+- R07 声光和宽坑提示已认可，最右端暂通过。R08 门石和银簪沿用，原有待评意见不自动视为通过。保留原图、分层源稿、旧版与 .meta。确认弃用且无引用才按规则归 deprecated。工作站须先复制本地输入，再在原工程实施。
+- Unity 工程 main 5b38480，工作站回读 7 个 LFS 对象、待传 0。勿再上传或修改工程。设计仓本轮由 15 号窗口在开好新对话后独立完成普通 Git、再 LFS。16 号只接收反馈，不并发改动或操作暂存区、提交、上传。设计仓发布结果以 15 号最终回报与远端为准，暂停须等明确恢复。共享知识库 TheFairyHill2D/S3 Corridor Fire and Forest Cross 2026-12-19 已更新。
+
+## 历史接续记录
+
+### 2026-12-19 · 15 · 发单时状态（工作站随后已完成）
+
+《妖精丘陵》负责人已确认[计数器原速、拾取慢放及森林 FP02 整画面](ForDesignScreenShot/2026-12-19_for-s3-corridor-r08-feedback/README.md)，由本人转发[唯一任务单](CommandForAgentToInitialRun/2026-12-19_S3_Corridor_Playtest_R09_Unity.md)文件名。设计端已核验[工作站本地输入](TechnicalArt/unity_drop/2026-12-19_S3_Corridor_Playtest_R09/README.md)，14 份复制件、9 份既有基线。先查 ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r09/00_Received.md，已接单则依次核对 01_Delivery.md 与实录、02_Git.md、03_LFS.md，不重复启动。只收集里火，不加充能。设计样片已认可，运行效果待实测与负责人验收。
+
+设计仓 R08 文档 f27420a、素材 04de20f 已推送。工作站 main 1ff5dc6 为本轮输入基线。R09 设计端只准备素材、正式单和交接记录。工作站预置在 Docs/References/S3_Corridor_R09_Input/，登记 Docs/AI/UnityProjectContext.md。设计端未改 Assets。负责人已授权工作站完成 R09 验证和首次交付后先推 Unity Git，再做 LFS 归档及关联推送。断连时工作站独立继续，保留待回传文件。设计仓本轮未授权推送。
+
+### 2026-12-18 · 15 · 设计端已整理 R08，待负责人验收
 
 《妖精丘陵》设计端。负责人已让工作站执行 R08，本次要求整理人读资料、Agent 交接、知识库与提示词经验。工作站已交付，设计端已核对清单、两段视频解码和计数记录。**下一步先读[回传导读](ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/README.md)，等负责人看样意见。不要重发 R08。** 分批反馈先收齐再整理。
 
@@ -9,8 +27,6 @@
 R07 的声音、灯光和宽坑文字已认可，右端暂通过。R08 只收集里火，无充能。先看正常片 25–48 秒门面和 60–87 秒银簪，再看交替片 6–25 秒两个方向、暂停与快速反转。模拟输入已走通，需负责人确认观感、原速听感和实际手感。
 
 负责人已授权设计仓 R08 先推普通 Git 文档，核对远端后再推 LFS 素材与关联指针。完成度以远端 main 和对象核验为准。如要求暂停，保留提交、缓存和已传对象，等明确继续再核差额。工作站回执记录本地 main 1ff5dc6，未推 Git 或 LFS，设计仓授权不延伸至工程。共享知识库已更新 TheFairyHill2D/S3 Corridor Fire and Hairpin 2026-12-18。
-
-## 历史接续记录
 
 ### 2026-12-17 · 15 · 设计端 R07 回传已核，待负责人试玩
 

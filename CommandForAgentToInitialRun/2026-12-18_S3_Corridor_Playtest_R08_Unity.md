@@ -1,6 +1,6 @@
 # 2026-12-18　《妖精丘陵》森林与石廊 R08 · 里火收集、双资源翻转、石门与银簪
 
-**2026-12-18　已执行并回传，勿重发。**　[两段实录及证据](../ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/README.md)　[接续入口](../STORYBOARD_RESUME.md)。下方保留原派单正文。
+**2026-12-18　已执行并回传，勿重发。**　[两段实录及证据](../ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/README.md)　[接续入口](../STORYBOARD_RESUME.md)。后续视觉返修见 [R09](2026-12-19_S3_Corridor_Playtest_R09_Unity.md)。下方保留原派单正文。
 
 项目与读者　TheFairyHill2D 工作站 Codex、负责人及后续接手人员。此文件是 R08 唯一执行单。请现在接单，完成 Unity 开发、实测和回传。设计端只预置输入和登记入口，未改场景、脚本、运行图。接单过则续做，避免启动两轮。
 

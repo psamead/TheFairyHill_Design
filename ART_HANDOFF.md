@@ -36,6 +36,8 @@
 
 ## 2026-11-28　圣物页与跳跃手型
 
+**2026-12-19　R09 工作站已回传，待负责人试玩。** 森林断绳回忆 FP02 改用无字 v3。保留英文两行与 4 秒，原道具等比旋转，挂环透出林地。首播和回看均已复核。 旧图及分层母稿留存。石廊区分四颗常驻火星与每次收取的十二粒光点。 [设计与开发记录](TechnicalArt/S3_CORRIDOR_DESIGN_R09_2026-12-19.md) · [影片时间与数据](ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r09/README.md) · [当前任务](STORYBOARD_RESUME.md) 以下按日期留档。
+
 **2026-12-04 · 字幕与玩法图标**　托付页三行、破障页左右分句，三张浅底画沿用深字细金边。草叶图标和光晕复用玩法素材，数字调大并右移后，负责人已确认当前效果。[三页试玩图解](TechnicalArt/七页故事字幕与幸运草计数器_试玩图解_2026-12-04.docx) · [R04 的村庄 1 与森林 18](ForDesignScreenShot/2026-12-04_for-shamrock-number-r04/README.md)。
 
 圣物页复用森林十字架，绿内衬收在 HUD 细金框内。去掉虚线，圣物格六处拼接点以实心金圆收口。Settings 等同款结纹框缩细边条与角花。妮芙跳跃按红线局部翻折手腕，短拇指朝前，腕部试排仍需修顺边线与明暗。[人读图解](TechnicalArt/妖精丘陵_第一章试玩与小挎包图解_2026-11-28.docx) · [Unity 执行单](CommandForAgentToInitialRun/2026-11-28_Niamh_Jump_Arm_Unity.md)

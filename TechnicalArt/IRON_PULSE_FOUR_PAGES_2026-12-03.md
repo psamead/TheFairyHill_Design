@@ -1,5 +1,7 @@
 # 森林首次铁十字光的四页回忆
 
+**2026-12-19　R09 工作站已回传，待负责人试玩。** 森林断绳回忆 FP02 改用无字 v3。保留英文两行与 4 秒，原道具等比旋转，挂环透出林地。首播和回看均已复核。 此处早期 v2 和获得卡记录保留。 [设计与开发记录](S3_CORRIDOR_DESIGN_R09_2026-12-19.md) · [影片时间与数据](../ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r09/README.md) · [当前任务](../STORYBOARD_RESUME.md) 以下按日期留档。
+
 **12 月 4 日现行字幕**　FP01 三行、FP04 使用单数 thorn，三张浅底深字保留细金边。下表是 12 月 3 日首轮版本。[R02–R04 字幕与实机证据](STORY_CAPTIONS_AND_SHAMROCK_HUD_2026-12-04.md)。
 
 2026-12-04 更新。当前字幕位置和破障页英文见[四镜字幕 R02](../ForDesignScreenShot/2026-12-04_for-iron-pulse-caption-r02/README.md)。下表保留首轮制作记录。

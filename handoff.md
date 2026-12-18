@@ -1,5 +1,9 @@
 # HANDOFF — 《妖精丘陵 The Fairy Hills》
 
+**2026-12-19　R09 工作站已回传，待负责人试玩。** [七页图解 PDF](TechnicalArt/森林铁十字与石廊里火_设计与开发图解_R09_2026-12-19.pdf) · [Word](TechnicalArt/森林铁十字与石廊里火_设计与开发图解_R09_2026-12-19.docx) · [设计与开发记录](TechnicalArt/S3_CORRIDOR_DESIGN_R09_2026-12-19.md) · [影片时间与数据](ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r09/README.md) · [当前任务](STORYBOARD_RESUME.md)
+
+设计端 15 → 16。负责人稍后给意见。工作站已完成 [R09](CommandForAgentToInitialRun/2026-12-19_S3_Corridor_Playtest_R09_Unity.md)，工程 main 5b38480，报告与两次发布回执齐全。仅 15 号处理本次设计仓上传。下一步只认页首当前任务。 下方为历史记录。
+
 **2026-12-18　R08 已回传，待负责人验收。**　[制作记录与提示词](TechnicalArt/S3_CORRIDOR_DESIGN_R08_2026-12-18.md)　[录像与实测](ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/README.md)　[当前任务](STORYBOARD_RESUME.md)
 
 设计端保管手稿、版本和验收记录。工作站已执行[唯一原单](CommandForAgentToInitialRun/2026-12-18_S3_Corridor_Playtest_R08_Unity.md)，原工程编译与模拟输入已回报。授权和待办以接续入口为准。不要重发、删图或恢复上传。 下方按日期保留旧记录。
