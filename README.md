@@ -1,5 +1,7 @@
 # The Fairy Hills · Design Repository
 
+**2026-12-19　R10 已投递工作站，待接单。** [首次拾取、获得卡与遗物背包](CommandForAgentToInitialRun/2026-12-19_S3_Corridor_Playtest_R10_Unity.md) · [认可预览](ForDesignScreenShot/2026-12-19_for-s3-corridor-r09-feedback/fire_v2.html) · [输入清单](TechnicalArt/unity_drop/2026-12-19_S3_Corridor_Playtest_R10/transfer_manifest.json)。
+
 **2026-12-19 · R09 implemented and published in Unity.** Original Editor recordings used simulated input. Owner review remains open. [Illustrated guide](TechnicalArt/森林铁十字与石廊里火_设计与开发图解_R09_2026-12-19.pdf) · [Word](TechnicalArt/森林铁十字与石廊里火_设计与开发图解_R09_2026-12-19.docx) · [Design and development](TechnicalArt/S3_CORRIDOR_DESIGN_R09_2026-12-19.md) · [Recordings](ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r09/README.md) · [Current handoff](STORYBOARD_RESUME.md) Earlier entries are historical.
 
 **2026-12-18   Corridor R08 returned for owner review.** The original Unity project was tested with simulated input. Fire is collected separately from shamrocks. Charging is deferred. [Illustrated guide](TechnicalArt/石门、里火与银簪_设计与实测图解_R08_2026-12-18.pdf)　[Word](TechnicalArt/石门、里火与银簪_设计与实测图解_R08_2026-12-18.docx)　[Design record](TechnicalArt/S3_CORRIDOR_DESIGN_R08_2026-12-18.md)　[Recordings](ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/README.md)　[Current handoff](STORYBOARD_RESUME.md) Earlier entries are historical.

@@ -149,6 +149,7 @@ OP03 已用 U1 高清前景与确认的圆云、色块远山合成[无人物背�
 
 | 文件 | 类别 | 对象 | 版本 | 来源 | 生成 / 裁切方式 | 用途 | 状态 |
 |---|---|---|---|---|---|---|---|
+| [里世界火获得卡](../TechArtAsset/UI/Satchel/OtherworldFire_R01/README.md) | 分层稿 | 首次拾取 | R01 v2 | 蓝火 B、C 两张 U3 | PhotoCraft 六层，1024 方图 | 获得卡大图 | 设计已认可 |
 | [R03 U3](Slideshow/S3_Corridor_v1/S3_corridor_01b_cross_pulse_r03_U3_download_v1.png) | 画稿 | 01b | v1 | MJ 放大 | 5824 × 3264 原件 | 胸前铁十字 | 已归档 |
 | [冷光合成与特效](Slideshow/S3_Corridor_v1/01b_pulse_v1/README.md) | 分层稿 | 01b | v1 | U3、森林 FP03 | PhotoCraft 八层，原形换色 | 单镜及连播 | 设计预览 |
 | Slideshow/Opening_v1/OP03_running_to_trees_2026-11-22/OP03_BG_MJ_r02_U3_upscale_candidate_v1.png | 场景 | OP03 | v1 | 本轮归档 | 双人试排背景 | 构图与动作复核 | 候选 |
@@ -209,6 +210,8 @@ OP03 已用 U1 高清前景与确认的圆云、色块远山合成[无人物背�
 | WOOD_WALL_REF.png | 场景 | 木墙、火把与刻痕符号 | v0-作者新稿 | 原作者新稿裁切（场景第一部分.jpg） | 从原图裁切，原尺寸 | 媒介小屋内部（回忆）或改石墙作 S3 欧甘字谜墙 | 参考（v2.2） |
 
 ## 变更记录
+
+- 2026-12-19　[里火获得卡 v2](../ForDesignScreenShot/2026-12-19_for-s3-corridor-r09-feedback/fire_v2.html) 复用石廊两张 MJ 原图，单独分层制作光晕。[附录 B 与 Prompt 集第 7 章](../TechnicalArt/OtherworldFire_Card_R01_v2.docx)。未接入工程。
 
 - 2026-12-16　石廊 01b 左下 U3 改名归档，SHA-256 一致。新增[三镜连播](Slideshow/S3_Corridor_v1/01b_pulse_v1/S3_door_pulse_fire_v1.mp4)与[两拍冷光](Slideshow/S3_Corridor_v1/01b_pulse_v1/S3_01b_pulse_v1.mp4)，未改原有森林素材。
 

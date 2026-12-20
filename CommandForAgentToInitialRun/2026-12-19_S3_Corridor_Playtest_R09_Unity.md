@@ -1,5 +1,7 @@
 # 2026-12-19　《妖精丘陵》森林与石廊 R09 · 里火视觉与 FP02 断绳
 
+**历史单。** 后续试玩反馈统一见 [R10](2026-12-19_S3_Corridor_Playtest_R10_Unity.md)。本单已结束，发布授权不沿用。
+
 **已执行并完成三次回传，勿重发。** [原工程证据](../ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r09/README.md) · [Git](../ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r09/02_Git.md) · [LFS](../ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r09/03_LFS.md)。工作站 main 5b38480。以下保留发单时的任务与一次性授权。
 
 **原单正文** TheFairyHill2D 工作站 Codex 收到本文件名后，在原工程实施、验证并回传，再完成该 Unity 工程的 Git 和 LFS 推送。若本轮已登记则续做，不重复启动。[R08 已执行](2026-12-18_S3_Corridor_Playtest_R08_Unity.md)，本轮只修里火视觉、收取反馈及森林 FP02。负责人确认的是设计样片，Unity 画面仍待实测和验收。

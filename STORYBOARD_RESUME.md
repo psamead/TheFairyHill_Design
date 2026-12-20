@@ -1,5 +1,9 @@
 # 妖精丘陵：新对话接续入口
 
+**2026-12-19　R10 已投递工作站，待接单。** [首次拾取、获得卡与遗物背包](CommandForAgentToInitialRun/2026-12-19_S3_Corridor_Playtest_R10_Unity.md) · [认可预览](ForDesignScreenShot/2026-12-19_for-s3-corridor-r09-feedback/fire_v2.html) · [输入清单](TechnicalArt/unity_drop/2026-12-19_S3_Corridor_Playtest_R10/transfer_manifest.json)。
+
+工作站本机 Docs/References/S3_Corridor_R10_Input/ 对应设计端 [TechnicalArt/unity_drop/2026-12-19_S3_Corridor_Playtest_R10/](TechnicalArt/unity_drop/2026-12-19_S3_Corridor_Playtest_R10/README.md)。原工程实施、实机测试、录像及回传由工作站负责。
+
 ## 当前任务 · 2026-12-19 · 15 → 16 · 森林铁十字与石廊里火试玩反馈
 
 《妖精丘陵》设计端。负责人已确认三项设计预览，已让工作站执行 R09，实测、工程 Git 与 LFS 回执均已收到。**下一步先读[回传导读](ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r09/README.md)，等负责人晚些时候给试玩意见。** 分批发图时先接收，等说「发完了」再合并，不抢先开工或派单。尚未确认最终画面、听感与实体键鼠手感。旧单勿重发。ForDesignScreenShot 根目录所有新截图（含 1–6.PNG 和后续补图）先留原位，等负责人说明，不属 R09 交付。
