@@ -1,0 +1,18 @@
+0.001 start 1280x720 Ch1_S1b_ForestPath 0/0 pin=False flower=False wall=False lit=False stones= placed=0 floor=Ground_0.0_to_30.0
+1.257 local test setup x45.6
+2.500 snap Iron 1/0 pin=False flower=False wall=False lit=False stones= placed=0 floor=Ground_44.6_to_60.0  at=(47.73, 0.00)
+2.501 key Space
+8.085 snap Queue 1/0 pin=False flower=False wall=False lit=False stones= placed=0 floor=Ground_44.6_to_60.0  at=(47.73, 0.00)
+8.085 key G
+9.016 snap Relics 1/0 pin=False flower=False wall=False lit=False stones= placed=0 floor=Ground_44.6_to_60.0 focus=Close button fills= playing=False at=(47.73, 0.00)
+9.017 key G
+11.601 snap BeforeQ 1/0 pin=False flower=False wall=False lit=False stones= placed=0 floor=Ground_44.6_to_60.0  at=(49.00, 0.00)
+11.602 key Q
+20.958 snap Pulse 1/0 pin=False flower=False wall=False lit=False stones= placed=0 floor=Ground_44.6_to_60.0  at=(49.00, 0.00)
+20.960 page 1 FP02_U3_fallen_cross_composite_v3 group=1 The cord Oisín had woven was torn.
+She had come this way. Opening_Fondamento size=36 color=EFE3C2FF lines=2 anchor=(0.560, 0.550)(0.950, 0.700) under=True hint=ANY KEY — NEXT · ESC — SKIP Opening_Fondamento size=20 color=EFE3C2DF lines=1 anchor=(0.600, 0.026)(0.972, 0.073) under=True
+20.960 key Escape
+28.599 Iron=True wallCleared=True unlocked=True Q=True free=True
+28.678 snap AfterQ 1/0 pin=False flower=False wall=False lit=False stones= placed=0 floor=Ground_44.6_to_60.0  at=(49.00, 0.00)
+29.279 end 1/0 pin=False flower=False wall=False lit=False stones= placed=0 floor=Ground_44.6_to_60.0 paused=False
+29.280 FINISHED

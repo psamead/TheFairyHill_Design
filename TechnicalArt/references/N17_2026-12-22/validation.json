@@ -1,0 +1,55 @@
+{
+  "cutoff": "N17 2026-12-22T08:07:42+08:00",
+  "publication": "Word PDF",
+  "review": "Word and LibreOffice renders checked page by page.",
+  "results": [
+    {
+      "id": "design",
+      "title": "微软雅黑",
+      "heading": "微软雅黑",
+      "body": "微软雅黑",
+      "table": "微软雅黑",
+      "tables": 3,
+      "images": 9,
+      "wordPages": 3,
+      "libreOfficePages": 3
+    },
+    {
+      "id": "dev",
+      "title": "微软雅黑",
+      "heading": "微软雅黑",
+      "body": "微软雅黑",
+      "table": "微软雅黑",
+      "tables": 5,
+      "images": 3,
+      "wordPages": 3,
+      "libreOfficePages": 3
+    },
+    {
+      "id": "prompt",
+      "title": "微软雅黑",
+      "heading": "微软雅黑",
+      "body": "微软雅黑",
+      "table": "微软雅黑",
+      "tables": 2,
+      "images": 4,
+      "wordPages": 2,
+      "libreOfficePages": 2
+    }
+  ],
+  "sha256": {
+    "StoryDesign/花落石廊与妮芙的银灰瞳_设计与试玩_N17_2026-12-22.docx": "9e15ccc15e68317db91189f111d7fa55ff93aa7f3b5b160b64e35d24b38e1b3d",
+    "StoryDesign/花落石廊与妮芙的银灰瞳_设计与试玩_N17_2026-12-22.pdf": "254b9d158adbe13d0b41d778effa3226719d60ac7bba06829c63f003f0c69535",
+    "TechnicalArt/石廊返修与银灰瞳接入_开发与反馈_N17_2026-12-22.docx": "cbd6d9b9406e5f3c9eb1d6e2590ed213f61297f7f3816bda3ed40dccbd0146b1",
+    "TechnicalArt/石廊返修与银灰瞳接入_开发与反馈_N17_2026-12-22.pdf": "7ab66f8c235a68a7e133e604c3de73a9d92fad9efcb8ee1116abf9e743ba62f8",
+    "TechnicalArt/妮芙的银灰瞳与局部试色_附录B与提示词第7章_N17_2026-12-22.docx": "b052452b2155e738b07ea835aceb0ed83bd2a8da97889ed921b7e9e43421ee6d",
+    "TechnicalArt/妮芙的银灰瞳与局部试色_附录B与提示词第7章_N17_2026-12-22.pdf": "651d61562c5f8f7a55f5bd9634ff76783493eba11678eecf5a3ee47b7aca8e2d"
+  },
+  "verified": {
+    "ForDesignScreenShot/2026-12-22_for-s3-section2-n15": 116,
+    "ForDesignScreenShot/2026-12-22_for-s3-section2-n16": 30,
+    "ForDesignScreenShot/2026-12-22_for-niamh-silver-eyes-n17": 28,
+    "R12 checked PNG and paired masters": 5
+  },
+  "owner": "N17 silver eye result accepted after handback."
+}

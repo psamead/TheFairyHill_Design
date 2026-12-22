@@ -1,0 +1,82 @@
+[
+  {
+    "id": "FP01",
+    "sourceSize": [
+      2912,
+      1632
+    ],
+    "differenceBoundsXYXY": [
+      900,
+      585,
+      960,
+      701
+    ],
+    "changedPixels": 3945,
+    "pixelsChangedOutsideApprovedEyeBounds": 0,
+    "alphaChanged": 0
+  },
+  {
+    "id": "HM02",
+    "sourceSize": [
+      5824,
+      3264
+    ],
+    "differenceBoundsXYXY": [
+      1704,
+      1378,
+      2214,
+      1580
+    ],
+    "changedPixels": 38563,
+    "pixelsChangedOutsideApprovedEyeBounds": 0,
+    "alphaChanged": 0
+  },
+  {
+    "id": "HM03",
+    "sourceSize": [
+      5824,
+      3264
+    ],
+    "differenceBoundsXYXY": [
+      2026,
+      1159,
+      2103,
+      1385
+    ],
+    "changedPixels": 12622,
+    "pixelsChangedOutsideApprovedEyeBounds": 0,
+    "alphaChanged": 0
+  },
+  {
+    "id": "OP01",
+    "sourceSize": [
+      2912,
+      1632
+    ],
+    "differenceBoundsXYXY": [
+      1150,
+      359,
+      1255,
+      422
+    ],
+    "changedPixels": 2114,
+    "pixelsChangedOutsideApprovedEyeBounds": 0,
+    "alphaChanged": 0
+  },
+  {
+    "id": "OP03",
+    "sourceSize": [
+      2912,
+      1632
+    ],
+    "differenceBoundsXYXY": [
+      1112,
+      1055,
+      1148,
+      1074
+    ],
+    "changedPixels": 264,
+    "pixelsChangedOutsideApprovedEyeBounds": 0,
+    "alphaChanged": 0
+  }
+]

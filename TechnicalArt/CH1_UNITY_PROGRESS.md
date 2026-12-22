@@ -1,5 +1,15 @@
 # Chapter 1 Unity Progress — S1 Village and Forest Path
 
+<!-- N14-current -->
+**2026-12-21　第二节已交付，待本人试玩**　同场接续至门厅。原工程连续模拟输入，20 项规则检查通过。森林只做定向回归。旧通用测试源缺失。
+
+[分段回看实机](../ForDesignScreenShot/2026-12-21_for-s3-section2-n14/review.html) · [工程与测试](S3_SECTION2_PRODUCTION_N14_2026-12-21.md) · [交付校验](../ForDesignScreenShot/2026-12-21_for-s3-section2-n14/01_Delivery.md) · [原报告](../ForDesignScreenShot/2026-12-21_for-s3-section2-n14/S3_Section2_N14.md)
+<!-- /N14-current -->
+
+**2026-12-20　负责人确认 R11 五项无问题。** 首草 5.08 秒介绍、6.14 秒显示，单件回忆 9.72 秒初入透明。这里为 S2 预置进度下的定向检查。森林 FP03 仅借用样式。[设计与开发记录](../TechnicalArt/S3_CORRIDOR_DESIGN_R11_2026-12-20.md) · [回传导读](../ForDesignScreenShot/2026-12-20_for-s3-corridor-playtest-r11/README.md) · [原速录像](../ForDesignScreenShot/2026-12-20_for-s3-corridor-playtest-r11/References/S3_Corridor_Playtest_R11/Corridor_R11.mp4)
+
+**2026-12-19　R10 已回传，待负责人试玩。** 村口首草和森林铁十字已有 1080p 与 720p 定向实测。模拟输入，0 错误、4 警告。[实测导读](../ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r10/README.md) · [正式交付](../ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r10/01_Delivery.md)。[实施记录](S3_CORRIDOR_DESIGN_R10_2026-12-19.md)。
+
 **2026-12-19　R09 工作站已回传，待负责人试玩。** 原工程 Unity 6000.3.24f1 编译通过，模拟输入，错误增量 0。工程 Git 1f2f68c，LFS 归档后 5b38480。工作站已回读 7 个对象，待传为零。森林断绳回忆 FP02 改用无字 v3。保留英文两行与 4 秒，原道具等比旋转，挂环透出林地。首播和回看均已复核。 [设计与开发记录](S3_CORRIDOR_DESIGN_R09_2026-12-19.md) · [影片时间与数据](../ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r09/README.md) · [当前任务](../STORYBOARD_RESUME.md) 以下按日期留档。
 
 **2026-12-18　R08 已回传，待负责人验收。**　[制作记录与提示词](S3_CORRIDOR_DESIGN_R08_2026-12-18.md)　[录像与实测](../ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/README.md)　[当前任务](../STORYBOARD_RESUME.md)　原工程已接入五处里火、双向计数、U3 门面和三幅银簪图。首次导入曾超时，后续检查成功。 下方按日期保留旧记录。

@@ -1,0 +1,85 @@
+0.000 start 1280x720 Ch2_S3_TombCorridor
+0.008 key Escape
+0.265 positioned at first exit with forest and hairpin prerequisites
+1.115 pipeline UniversalRP renderer=Renderer2D rig materials=Universal Render Pipeline/2D/Sprite-Lit-Default@Default
+1.116 entry fires=0 guides=13 bank=0.892,0.815,0.888,0.895
+1.141 mark Uncollected Ch2_S3_TombCorridor pos=(65.55, -0.65) pause=False
+2.152 move (68.91, -0.48)
+2.153 key Space
+3.858 move (70.27, -0.26)
+3.859 key E
+4.668 key Space
+5.528 key Space
+6.335 flower=True
+9.448 move (83.51, 0.01)
+9.476 mark Mural Ch2_S3_TombCorridor pos=(83.51, 0.01) pause=False
+9.476 key E
+10.358 key Escape
+17.568 mark Monument Ch2_S3_TombCorridor pos=(96.34, 0.59) pause=False
+17.569 collected fires=4 intensities=0.263,0.286,0.282,0.273
+17.569 key E
+18.628 key Escape
+19.440 key Q
+19.445 visible -1 (96.34, 0.59) 0/4 pin=True flower=True wall=True lit=True stones= placed=0 floor=Flowers in the corridor
+19.455 visible 0 (96.34, 0.59) 0/4 pin=True flower=True wall=True lit=True stones= placed=0 floor=Flowers in the corridor
+20.673 move (97.35, 0.59)
+21.125 key Space
+22.473 move (96.57, 0.59)
+23.928 jump (93.48, 2.11) 0/4 pin=True flower=True wall=True lit=True stones=1 placed=0 floor=Landing 0
+23.954 mark Board1 Ch2_S3_TombCorridor pos=(93.48, 2.11) pause=False
+24.632 move (92.83, 2.11)
+24.894 visible 1 (91.64, 4.14) 0/4 pin=True flower=True wall=True lit=True stones=1 placed=0 floor=air
+26.264 jump (89.74, 3.65) 0/4 pin=True flower=True wall=True lit=True stones=1 placed=0 floor=Landing 1
+26.695 move (89.64, 3.65)
+27.097 key Space
+28.967 move (86.81, 3.65)
+29.224 visible 2 (85.62, 5.68) 0/4 pin=True flower=True wall=True lit=True stones=13 placed=0 floor=air
+30.594 jump (83.71, 5.20) 0/4 pin=True flower=True wall=True lit=True stones=13 placed=0 floor=Landing 2
+31.004 move (83.67, 5.20)
+31.406 key Space
+33.271 move (80.83, 5.20)
+33.533 visible 3 (79.64, 7.23) 0/4 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=air
+34.904 jump (77.73, 6.75) 0/4 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Landing 3
+34.928 mark Board4 Ch2_S3_TombCorridor pos=(77.73, 6.75) pause=False
+36.171 move (74.83, 6.75)
+36.592 visible -1 (72.74, 9.02) 0/4 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=air
+37.803 jump (71.74, 8.30) 0/4 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Landing 4
+38.992 move (69.17, 8.30)
+38.992 upper 0/4 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Landing 4
+38.993 key E
+39.651 key LeftArrow
+39.910 key E
+40.168 key E
+40.427 key E
+42.137 camera at gallery (71.70, 11.13, -10.00) ortho=5.4
+42.163 mark DoorOpen Ch2_S3_TombCorridor pos=(69.17, 8.30) pause=False
+42.687 BeyondDoor 1 velocity=(0.00, 0.00)
+43.989 camera at hold (71.70, 11.13, -10.00) ortho=5.4
+43.989 held E after crossing, events=1 0/4 pin=True flower=True wall=True lit=True stones=132 placed=3 floor=Landing 4
+44.011 mark Beyond Ch2_S3_TombCorridor pos=(66.15, 8.30) pause=True
+44.524 held E + D pos=(66.15, 8.30) v=(0.00, 0.00) pause=True hud=False visible=0 fill=False
+45.035 held E + Space pos=(66.15, 8.30) v=(0.00, 0.00) pause=True hud=False visible=0 fill=False
+45.550 held E + G pos=(66.15, 8.30) v=(0.00, 0.00) pause=True hud=False visible=0 fill=False
+46.063 held E + Q pos=(66.15, 8.30) v=(0.00, 0.00) pause=True hud=False visible=0 fill=False
+46.577 held E + Escape pos=(66.15, 8.30) v=(0.00, 0.00) pause=True hud=False visible=0 fill=False
+47.028 key A
+47.286 fresh conflict A pos=(66.15, 8.30) scene=Ch2_S3_TombCorridor paused=True
+47.286 key Space
+47.543 fresh conflict Space pos=(66.15, 8.30) scene=Ch2_S3_TombCorridor paused=True
+47.544 key G
+47.801 fresh conflict G pos=(66.15, 8.30) scene=Ch2_S3_TombCorridor paused=True
+47.801 key Q
+48.058 fresh conflict Q pos=(66.15, 8.30) scene=Ch2_S3_TombCorridor paused=True
+48.059 key Escape
+48.315 fresh conflict Escape pos=(66.15, 8.30) scene=Ch2_S3_TombCorridor paused=True
+48.316 key E
+49.476 menu events=1 timescale=1 listeners=1 eventSystems=1
+49.476 key DownArrow
+49.733 menu focus Settings
+49.733 key UpArrow
+50.014 mark Menu MainMenu pos=- pause=False
+50.015 key Enter
+52.948 key Escape
+59.748 fresh core visible=8 S2 fill=False paused=False
+59.774 mark Restart Ch1_S1_Village pos=(3.50, 0.00) pause=False
+60.275 FINISHED

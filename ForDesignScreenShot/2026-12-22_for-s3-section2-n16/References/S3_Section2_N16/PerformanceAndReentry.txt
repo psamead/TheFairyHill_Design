@@ -1,0 +1,23 @@
+0.000 start 1920x1080 Ch2_S3_TombCorridor
+0.008 key Escape
+0.264 positioned at first exit with forest and hairpin prerequisites
+1.115 pipeline UniversalRP renderer=Renderer2D rig materials=Universal Render Pipeline/2D/Sprite-Lit-Default@Default
+1.116 entry fires=0 guides=13 bank=0.892,0.815,0.888,0.895
+1.160 mark Uncollected Ch2_S3_TombCorridor pos=(65.55, -0.65) pause=False
+2.161 move (68.91, -0.48)
+2.161 key Space
+8.227 move (94.63, 0.59)
+10.988 move (83.46, 0.01)
+10.989 layer IDs=0 core point light active=Niamh_Light=False
+13.193 added=False n=734 medianMs=2.3009 p95Ms=2.469898
+15.395 added=True n=737 medianMs=2.298101 p95Ms=2.4161
+17.597 added=True n=738 medianMs=2.285105 p95Ms=2.413598
+19.801 added=False n=739 medianMs=2.285601 p95Ms=2.467099
+19.849 mark BeforeFill Ch2_S3_TombCorridor pos=(83.46, 0.01) pause=False
+19.898 mark AfterFill Ch2_S3_TombCorridor pos=(83.46, 0.01) pause=False
+19.899 reload corridor with fires=4
+22.636 key Escape
+29.670 move (94.63, 0.59)
+29.672 reentry fires=4 before=4 radii=4.6,4.6,4.6,4.6 enabled triggers=0
+29.734 mark Reentry Ch2_S3_TombCorridor pos=(94.63, 0.59) pause=False
+30.236 FINISHED

@@ -1,5 +1,11 @@
 # 石廊故事、机制与镜头确认记录
 
+<!-- N14-current -->
+**2026-12-21　第二节 N14 已回传，待本人试玩**　妮芙拾起地上的花，想起奥伊芯戴着花冠的模样。她怀疑这花与朋友有关，尚未认出花的身份。主动触墙才看见先祖的掌间十字，随后问她们是谁。可以先绕行，开门前须补齐落花、一次触墙记忆与三枚石字。旧版仅供比较。
+
+[现行设计](S3_SECTION2_N14_2026-12-21.md) · [实机回看](../ForDesignScreenShot/2026-12-21_for-s3-section2-n14/review.html) · [全程预览](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/wall_u2_r04.html) · [直达触墙](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/wall_u2_r04_n14.html) · [直达石字](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/wall_u2_r04_pickup_n14.html)
+<!-- /N14-current -->
+
 **2026-12-16　封门后先见十字，再见路**　保留封门 U1 与第二轮 U4，加入无字近景和黑场中的妮芙。U4 远处留下可走的石面。返场后才依次点亮五处里火，玩家无需摸黑迈步。银簪回忆依次是实物、画花、戴簪。[制作记录](../TechnicalArt/S3_CORRIDOR_DESIGN_R03_R05_2026-12-16.md) · [R05 录像导读](../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/README.md) · [原报](../ForDesignScreenShot/2026-12-16_for-s3-corridor-playtest-r05/S3_Corridor_Playtest_R05.md)
 
 > 2026-12-14 道具更新　石廊采用[银色红花发簪 v3](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_hairpin_r05/README.md)。下文木簪为旧方案。两人一起画花、短了一瓣和进入里世界才发出暖光的情节保留。

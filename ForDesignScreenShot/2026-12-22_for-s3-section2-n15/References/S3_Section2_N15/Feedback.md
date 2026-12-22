@@ -1,0 +1,11 @@
+# N15 playtest feedback · 22 December 2026
+
+Review [the full run](Corridor_N15.mp4) at normal speed. The timestamps refer to this recording. The 720p checks start from separate local setups.
+
+- At 30.7–32.0 check the flower cutout and crown against the remembered meadow. At 40.2–45.5 watch the transition from white to the cross and count the quiet beat after the light clears. The memory can be revisited.
+- Compare [left](720p/Branch_Left.png), [center](Pose.jpg) and [right](720p/Right_Right.png). Stand still before E. The reference is the cross at local x 32.838, not the end of the floor. Check the shoulder turn, feet, chest light and readability through the center pose. The strand is a local animated line, with separate flare and ring sprites. Judge its thickness and timing alongside [J1](J1.jpg) and [J2](J2.jpg).
+- At 60–63 the overview is information only. Allow the camera to settle, then press Q. On the way back, release the run key just before landing to avoid carrying speed into the next jump. A drop keeps the inscription pieces. The held direction cannot dismiss the pickup, so use a fresh tap after reading it. Please judge the jump spacing and the bottom line at 720p.
+- Compare [closed](Closed.jpg), [mid-slide](Half.jpg) and [open](Open.jpg) at 84–90. The upper camera gains 1.9 world units of left clearance near the gate. The outer edge repeats a mirrored strip of the existing upper art. Check the reveal, vine overlap, edge treatment and the balance of creak and latch against music. The gate uses the same audio clips as the village with its own local selection history.
+- After crossing, E returns to the gallery. A future epilogue should subscribe to SectionTwo.BeyondDoor while this area is active. GameState owns the once-per-run flag, so a second crossing can display the destination again without restarting the epilogue.
+
+The camera hitch was reproducible despite steady movement. At 5.6 units/s, sampling the physics position every 20 ms moves the camera 11.2 pixels at once in a 1080p view. The sprite was interpolating in between. Reading the rendered x in LateUpdate kept the player centered and left collision decisions on the physics clock. For future regression checks, log both positions in the same rendered frame and compare both directions without a recorder. See [measurements](Camera.csv).

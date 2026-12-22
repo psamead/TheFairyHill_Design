@@ -1,0 +1,72 @@
+[
+  {
+    "source": "exec-28ae7ec9-0c23-4013-a2d6-2e95f1c10f0d.png",
+    "file": "MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R08/Studies/J1_blocking.png",
+    "references": [
+      "MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R08/J1_r07_grid_capture.png",
+      "MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R07/J1_r06_grid_capture.png"
+    ],
+    "prompt": "Make ONE single edge-to-edge 16:9 landscape 2D game cutscene, a new composite illustration from two reference grids. NO grid, screenshot, labels, text, borders or UI. \nUse the FIRST image (especially top right and bottom right panels) as absolute character model AND illustration style. Keep that exact tiny chibi Niamh: huge round soft face, high forehead, tiny dot nose and little mouth, very narrow child shoulders, fluffy curled honey-blonde bangs and long thick cascading golden curls with upturned tips, fine gold Celtic circlet, green short cloak with fine gold knot embroidery over cream puff sleeve. Big pale grey-white softly shaded silvery eyes, one tiny white glint, NO yellow light in her eyes. Delicate warm brown line variation, soft cel shapes. \nBorrow the SECOND sheet's lower right panel ONLY for staging and direction: turn her whole body, shoulders AND face to the RIGHT, in a strong 3/4 side view with her little nose projecting right and gaze meeting the stone's cross, never staring at camera. Preserve her childlike first-sheet proportions, avoid the second sheet's grown-up face. Medium closeup from waist, top of hair in frame, Niamh on LEFT 45%, standing before a large upright mossy weathered slate block on RIGHT third. Top of block and engraved face visible, the stone angled towards her. A single simple incised Latin cross with long lower arm inside a thin circle on stone. Niamh's small hand holds up one tiny dark iron cross pendant right at her upper chest. Across a clean dark gap ONE delicate luminous hairline of gold goes from that little cross at chest to the exact intersection of the carved cross, which is beginning to answer with a warm pinpoint and amber-lit grooves. Very restrained golden reflected edge light. The girl's quiet wonder and the connection between both crosses are the heart of the shot. Cool dark petrol-green rough cavern in broad flat ink-washed rock planes. Enchanting hand-inked Irish storybook animation still, faithful to reference. No platform, extra people, other symbols, trails or rays from eyes, no words. Widescreen 16:9.",
+    "sha256": "93e97b3eefafe2b2d6ab4af29e36cd7a999fa826e82d00ef51bd399433cbb148"
+  },
+  {
+    "source": "exec-9b9360d8-94e8-474e-afec-14a0854851b1.png",
+    "file": "MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R08/Studies/J2_blocking.png",
+    "references": [
+      "MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R08/J2_owner_selection.png",
+      "MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R07/J2_r06_grid_capture.png",
+      "MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R08/J1_r07_grid_capture.png"
+    ],
+    "prompt": "Create ONE unified 16:9 widescreen full bleed cutscene illustration. First image is the director's red markup of which fragments to combine from the second image. Second image is the same four-panel concept sheet, clean. Reconstruct the circled pieces in ONE scene, no visible seams. No collage or grid, text, red marks, UI, buttons or borders. Match the scratchy tapering dark ink outlines, broad graphic moody petrol-blue gouache shadows, and translucent warm honey light of sheet 2 very closely.\nBase composition on BOTTOM RIGHT quadrant: panoramic view looking slightly UP across a wide ancient dark teal passage tomb with an undulating arc of warm translucent amber light behind a row of floating stone platforms receding to the left. Show EXACTLY FOUR separated thin irregular dark flat rocky platforms, each has a narrow hand-drawn gold rim and a few dangling vine roots. The nearest and largest is high near upper right, then three progressively smaller at mid-right, mid-left, and far-left. Leave air and negative space between them. Keep the beautiful rising sweep and depth of lower right. Allow the dark rock wall to show clearly through this arched pulse of light behind the stones, with a few subtle thin curved gold contours. It's airborne illumination, not water or a ground path.\nUse the BOTTOM LEFT panel's upright round-shouldered stone with moss and a single luminous four-pointed elongated gold star centered EXACTLY on the carved cross intersection on its face. This is the ONLY star, glowing from inside the stone itself in the lower right of picture at about x=85%, y=76%, safely BELOW the nearest floating platform. A slender lower groove continues down the stone. \nTake the small back-turned girl in the TOP RIGHT quadrant and place her on the ground just LEFT of the standing stone, x=65%, looking away from us up at the revealed path. See third reference ONLY for her honey blonde curls and dark green hooded cape; little chibi girl, rounded head, seen from behind. Small foreground silhouette, warm rim lighting, lower body can exit frame. Dark shadow ground. Faint ancient rock wall paintings in shadow. Match the subtle loose concept brushwork of reference 2; painterly and sparse. No photorealism, no second star, no more people, no glyphs elsewhere, no bright solid river.",
+    "sha256": "9226856922fe4fd84c97f494767c1015be6a26a08fdbd3e3f8b13513872210b9"
+  },
+  {
+    "source": "exec-2c731a94-8d82-4e3f-8ffd-7e3bb67da928.png",
+    "file": "MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R08/Studies/J1_thread.png",
+    "references": [
+      "MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R08/Studies/J1_blocking.png"
+    ],
+    "prompt": "Precisely retouch just the very thin golden beam and the small pendant of this existing widescreen painting. Keep this exact image, same character, same gray eyes, angle, hand, iron pendant, face, proportions, stone, framing, style. Move the left endpoint of the light thread down by about 35 pixels so it originates directly at the crossing point of the BLACK IRON CROSS held in her fingers (38.3 percent across, 60.5 percent down), a tiny four point gold pinprick ON the black iron cross intersection just above her thumb. Connect that pinprick with ONE thin straight golden filament to the existing light at the stone's cross intersection, unchanged. The round cloak button and cord ABOVE the tiny cross must remain unlit. No second line. Otherwise retain the entire illustration exactly, 16:9.",
+    "sha256": "c786db77f921019339daa35db52dad6960d60dcfde2d4586c91773232bf48847"
+  },
+  {
+    "source": "exec-8f2d244b-e8be-4ed4-8850-bbae7670cae3.png",
+    "file": "MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R08/Studies/J2_amber.png",
+    "references": [
+      "MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R08/Studies/J2_blocking.png",
+      "MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R08/Studies/J1_blocking.png"
+    ],
+    "prompt": "Edit the FIRST image, keeping the same widescreen picture, loose ink and gouache treatment, palette, exact composition, the girl's little back view and the beautiful direction of the amber arc. Two very local continuity fixes for this game shot:\n1. Erase just the smallest leftmost floating stone at x=6%, y=59% together with its dangling threads, revealing the uninterrupted light behind it. Keep all other FOUR existing floating stones in place. Exactly four stones total.\n2. On the mossy stone at lower right, the golden four-pointed star has a second dark horizontal bar just underneath it. Erase the extra bar. Draw a thin simple engraved circular outline on the stone around the golden star, as in the SECOND reference's stone. The engraved cross has ONE horizontal stroke, exactly behind the star rays, same center. Keep the single four-pointed star. No other changes, especially NO new girl or objects, no text, no borders, no extra stones. 16:9 landscape.",
+    "sha256": "62f7627a26ddf5158750b7dd28f94699a3fa5da7e8dcc66ba5b94629a2f51049"
+  },
+  {
+    "source": "exec-10650461-f235-47c0-84b1-85b365baafa3.png",
+    "file": "MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R08/Studies/J2_ring.png",
+    "references": [
+      "MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R08/Studies/J2_amber.png"
+    ],
+    "prompt": "Precise local lighting edit of this existing 16:9 game shot. Preserve the exact shot, positions, scales, perspective, silhouettes and all four gold-edged floating rocks, mossy cross stone, aligned star, little blonde girl seen from behind, and cave wall painting. Keep everything outside the broad amber light ribbon exactly intact. Replace ONLY the thick opaque amber ribbon behind the platforms with the dark petrol teal ink-brushed rock wall continuing through it. Show the cavern through all the gaps. Keep the same curving rising gesture of the pathway by tracing just two extremely delicate broken hairline glints of light and a few floating gold flecks close to the stones along that curve with lots of empty dark space. The lighting event is a single instantaneous magical pulse: a single large, faint, circular expanding fine gold outline centered very precisely on the existing bright four point star at bottom right, only the upper left arc visible as most of it exits the image. No opaque fill or broad band, no bright river. The star on the standing stone is the brightest point. Dark, restrained hand inked storybook art, no new objects, no lettering, full bleed.",
+    "sha256": "5241ad21a731b5583f3d95a36f31ff8d7cfd055ab4d46ea6e28769b417666d86"
+  },
+  {
+    "source": "exec-a9d73079-ef45-4f3a-9ef5-0b4e35110f29.png",
+    "file": "TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R08/J1_charge_v1.png",
+    "references": [
+      "MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R08/Studies/J1_thread.png",
+      "MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R08/OP01_owner_ink_ref.png"
+    ],
+    "prompt": "Re-ink the FIRST reference image in the exact drawing language of the little blonde girl in the SECOND reference's storybook artwork. Fully redraw the brushwork, preserve the first image's 16:9 composition and positions precisely. The second reference supplies hand and line style ONLY, ignore its screenshot UI, text, other girl and outdoor scenery. The result must feel painted by the same illustrator as the second artwork, same girl. Use the second reference's tapered pressure-sensitive dry fine dark sepia contours with confident thicker accents at corners, wisps of thin secondary scratchy pencil along hair tips, crisp silhouetted swept honey blonde locks, finely engraved metallic leafy circlet set into the bangs, exquisitely delicate linework on green cloak, refined thin gold braid embroidery (small Celtic interlaces and leaves), tiny hatched freckles on cheek, dark fine expressive upper lashes and luminous grey-white pearl irises with tiny white pin glints and defined grey iris edges as in the second reference. Use precise hand-shaped flat shadow blocks, sharply cut little warm rim highlights, and broad angular gouache chisel strokes in stone and background. Avoid silky plastic gradients and thick uniform outlines. Keep this sweet small chibi girl's large rounded head in right-facing 3/4 profile at LEFT, awake and intent on the carved stone, identical hand holding the small black iron cross against chest. Maintain the first picture's cool dark teal cave. One straight slender filament of golden light directly from the black pendant cross intersection IN HER HAND at 38.5% across and 61% down to the incised cross intersection on the mossy slab at right. No light at collar, no glow in eyes. Preserve perfectly legible engraved cross inside thin circle. Exactly one girl, no other characters or flower crown. Clean full-bleed scene, no caption, no UI. Landscape.",
+    "sha256": "50976e8e8a1e6111304ce7c69c484efd4c51e80c4b07af8340685a792fafc5cb"
+  },
+  {
+    "source": "exec-67e3ed8a-b31f-45a3-831a-5632c5e8b886.png",
+    "file": "TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R08/J2_pulse_v1.png",
+    "references": [
+      "MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R08/Studies/J2_ring.png",
+      "MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R08/Studies/J2_amber.png",
+      "MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R08/OP01_owner_ink_ref.png"
+    ],
+    "prompt": "Merge the first TWO identical-composition shots into ONE 16:9 widescreen cutscene. Start with the FIRST shot's four separate floating slabs, the faint thin expanding circular gold arc centered on the star, and dark petrol-teal tomb walls. Add the SECOND shot's soft sweeping arched amber glow behind the stone steps at only about 25% strength. The fine circular arc must remain distinct crossing the arc of light. Gently illuminate the slate wall with a transparent thin veil of warm gold light, keep the rock brush strokes visible through it. A few fine golden filaments echo the rising curve of the original second shot. No solid filled river. The brightest light comes from the single four-point star on the stone. Keep the framing, layouts, four and ONLY FOUR floating stone slabs descending to the left, gold rims, trailing roots, mossy engraved stone and tiny back view of the child in green cloak exactly as in the first picture. Do not move that star off the carved cross. Echo the delicate tapered ink strokes of the story illustration shown in the THIRD image, especially the sharp warm outline on the child's flowing blonde hair, fine tapering brown drawn lines on hair ends, and a fine golden embroidered edge on the green cloak. The third is ONLY a brushwork reference, DO NOT copy sunset, text or UI from it. Loose gestural ink on stone edges, deep cool shadows, angular opaque brush facets and thin broken dry nib scratches. Single scene with only one small back-turned girl. No letters, numbers, frames, interface, montage or logos.",
+    "sha256": "a78417a0debc5e32158d7c0141b69e97daec70043127114855eba5f25d3326ba"
+  }
+]

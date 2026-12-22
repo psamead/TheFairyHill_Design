@@ -1,10 +1,95 @@
 # 妖精丘陵：新对话接续入口
 
-**2026-12-19　R10 已投递工作站，待接单。** [首次拾取、获得卡与遗物背包](CommandForAgentToInitialRun/2026-12-19_S3_Corridor_Playtest_R10_Unity.md) · [认可预览](ForDesignScreenShot/2026-12-19_for-s3-corridor-r09-feedback/fire_v2.html) · [输入清单](TechnicalArt/unity_drop/2026-12-19_S3_Corridor_Playtest_R10/transfer_manifest.json)。
+<!-- N17-review -->
+## 2026-12-22　阶段记录 · 截至 N17 回传
 
-工作站本机 Docs/References/S3_Corridor_R10_Input/ 对应设计端 [TechnicalArt/unity_drop/2026-12-19_S3_Corridor_Playtest_R10/](TechnicalArt/unity_drop/2026-12-19_S3_Corridor_Playtest_R10/README.md)。原工程实施、实机测试、录像及回传由工作站负责。
+设计端 16 已将 [N15 至 N17 归档](StoryDesign/N17_REVIEW_2026-12-22.md)。工作站 06 的 N15、N16、N17 均有交付清单。各仓分开看。[N15 已发布](ForDesignScreenShot/2026-12-22_for-s3-section2-n15/02_Publish.md)，N16、N17 未提交或推送，不清理工作站现场。本次设计仓发布范围截至 N17。负责人已认可银灰瞳实机效果。
 
-## 当前任务 · 2026-12-19 · 15 → 16 · 森林铁十字与石廊里火试玩反馈
+1. [N16 报告](ForDesignScreenShot/2026-12-22_for-s3-section2-n16/S3_Section2_N16.md) 取代 N15 穿门后回廊。Ch2_S3_TombCorridor 过门即锁操作、藏人、保留上层机位取模糊底，E 松开再按回 MainMenu。看九灯补光和实跳时的落脚点。
+2. [R12 设计](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R12/Eyes/index.html) 已获同意。[N17 实测](ForDesignScreenShot/2026-12-22_for-niamh-silver-eyes-n17/References/Niamh_SilverEyes_N17/Feedback.md) 对应五图六处和三页回看。先对照追跑、压暗的章卡和铁十字，再看银簪两页。保留 v2 路径和 GUID，内容为 v3。负责人认可 N17 银灰瞳实机效果。照明、操作和听感另记。[技术复核](TechnicalArt/N17_UNITY_REVIEW_2026-12-22.md) · [美术经验](MJ_ref/Slideshow/2026-12-22_SilverEyes_N17/README.md)。
+<!-- /N17-review -->
+
+## 派出时的任务记录　2026-12-22　设计端 16 → 17 · 石门之后的名字抉择与五段尾声
+
+《妖精丘陵》设计端 GameDev_SP_YiChun_Design。负责人要求在工作站派单后独立制作一次互动选择的尾声。先用一句话复述任务边界，再按[五段计划第 5、6 项](DEMO_IMPLEMENTATION_PLAN.md)、[交接](handoff.md)及[幻灯片规范](TechnicalArt/SLIDESHOW_PRODUCTION_RULES.md)制作可从石门后开始的 HTML 试读，分别走通两个结局。无需等 Unity 回报。
+
+1. 妮芙穿过左门。藤蔓同景换视野显出窄道，用两幅交代通过。贵族伸手相迎，看见铁十字缩手，呼应荆棘怕铁。交易承诺的是奥伊芯的下落。只在这里停下，松开推进键后亲选 Give my name 或 Refuse。翻页和 Esc 不替选。
+2. 单次六个画面状态。交名得指引、名字消失，拒绝则保名独寻。结尾是观众独见的巨石间红花，然后回菜单。共用底图，先试读英文与节奏。暂缓可走 S4、实时切视野和后续完整剧情。
+3. 石廊 [R10 试玩](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/wall_u2_r10.html) · [关键画面](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R10/index.html)。设计认可。保留灰白眼妮芙、绿发带传光、背影显路、花海 v2 花环心扣，停 MJ。Unity N14 [已回传](ForDesignScreenShot/2026-12-21_for-s3-section2-n14/01_Delivery.md)。工作站 [N15 唯一任务单](CommandForAgentToInitialRun/2026-12-22_S3_Section2_N15_Unity.md) 与 [输入](TechnicalArt/unity_drop/2026-12-22_S3_Section2_N15/README.md) 已登记，按[回执](ForDesignScreenShot/2026-12-22_for-s3-section2-n15/README.md)确认接单、实测和发布。工作站于 04:10 [核对接单](ForDesignScreenShot/2026-12-22_for-s3-section2-n15/00_Received.md)，勿重派。[N15 已交付并发布](ForDesignScreenShot/2026-12-22_for-s3-section2-n15/02_Publish.md)，负责人试玩后提出三项返修。[N16 已登记](CommandForAgentToInitialRun/2026-12-22_S3_Section2_N16_Unity.md) · [合成预览](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R11/FairyHills_N16_preview.mp4) · [新回传区](ForDesignScreenShot/2026-12-22_for-s3-section2-n16/README.md)。
+4. 16 已整理[设计与人读版](StoryDesign/S3_SECTION2_N15_2026-12-22.md)、[开发复核](TechnicalArt/S3_SECTION2_PRODUCTION_N15_2026-12-22.md)和[原词经验](MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R10/README.md)。
+
+## 2026-12-22　R09 花落石廊 · HTML 试玩
+
+[分段预览](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R09/index.html) · [从头走](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/wall_u2_r09.html) · [石刻演出](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/wall_u2_r09.html#live)。负责人保留 R08 绿发带传光、显路背影。花海默认 R05 Meadow_v2，MJ U3 可对照。石门 U2 向左滑到柱外。停止 MJ 试画。仅 HTML，Unity 仍为 N14。
+
+<!-- S3-R06 -->
+## 历史任务　2026-12-22　石廊 R06 · 石刻的回应
+
+[试玩与复核](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R06/index.html) · [时间与交接](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R06/README.md) · [MJ 两镜](MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R06/index.html)。负责人肯定两张示意图，新增场内 E 互动。石刻回应后发出星光、脉冲，显形后保持金色。门扇停在左柱外。R06 为 HTML 试排，已收四组回图，[R08 双镜合成与原件归档](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R08/index.html)已选版，Unity 仍以 N14 为实机依据。门后收尾范围不变。
+<!-- /S3-R06 -->
+
+<!-- Epilogue-R01 -->
+## 前次记录　2026-12-21　石廊 R05 设计稿待回看，尾声按收尾计划保留
+
+[Demo 计划](DEMO_IMPLEMENTATION_PLAN.md)将可玩终点收在 S3 第二节。门后五段依次是切换视野、守门线索、名字二选一、结局、预告。画面与选择方式为建议。已收 N14 试玩反馈，尾声未制作或派单。下面是现有工程交付依据。
+<!-- /Epilogue-R01 -->
+
+
+<!-- S3-R05-review -->
+**2026-12-21　花落石廊 R05 · 设计稿待回看**　负责人已反馈 Unity N14。本轮以[互动试玩](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/wall_u2_r05.html)、[画面复核](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R05/index.html)和[技术记录](TechnicalArt/S3_SectionTwo_R05/README.md)为准。妮芙灰白眼，奥伊芯腰前为一枚心形扣。N14 为上一版实机，壁画段卡顿仍需实测。未更新工作站或派发任务。
+<!-- /S3-R05-review -->
+
+<!-- N14-current -->
+**2026-12-21　石廊第二节《花落石廊》N14**　第一节 R11 与第二节 HTML 已确认。工作站已交付原工程 Play Mode，已收到负责人试玩反馈，见 R05。续接先读玩法依据和原报告，再查 720p 分支。实机试跑留意持续跑冲过落点、上下层接缝和遮挡、字幕与光心、门槽和声音。反馈已归入本轮修订。
+
+[分段回看实机](ForDesignScreenShot/2026-12-21_for-s3-section2-n14/review.html) · [设计与试玩](StoryDesign/石廊第二节_花落石廊_设计与试玩_N14_2026-12-21.pdf) · [开发与反馈](TechnicalArt/石廊第二节_从手势到光环_开发与反馈_N14_2026-12-21.pdf) · [玩法依据](StoryDesign/S3_SECTION2_N14_2026-12-21.md) · [工程与测试](TechnicalArt/S3_SECTION2_PRODUCTION_N14_2026-12-21.md) · [提示词复盘](MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R04/N14_prompt_review.md)
+
+[全程预览](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/wall_u2_r04.html) · [直达触墙](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/wall_u2_r04_n14.html) · [直达石字](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/wall_u2_r04_pickup_n14.html) · [32 张反馈](ForDesignScreenShot/2026-12-21_for-s3-section2-r03-feedback/README.md) · [回传与待验项](ForDesignScreenShot/2026-12-21_for-s3-section2-n14/README.md)
+
+[已执行单](CommandForAgentToInitialRun/2026-12-21_S3_Section2_N14_Unity.md) · [派发快照](TechnicalArt/unity_drop/2026-12-21_S3_Section2_N14/README.md) · [收单](ForDesignScreenShot/2026-12-21_for-s3-section2-n14/00_Received.md) · [交付校验](ForDesignScreenShot/2026-12-21_for-s3-section2-n14/01_Delivery.md) · [原报告](ForDesignScreenShot/2026-12-21_for-s3-section2-n14/S3_Section2_N14.md)。无本轮提交、推送或 LFS 授权。
+
+## 过往记录（按各版当时状态留档）
+<!-- /N14-current -->
+
+**2026-12-21　石廊第二节 R04**　[试走](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/wall_u2_r04.html) · [先祖居中 N13](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/wall_u2_r04_n13.html) · [制作与验证](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/README.md) · [眼色](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/Eyes/index.html) · [蓝本 PDF](StoryDesign/石廊第二节_随光而现_R04_2026-12-21.pdf) · [Word](StoryDesign/石廊第二节_随光而现_R04_2026-12-21.docx)。先祖用 ImageGen 原线稿与 PhotoCraft N12 底图，N13 将十字与上下字幕置于中轴，沿用 01b 闪光，蓝本保留 N08 黑白阶段。MJ U1 和 U4 分别搭 U2 的合成留作对照。妮芙 v3 浅灰褐瞳。HTML 已试走，Unity 待共同确认。
+
+**2026-12-21　石廊第二节 R03 试排，待看**　[交互](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/wall_u2_r03.html) · [设计图解](StoryDesign/石廊第二节_落花与石光_R03_2026-12-20.pdf) · [操作与实测](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R03/README.md) · [MJ 五组](MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R03/index.html)。落花引出花环回忆。玩家可选择触墙，石刻双手靠近后用第一节十字光效进入先祖片段，撤下扭头。图腾先 E 检查再 Q 照明，此后才显出浮石与三块石字。原 10.9 u 的石字移至回程，现为地面一块、空中两块。复用素材试排，未提交 MJ，未接 Unity。下方为此前记录。
+
+**2026-12-20　R02 路线获认可，浮石与背包 v1 待看。** [交互预览](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/wall_u2_hi.html) · [分层与测试](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/HI_v1/README.md) · [原图登记](MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/README.md)。已收 17 张放大图及路线 PDN。E U3 取双人三旋纹，F U3 与 U2 拼中景，H 四块浮石搭配 I 横竖藤。按 E 收石牌，G 查看 Ogham Stones，门前翻页嵌入后扣除可用数。仅 HTML，未接 Unity。
+
+**2026-12-20　第二节 R02 路线已获认可，以下为合成前记录。** [交互版](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/wall_u2.html) · [材料与测试](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/U2_v1/README.md) · [回图及下一组词](MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/README.md)。A U2 已修，D1、D2 已回，E 首轮过写实，F 留作中景，当时 H 与竖藤尚未收齐，见上方更新。下层向右，上层浮石向左，翻页嵌三块石牌。仅浏览器走通，未接 Unity。 晚间休息时可考虑推送，等负责人明确时间、仓库和范围，不自动推送。下方为先前记录。
+
+**2026-12-20　第二节人物试稿**　[两代人物与炭画](StoryDesign/石廊第二节_两代人物与炭画_选型补页_R01_2026-12-20.pdf) · [D1](MJ_ref\Scenes\S3_TombCorridor_v1\Section2_R01/D1_mediator_r02_discord.txt) · [D2](MJ_ref\Scenes\S3_TombCorridor_v1\Section2_R01/D2_friend_r02_discord.txt)。旧 D 发型写反，改用原作者设定分人试画。已收两组四格，尚未选定、接入或派单。
+
+## 历史任务 · 2026-12-20 · 16 · 第二节环境试排 R01
+
+**2026-12-20　负责人确认 R11 五项无问题。当前为第二节《墙还记得》R01，设计试排待看，已收到 [A 四格](MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/A_wall_r01_grid_capture.png)，已收 [U1、U2 放大原图](MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/README.md)，待试排。** [三页蓝本](StoryDesign/石廊第二节_墙还记得_环境蓝本_R01_2026-12-20.pdf) · [Word](StoryDesign/石廊第二节_墙还记得_环境蓝本_R01_2026-12-20.docx) · [交互试排](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/index.html) · [第一组墙面提示词](MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/A_wall_discord.txt) · [剧情与尺寸](StoryDesign/S3_SECTION2_R01_2026-12-20.md)。
+
+第一组 A 先看中段是否抬高、空石面能否拆出、水平可走线和青灰笔触。只有 A 无可用主石时才考虑 B，C 炭画备用，旧 D 停用。已核 --sref 图片地址可读。没有代投 MJ，勿把准备稿登记为 Bot 实参。按[回图记录](MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/README.md)先看整格再选放大。游戏墙、炭画和古代身影都是试排，未接入第二节，未派新工作站单。
+
+第二节单独试排 38.4 u。小花、炭画和主动触墙分别验证。妮芙的形象保持清楚，奥伊芯自己的轮廓略变，石灵只分享当地的往事。可以路过、折返，首触后回看不重复发。碎片结算为试排方案。两天 Demo 先保证主路。浮石、欧甘谜题继续待补。
+
+蓝本可随负责人新想法修订。Word / PDF 留存阶段方案，HTML 共同试走，实际接入与最终复核以 Unity 为准。
+
+## 第一节收口 · 2026-12-20 · R11
+
+**2026-12-20　负责人确认 R11 五项无问题。** [设计与开发记录](TechnicalArt/S3_CORRIDOR_DESIGN_R11_2026-12-20.md) · [回传导读](ForDesignScreenShot/2026-12-20_for-s3-corridor-playtest-r11/README.md) · [原速录像](ForDesignScreenShot/2026-12-20_for-s3-corridor-playtest-r11/References/S3_Corridor_Playtest_R11/Corridor_R11.mp4)。R10 试玩反馈已收齐。旧单不重发。
+
+[设计图解 PDF](TechnicalArt/石廊字幕与银簪_设计图解_R11_2026-12-20.pdf) · [Word](TechnicalArt/石廊字幕与银簪_设计图解_R11_2026-12-20.docx) · [开发过程 PDF](TechnicalArt/石廊字幕与银簪_开发过程_R11_2026-12-20.pdf) · [Word](TechnicalArt/石廊字幕与银簪_开发过程_R11_2026-12-20.docx) · [标注和原图](ForDesignScreenShot/2026-12-20_for-s3-corridor-r10-feedback/README.md) · [接单](ForDesignScreenShot/2026-12-20_for-s3-corridor-playtest-r11/00_Received.md) · [交付](ForDesignScreenShot/2026-12-20_for-s3-corridor-playtest-r11/01_Delivery.md)。
+
+工作站已执行[唯一单](CommandForAgentToInitialRun/2026-12-20_S3_Corridor_Playtest_R11_Unity.md)，原工程 main 5b38480 另有本地 R10 和 R11，勿覆盖。设计端核过 68 项交付和内层 66 项，音视频完整解码。主片 21–29 秒看分句与石壁，42–46 秒看地面 R06 和 HM01，47–52 秒看两句独白，57–75 秒看选择、回放和恢复。原工程预置 S2 进度、模拟输入，720p 另测跳过。0 错误和 7 警告。负责人已看过并认可五项。工作站实测仍按模拟输入记录，未发布。共享笔记 TheFairyHill2D/S3 Corridor Captions and Memory Selection 2026-12-20。
+
+[横版制作流程](TechnicalArt/LEVEL_DESIGN_WORKFLOW.md) · [第一节确认前的对照页](ForDesignScreenShot/2026-12-20_for-s3-corridor-playtest-r11/review.html)。
+
+## 上一轮 · 2026-12-19 · 16 · R10 首次拾取与遗物背包
+
+**2026-12-19　R10 已回传，待负责人试玩。** 负责人已认可五项反馈的[预览](ForDesignScreenShot/2026-12-19_for-s3-corridor-r09-feedback/fire_v2.html)及里火获得卡 v2，并转发[唯一执行单](CommandForAgentToInitialRun/2026-12-19_S3_Corridor_Playtest_R10_Unity.md)。工作站 15:16:34 确认正文一致，main 5b38480，28 份输入、12 项基线通过。勿再发单。
+
+[设计图解](TechnicalArt/首次拾取与遗物背包_设计图解_R10_2026-12-19.pdf) · [开发过程](TechnicalArt/首次拾取与遗物背包_开发过程_R10_2026-12-19.pdf) · [制作与验收记录](TechnicalArt/S3_CORRIDOR_DESIGN_R10_2026-12-19.md) · [接单证据](ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r10/00_Received.md)。
+
+工作站已于 15:35:33 回传，[实测导读](ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r10/README.md) · [正式交付](ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r10/01_Delivery.md)。设计端已核验 73 项、内层 71 项、三段录像解码及关键帧。村口看 0–7 秒，森林 2–5 和 23 秒，石廊 31–42、45–50、55–71、82 秒。Unity 原 Editor 用模拟输入和临时点分段检查，非完整人工路线。0 错误、4 警告；石廊尾约 0.25 秒静音。等负责人反馈，不重发原单。里火只收集。工作站改动未提交，无推送授权，勿恢复旧上传。共享知识库 TheFairyHill2D/First Pickup and Relics 2026-12-19。
+
+## 历史交接 · 2026-12-19 · 15 → 16 · 森林铁十字与石廊里火试玩反馈
 
 《妖精丘陵》设计端。负责人已确认三项设计预览，已让工作站执行 R09，实测、工程 Git 与 LFS 回执均已收到。**下一步先读[回传导读](ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r09/README.md)，等负责人晚些时候给试玩意见。** 分批发图时先接收，等说「发完了」再合并，不抢先开工或派单。尚未确认最终画面、听感与实体键鼠手感。旧单勿重发。ForDesignScreenShot 根目录所有新截图（含 1–6.PNG 和后续补图）先留原位，等负责人说明，不属 R09 交付。
 

@@ -1,5 +1,11 @@
 # 拾簪回忆 · 短了一瓣
 
+<!-- N14-current -->
+**2026-12-21　角色眼色勘误**　妮芙按 v3 正面浅灰褐，奥伊芯咖啡色。旧稿绿色说明已撤回。第二节使用 OP01 花海修色版。OP03、FP01、HM02、HM03 为修色校样，未统一替换工程原件。
+
+[选图与原词](../../Scenes/S3_TombCorridor_v1/Section2_R01/R04/N14_prompt_review.md) · [眼色对照](../../../TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/Eyes/index.html) · [实机来源](../../../ForDesignScreenShot/2026-12-21_for-s3-section2-n14/References/S3_Section2_N14/Resources.csv)
+<!-- /N14-current -->
+
 **2026-12-18　R08 已回传，待负责人验收。**　画簪用手修等比 R05 v2，戴簪用 R05 v1。首播前有独立大花卡，回看只播放这两幅。　[制作记录与提示词](../../../TechnicalArt/S3_CORRIDOR_DESIGN_R08_2026-12-18.md)　[录像与实测](../../../ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/README.md)　[当前任务](../../../STORYBOARD_RESUME.md) 下方保留各阶段记录。
 
 **2026-12-18　HM02 画簪 R05 v2**　沿用手修单体，等比旋转约 72°，取消布面压窄，HM01、HM03 保持原样。[局部](../../../MJ_ref/Slideshow/S3_Hairpin_Memory_v1/S3_hairpin_painting_r05_detail_v2.png) · [全图](../../../MJ_ref/Slideshow/S3_Hairpin_Memory_v1/S3_hairpin_painting_r05_composite_v2.png) · [PSD](../../../MJ_ref/Slideshow/S3_Hairpin_Memory_v1/S3_hairpin_painting_r05_composite_v2.psd) · [PhotoCraft](../../../MJ_ref/Slideshow/S3_Hairpin_Memory_v1/S3_hairpin_painting_r05_composite_v2.pcraft)。原 R05 v1 留作对照。 [Word](../../../TechnicalArt/石廊拾取_R08_里火收集与翻转计数_2026-12-18.docx) · [PDF](../../../TechnicalArt/石廊拾取_R08_里火收集与翻转计数_2026-12-18.pdf)
@@ -34,7 +40,7 @@
 
 ### 合成和复核
 
-画花用 U1，保留手势，修笔尖、白布和草边，放入[银簪 v3](../../../TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_hairpin_r05/S3_Oisin_hairpin_r05_composite_v3.png)。戴上用 U3 的动作、表情关系和背景，移入 U2 的妮芙侧脸与刘海，接回 U3 的长发和披风，银簪藏杆。两镜均保留妮芙绿眼，奥伊芯虹膜调为咖啡色。使用局部遮罩、取样和补线制作透明素材，再由 PhotoCraft CLI 合成、保存和导出。未用先前四格重绘试稿作底。
+画花用 U1，保留手势，修笔尖、白布和草边，放入[银簪 v3](../../../TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_hairpin_r05/S3_Oisin_hairpin_r05_composite_v3.png)。戴上用 U3 的动作、表情关系和背景，移入 U2 的妮芙侧脸与刘海，接回 U3 的长发和披风，银簪藏杆。这版两镜当时保留妮芙绿眼（已另制浅灰褐校样），奥伊芯虹膜调为咖啡色。使用局部遮罩、取样和补线制作透明素材，再由 PhotoCraft CLI 合成、保存和导出。未用先前四格重绘试稿作底。
 
 两份母版均为 5824 × 3264，可编辑像素层分别为 5、7 层，最底层保留原画。重开两份 PSD，与对应 PhotoCraft 母版比对，画布、图层名、顺序、类型、范围和可见性一致。各自重新导出的 RGB 像素哈希相同。
 
@@ -73,6 +79,6 @@
 
 ## 2026-12-15 · 戴簪侧脸与眼色
 
-负责人确认奥伊芯的虹膜是咖啡色，妮芙仍是绿色。[U3 标注](S3_hairpin_wearing_r01_owner_U3_face.png) · [U2 侧脸参考](S3_hairpin_wearing_r01_owner_U2_to_U3.png) · [对照试稿](S3_hairpin_wearing_U3_U2_profile_coffee_trial_v1.png) · [本次生成词](S3_hairpin_wearing_profile_v1_imagegen.txt)
+负责人确认奥伊芯的虹膜是咖啡色，妮芙当时为绿色，后改按 v3 浅灰褐。[U3 标注](S3_hairpin_wearing_r01_owner_U3_face.png) · [U2 侧脸参考](S3_hairpin_wearing_r01_owner_U2_to_U3.png) · [对照试稿](S3_hairpin_wearing_U3_U2_profile_coffee_trial_v1.png) · [本次生成词](S3_hairpin_wearing_profile_v1_imagegen.txt)
 
 本图为内置图像生成工具基于戴簪四格截图的重绘，未直接移植 MJ 放大图。参考 U2 右上妮芙的脸颊、刘海和微笑，沿用 U3 左下的构图、笔势和视线。点击预览里的「查看 U3 原图」可与原格对照。发簪仍需按 v3 校准红花位置与银结，衣纹、画笔与远景有变化。此稿待审，未替换 Unity 素材。

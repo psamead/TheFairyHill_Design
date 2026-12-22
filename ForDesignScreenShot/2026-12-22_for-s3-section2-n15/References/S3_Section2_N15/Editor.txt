@@ -1,0 +1,21 @@
+Assets/Scenes/MainMenu.unity count=1 dirty=False play=False view=3
+29
+
+sampledUtc        : 12/21/2026 8:28:40 PM
+ageMs             : 148
+compilationFailed : False
+compiling         : False
+consoleErrors     : 1
+consoleWarnings   : 11
+consoleLogs       : 8
+seeded            : True
+
+
+Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus.
+Failed to handle /api/exec request: Main thread operation timed out after 5000ms
+Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus.
+Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus.
+Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus.
+Iron Cross revealed at (48.50, 0.53) (distance 2.93).
+Iron Cross revealed at (48.50, 0.53) (distance 2.93).
+Iron Cross revealed at (48.50, 0.53) (distance 2.93).

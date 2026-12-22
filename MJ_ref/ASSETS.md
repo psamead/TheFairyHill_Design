@@ -1,5 +1,45 @@
 # MJ_ref 图片资产清单（ASSETS）
 
+<!-- N17-review -->
+**2026-12-22　总表增补与变更记录**　[试色实发词、色样和曲线](../MJ_ref/Slideshow/2026-12-22_SilverEyes_N17/README.md) · [附录 B 与第 7 章](../TechnicalArt/妮芙的银灰瞳与局部试色_附录B与提示词第7章_N17_2026-12-22.docx)。
+
+| 资料 | 新增或沿用 | 使用边界 |
+|---|---|---|
+| [银灰参考](../MJ_ref/Slideshow/2026-12-22_SilverEyes_N17/OP01_silver_reference_ImageGen_v1.png) | ImageGen 色样 1 张 | 只试色，未生成 MJ 游戏替换图 |
+| [R12](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R12/Eyes/README.md) | 5 套 v3 PNG、PSD、PhotoCraft，保留 v2 | 工作站 N17 五图供六处，含共用章卡 |
+
+[此前石刻双镜的 MJ 准备词、回图与保留依据](../MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R10/README.md)。本轮只调眼色。
+<!-- /N17-review -->
+
+<!-- R10-N15 -->
+**2026-12-22　[石刻双镜选定与提示词证据](Scenes/S3_TombCorridor_v1/Section2_R01/R10/README.md)**　后续收到两组 MJ 笔触四格，均未选。保留 R08 的绿发带近景与背影合成，放弃 R09 花饰。门扇 U2 取轮廓，花海 R05 v2 为主。[R10 定稿与人读版](../StoryDesign/S3_SECTION2_N15_2026-12-22.md)。先单独检查人物视线、十字光源和四板间隙，再看笔触。回图不证明完整投喂参数，试词与实际记录分列。以下为历史。
+<!-- /R10-N15 -->
+
+
+<!-- S3-R05-review -->
+**2026-12-21　[石廊 R05 花海与石门](Scenes/S3_TombCorridor_v1/Section2_R01/R05/index.html)**　ImageGen 生成、PhotoCraft 合成。MJ 的人物分图、空场与门扇为备选提示，尚未提交。奥伊芯腰饰参考 HEART_BUCKLE_REF。
+<!-- /S3-R05-review -->
+
+<!-- N14-current -->
+**2026-12-21　角色眼色勘误**　妮芙按 v3 正面浅灰褐，奥伊芯咖啡色。旧稿绿色说明已撤回。第二节使用 OP01 花海修色版。OP03、FP01、HM02、HM03 为修色校样，未统一替换工程原件。
+
+[选图与原词](Scenes/S3_TombCorridor_v1/Section2_R01/R04/N14_prompt_review.md) · [眼色对照](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/Eyes/index.html) · [实机来源](../ForDesignScreenShot/2026-12-21_for-s3-section2-n14/References/S3_Section2_N14/Resources.csv)
+<!-- /N14-current -->
+
+**2026-12-21**　[先祖单人放大图和手绘原件](Scenes/S3_TombCorridor_v1/Section2_R01/R04/README.md)，另存 ImageGen 黑白重绘与提示词。
+
+**2026-12-20　总表增补与变更记录**　[第二节原件登记](Scenes/S3_TombCorridor_v1/Section2_R01/README.md)。E 墨线 U3 一张、F 门厅 U2/U3 两张、H 浮石四张、I 横藤四张与两批竖藤六张，共 17 张，另存手绘路线 PDN。三张 Bot 回图仅供核对。[附录 B 与提示词集第 7 章补页](../StoryDesign/石廊第二节_浮石藤蔓与背包_素材补页_R02_v1_2026-12-20.docx) · [七组分层](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/HI_v1/README.md)。
+
+**2026-12-20　[第二节 R02 取材登记](Scenes/S3_TombCorridor_v1/Section2_R01/README.md)**　D1、D2、E、F、H、I 已有四格。A U2 修补见 [PhotoCraft 母版及预览](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/U2_v1/README.md)。
+
+**2026-12-20　[人物组 D1/D2](Scenes/S3_TombCorridor_v1/Section2_R01/README.md)**　[金发媒介](ANCIENT_MEDIATOR_REF.png)与[红发朋友](ANCIENT_FRIEND_REF.png)提供造型。两组已回四格。
+
+**2026-12-20　[第二节墙面 R01](../MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/README.md)**　A 四格及 U1、U2 放大原件已收，B、C 备用，旧 D 停用。试排复用 U1 后墙与 U4 地面，图像来源区分于本轮新图。
+
+**2026-12-20　R11 复用已有单体。** [银簪及原合成](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-18_hairpin_r06/README.md) · [地面实测](../ForDesignScreenShot/2026-12-20_for-s3-corridor-playtest-r11/References/S3_Corridor_Playtest_R11/Ground.jpg)。本轮未生成新图。工作站截图仅作核验，不登记为 MJ 回图。
+
+**2026-12-19　R10 里火获得卡 v2 已认可，已接入并回传，待试玩。** [合成稿](../TechArtAsset/UI/Satchel/OtherworldFire_R01/README.md) · [附录 B 和 Prompt 第 7 章续记](../TechnicalArt/首次拾取与遗物背包_开发过程_R10_2026-12-19.docx) · [来源与接单](../TechnicalArt/S3_CORRIDOR_DESIGN_R10_2026-12-19.md)。未新增 MJ 生成。
+
 **2026-12-19　R09 工作站已回传，待负责人试玩。** FP02_U3_fallen_cross_composite_v3.png 为运行图，v2 保留追溯。HUD 复用工程的 Wisp 三图和 Glow。 [设计与开发记录](../TechnicalArt/S3_CORRIDOR_DESIGN_R09_2026-12-19.md) · [影片时间与数据](../ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r09/README.md) · [当前任务](../STORYBOARD_RESUME.md) 以下按日期留档。
 
 **2026-12-18　R08 已回传，待负责人验收。**　U3 在工程裁取内部石面。手修版用于两幅回忆，获得卡独立。HUD 参考稿只用于布局，运行图使用现有资源。　[制作记录与提示词](../TechnicalArt/S3_CORRIDOR_DESIGN_R08_2026-12-18.md)　[录像与实测](../ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/README.md)　[当前任务](../STORYBOARD_RESUME.md) 下方保留各阶段记录。
@@ -58,7 +98,7 @@
 
 **2026-12-16　石廊 01b**　[铁十字高清 U3 与冷光合成](Slideshow/S3_Corridor_v1/01b_pulse_v1/README.md) · [附录 B、Prompt 集第 7 章补页](Slideshow/S3_Corridor_v1/01b_pulse_v1/S3_01b_asset_index_v1.docx) · [PDF](Slideshow/S3_Corridor_v1/01b_pulse_v1/S3_01b_asset_index_v1.pdf)
 
-**2026-12-15　角色眼色**　负责人确认奥伊芯（Oisín）为咖啡色眼睛，妮芙（Niamh）保留绿色。旧图原件保留。见[拾簪回忆试稿](Slideshow/S3_Hairpin_Memory_v1/README.md)。
+**2026-12-15　角色眼色**　负责人确认奥伊芯（Oisín）为咖啡色眼睛，妮芙（Niamh）当时保留绿色，12 月 21 日改按 v3 浅灰褐。旧图原件保留。见[拾簪回忆试稿](Slideshow/S3_Hairpin_Memory_v1/README.md)。
 
 **2026-12-15　石廊第一节 R03**　[蓝火、沟壑和石板五张原图](Scenes/S3_TombCorridor_v1/Playtest_R03/README.md) · [封门 U1 放大原图与四格](Slideshow/S3_Corridor_v1/README.md) · [附录 B 与 Prompt 集第 7 章补页 r02](Scenes/S3_TombCorridor_v1/Playtest_R03/S3_R03_asset_index_r02.docx) · [PDF](Scenes/S3_TombCorridor_v1/Playtest_R03/S3_R03_asset_index_r02.pdf)
 
@@ -149,7 +189,13 @@ OP03 已用 U1 高清前景与确认的圆云、色块远山合成[无人物背�
 
 | 文件 | 类别 | 对象 | 版本 | 来源 | 生成 / 裁切方式 | 用途 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [里世界火获得卡](../TechArtAsset/UI/Satchel/OtherworldFire_R01/README.md) | 分层稿 | 首次拾取 | R01 v2 | 蓝火 B、C 两张 U3 | PhotoCraft 六层，1024 方图 | 获得卡大图 | 设计已认可 |
+| [石门 U2](Scenes/S3_TombCorridor_v1/Section2_R01/S3_section2_D_slab_r05_U2_download_v1.png) | MJ 放大图 | 石廊第二节 | R05 v1 | 负责人 | 3584x5376 | 美术参考 | 校验一致 |
+| [花海 U3](Scenes/S3_TombCorridor_v1/Section2_R01/S3_section2_M_meadow_r05_U3_download_v1.png) | MJ 放大图 | 石廊第二节 | R05 v1 | 负责人 | 5824x3264 | 美术参考 | 校验一致 |
+| [先祖双人](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/N09/S3_2_N09_ancestor_outline_v1_m.psd) | PSD 手稿 | 石廊第二节 | v1_m | 负责人 | 620x461 · 6 层 | 美术参考 | 校验一致 |
+| [掌间十字](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/N11/S3_2_N11_cross_light_v1_m.psd) | PSD 手稿 | 石廊第二节 | v1_m | 负责人 | 152x256 · 3 层 | 美术参考 | 校验一致 |
+| [传光 · 新笔触](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R08/J1_charge_v1.png) | PNG | 石刻双镜 | R08 | ImageGen | 参考重绘 | 镜头试排 | 待选 |
+| [显路 · 合成](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R08/J2_pulse_v1.png) | PNG | 石刻双镜 | R08 | ImageGen | 参考重绘 | 镜头试排 | 待选 |
+| [里世界火获得卡](../TechArtAsset/UI/Satchel/OtherworldFire_R01/README.md) | 分层稿 | 首次拾取 | R01 v2 | 蓝火 B、C 两张 U3 | PhotoCraft 六层，1024 方图 | 获得卡大图 | 已接入，待试玩 |
 | [R03 U3](Slideshow/S3_Corridor_v1/S3_corridor_01b_cross_pulse_r03_U3_download_v1.png) | 画稿 | 01b | v1 | MJ 放大 | 5824 × 3264 原件 | 胸前铁十字 | 已归档 |
 | [冷光合成与特效](Slideshow/S3_Corridor_v1/01b_pulse_v1/README.md) | 分层稿 | 01b | v1 | U3、森林 FP03 | PhotoCraft 八层，原形换色 | 单镜及连播 | 设计预览 |
 | Slideshow/Opening_v1/OP03_running_to_trees_2026-11-22/OP03_BG_MJ_r02_U3_upscale_candidate_v1.png | 场景 | OP03 | v1 | 本轮归档 | 双人试排背景 | 构图与动作复核 | 候选 |
@@ -210,6 +256,8 @@ OP03 已用 U1 高清前景与确认的圆云、色块远山合成[无人物背�
 | WOOD_WALL_REF.png | 场景 | 木墙、火把与刻痕符号 | v0-作者新稿 | 原作者新稿裁切（场景第一部分.jpg） | 从原图裁切，原尺寸 | 媒介小屋内部（回忆）或改石墙作 S3 欧甘字谜墙 | 参考（v2.2） |
 
 ## 变更记录
+
+- 2026-12-22　[石刻双镜](Scenes/S3_TombCorridor_v1/Section2_R01/R08/README.md) 已收近景和两种全景试图。归档花海 U3、门扇 U2、两份先祖手修 PSD，原名与 SHA-256 见[清单](Scenes/S3_TombCorridor_v1/Section2_R01/R05/downloads.csv)。[附录 B 与提示词第 7 章](../TechnicalArt/石廊第二节_石刻双镜与原稿_附录B与提示词第7章增补_2026-12-22.docx)。
 
 - 2026-12-19　[里火获得卡 v2](../ForDesignScreenShot/2026-12-19_for-s3-corridor-r09-feedback/fire_v2.html) 复用石廊两张 MJ 原图，单独分层制作光晕。[附录 B 与 Prompt 集第 7 章](../TechnicalArt/OtherworldFire_Card_R01_v2.docx)。未接入工程。
 

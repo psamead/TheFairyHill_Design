@@ -1,5 +1,7 @@
 # 石廊第一节 R03　蓝火、沟壑与隐形石板
 
+**2026-12-19　原图后续用途。** B、C 两组 U3 已用于 [R10 获得卡](../../../../TechArtAsset/UI/Satchel/OtherworldFire_R01/README.md)。组合预览获认可，实机待验收。以下为原始选图记录。
+
 ## 2026-12-15　放大原图
 
 五张原图已从 MJ_ref 根目录改名移入，按四格截图对照确认图位，逐张核对移动前后 SHA-256 一致。当前为制作素材，尚未切图或接入 Unity。[归档补页 r02 Word](S3_R03_asset_index_r02.docx) · [PDF](S3_R03_asset_index_r02.pdf) · [封门分镜 U1](../../../Slideshow/S3_Corridor_v1/README.md) · [四格初版记录](S3_R03_asset_index_r01.docx)

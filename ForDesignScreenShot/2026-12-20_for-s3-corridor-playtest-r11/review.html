@@ -1,0 +1,32 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>妖精丘陵 · 石廊 R11 试玩复核</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101d1c;color:#f4efe0;font:16px/1.7 'Microsoft YaHei',sans-serif}main{max-width:1410px;margin:auto;padding:2.6vw 4vw}header,.bar,.links{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}header{border-bottom:1px solid #47605a;padding-bottom:16px}small,.time{color:#e6bf77;letter-spacing:.5px;font-size:14px}h1,h2{font:600 29px/1.5 'Microsoft YaHei',sans-serif;margin:4px 0}h2{font-size:22px}p{margin:7px 0 16px;color:#d7e2d9}a{color:#f0cd8f;text-decoration-thickness:1px;text-underline-offset:4px}section{display:grid;grid-template-columns:1fr minmax(285px,29%);gap:2.2vw;margin:24px 0}article{min-width:0}.canvas{display:grid;place-items:center;background:#060d0c;aspect-ratio:16/9;width:100%;overflow:hidden}video,img{display:block;width:100%;max-height:100%;object-fit:contain}.canvas>*{grid-area:1/1;min-height:0;height:100%}[hidden]{display:none!important}button{font:inherit;cursor:pointer;color:#e4eee7;background:none;border:1px solid #496059;padding:7px 15px;border-radius:5px}button:hover,button:focus-visible{border-color:#efc578;color:white}button[aria-pressed=true],.primary{background:#edcf94;color:#152520;border-color:#edcf94}.bar{margin-top:12px;justify-content:flex-start;gap:8px;font-size:14px}.nav{width:100%;display:flex;text-align:left;align-items:center;justify-content:space-between;gap:5px;margin-bottom:7px;padding:10px 12px}.nav span{font-size:13px;opacity:.82}.details{border-left:3px solid #e0bb76;padding:0 0 0 17px;margin:24px 0 12px}.links{justify-content:flex-start;gap:22px;font-size:14px}footer{border-top:1px solid #47605a;padding-top:13px;font-size:14px}footer p{color:#b3c6bc}#caption{font-size:14px;margin:8px 0 0}#caption a{margin-left:14px}aside>small{display:block;margin-bottom:8px}@media(max-width:900px){section{display:flex;flex-direction:column}main{padding:4vw}h1{font-size:23px}.nav{padding:6px 9px}section{gap:8px;margin:12px 0}.details{margin:12px 0}button{padding:5px 9px}}
+</style><main>
+<header><div><small>妖精丘陵　 /　第二章　 /　石廊第一节</small><h1>银簪、字幕与回忆选择</h1></div><div>R11　工作站已回传　·　待复核<br><small>2026.12.20　　原工程模拟操作</small></div></header>
+<section><article><div class="canvas"><img id="still" alt="地面银簪"><video controls playsinline preload="metadata" hidden src="References/S3_Corridor_Playtest_R11/Corridor_R11.mp4"></video></div>
+<div class="bar" id="switches"></div><p id="caption" aria-live="polite"></p>
+<div class="details"><h2 id="topic"></h2><p id="look"></p></div>
+</article><aside><small>五项反馈　 /　点击切换</small><div id="items"></div>
+<p>先看修后静帧，再切换原标注。点“播放片段”可听原声，播到段末会暂停。</p>
+<button id="full">从头播放 75 秒</button></aside></section>
+<footer><div class="links"><a href="References/S3_Corridor_Playtest_R11/Corridor_R11.mp4">打开完整录像</a><a href="../../TechnicalArt/石廊字幕与银簪_设计图解_R11_2026-12-20.pdf">设计图解</a><a href="../../TechnicalArt/石廊字幕与银簪_开发过程_R11_2026-12-20.pdf">开发过程</a><a href="S3_Corridor_Playtest_R11.md">工作站原报</a></div>
+<p>1080p 原速有声录像，另有 720p 复测。工作站预设第二场进度，模拟按键和指针，实际触发拾取。控制台 0 错误，7 条警告，其中新增 4 条为账户接口超时。实机手感、听感与最终选图仍请你判断。</p></footer></main>
+<script>
+const base='References/S3_Corridor_Playtest_R11/',orig='../2026-12-20_for-s3-corridor-r10-feedback/Originals/';
+const cases=[
+['冷光十字',20,24.6,'两段字有没有给十字架留出空间？','左边 The iron cross，右边 began to glow.。两段共同避开竖杆。留意右下角的浅桃色提示，以及白闪时是否干净退场。',[['特写','Cold.jpg'],['白闪','White.jpg'],['720p','Small_Cold.png'],['标注 11',11],['样式 10',10]]],
+['左侧石壁',26,32,'读完旁白，能顺着妮芙的视线看到火吗？','Then the stones lit up. 移到左侧暗壁，整句保留四秒。看字有没有挤到门缝和人物，右下角仍为操作提示。',[['点火页','Stones.jpg'],['720p','Small_Stones.png'],['标注 15',15]]],
+['地面银簪',41,46.8,'正常倍率下，能认出红花和短银环吗？','地面用了 R06 独立道具，保留原来的获得卡。先看走近时花心闪光会不会遮住轮廓，再放大核对形状。请确认这是不是你指定的游戏图标。',[['地面','Ground.jpg'],['走近','Near.jpg'],['花心 ×5','Flower_5x.png'],['获得卡','Card.jpg'],['标注 12',12]]],
+['画簪与戴簪',46.8,54.5,'两句独白能否让人明白她为什么捡起银簪？','“I made it for her.” 说出发簪的来历。“She liked it that way.” 是妮芙看着奥伊芯戴上发簪时的回忆。两页提示都移到右下，720p 画簪页的浅色衣褶上对比稍弱。',[['画簪','Made.jpg'],['戴簪','Liked.jpg'],['720p','Small_Made.png'],['标注 16',16],['标注 17',17]]],
+['回忆选择与回放',57.25,75.1,'只有主动选中的那一行亮起来吗？','初入两行都透明。键盘和鼠标交替时只亮一行。回放结束保留当前选择，重开后清空。64–68 秒也能复核两幅回忆的字幕。',[['初入','Pair.jpg'],['按下','First.jpg'],['移入','Hover.jpg'],['回放','ReplayMade.jpg'],['重开','Reopen.jpg'],['原图 13',13]]]];
+const $=id=>document.getElementById(id),v=document.querySelector('video'),img=$('still');let end=null;
+function btn(parent,title,fn){const b=document.createElement('button');b.textContent=title;b.onclick=fn;$(parent).append(b);return b}
+function mark(root,b){for(let c of $(root).children)c.setAttribute('aria-pressed',c===b)}
+function play(a,b){v.pause();end=b;img.hidden=true;v.hidden=false;v.currentTime=a;mark('switches',null);$('caption').textContent=b===null?'完整录像　从头播放':'原片片段　'+Math.floor(a)+'–'+Math.min(75,Math.ceil(b))+' 秒';v.play().catch(()=>{$('caption').textContent='可用底部完整录像链接打开原片。'})}
+v.ontimeupdate=()=>{if(end!==null&&v.currentTime>=end){end=null;v.pause()}};
+function select(i){const [name,a,b,topic,look,frames]=cases[i];v.pause();end=null;mark('items',$('items').children[i]);$('switches').replaceChildren();$('topic').textContent=topic;$('look').textContent=look;
+for(let [title,file] of frames){let button=btn('switches',title,()=>{v.pause();end=null;v.hidden=true;img.hidden=false;let old=typeof file==='number';img.src=old?orig+file+'.PNG':base+file;img.alt=name+' '+title;mark('switches',button);$('caption').textContent=(old?'负责人原图':'工作站回传')+'　/　'+title;let link=document.createElement('a');link.href=img.src;link.target='_blank';link.rel='noopener';link.textContent='查看原图';$('caption').append(link)})}
+btn('switches','播放片段',()=>play(a,b)).className='primary';$('switches').firstElementChild.click()}
+cases.forEach(([name,a,b],i)=>{let n=btn('items',name,()=>select(i));n.className='nav';let t=document.createElement('span');t.textContent=Math.floor(a)+'–'+Math.min(75,Math.ceil(b))+' 秒';n.append(t)});
+$('full').onclick=()=>play(0,null);select(2)
+</script></html>

@@ -1,0 +1,108 @@
+{
+  "copied": [
+    {
+      "path": "FP01_cross_eye_v3.png",
+      "bytes": 7033307,
+      "sha256": "95E734F828C550143DFDCA1A65724903A0BEB32A62E492D8E647AFCB253B06A5",
+      "source": "TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R12/Eyes/FP01_cross_eye_v3.png"
+    },
+    {
+      "path": "HM02_paint_eye_v3.png",
+      "bytes": 21427615,
+      "sha256": "D0018BD74CF1EC90154B481A2BC4BC300136169AC46E673775EDE412BFE32512",
+      "source": "TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R12/Eyes/HM02_paint_eye_v3.png"
+    },
+    {
+      "path": "HM03_wear_eye_v3.png",
+      "bytes": 22530825,
+      "sha256": "72CB7E43F013901CBF98FD3963BF3E18E3F399FD534088551E84E85E1662053D",
+      "source": "TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R12/Eyes/HM03_wear_eye_v3.png"
+    },
+    {
+      "path": "OP01_meadow_eye_v3.png",
+      "bytes": 6094568,
+      "sha256": "174C92B4C25B6860DBC29B20432B96F7ED7B78C2E7AD2F15BFDC197121514501",
+      "source": "TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R12/Eyes/OP01_meadow_eye_v3.png"
+    },
+    {
+      "path": "OP03_chase_eye_v3.png",
+      "bytes": 4577820,
+      "sha256": "B436E9704E0A60787E3E5CFEA9ACBF3396F3EAF2A8614E79B40FE1D4219E9221",
+      "source": "TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R12/Eyes/OP03_chase_eye_v3.png"
+    },
+    {
+      "path": "Niamh_Silver_R12.png",
+      "bytes": 633262,
+      "sha256": "BDE35C03B801E42112A24671F7318772EA61E0C06DA8E18AB0CE983DDAEA1731",
+      "source": "TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R12/Eyes/Niamh_Silver_R12.png"
+    },
+    {
+      "path": "verified.json",
+      "bytes": 2909,
+      "sha256": "9426EB126E7E0C89E04C0CAA442B655BAFC221F643904E12B6FEC6A3F7434209",
+      "source": "TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R12/Eyes/verified.json"
+    }
+  ],
+  "existing": [
+    {
+      "path": "Assets/_Project/Resources/S3Section2/FP01_cross_eye_v2.png",
+      "bytes": 7033281,
+      "sha256": "66AC575B6FEB7FBAAA96CC0F7725CE391F262DD06B4B3318C4F5D89ADBD97FAF"
+    },
+    {
+      "path": "Assets/_Project/Resources/S3Section2/FP01_cross_eye_v2.png.meta",
+      "bytes": 3666,
+      "sha256": "A2325106FA68F98E25DE64746C5773C92FBEB844180AA79F4A953AF5B6962921"
+    },
+    {
+      "path": "Assets/_Project/Resources/S3Section2/HM02_paint_eye_v2.png",
+      "bytes": 21426973,
+      "sha256": "FD702CD23421E1934013E027BA81587C4B64184BAB9AC5914F2749BBF50CA40A"
+    },
+    {
+      "path": "Assets/_Project/Resources/S3Section2/HM02_paint_eye_v2.png.meta",
+      "bytes": 3663,
+      "sha256": "26596F5095DB8A6D72D405BCD8616667D2D158ED8B57C99702C559440D48754E"
+    },
+    {
+      "path": "Assets/_Project/Resources/S3Section2/HM03_wear_eye_v2.png",
+      "bytes": 22531300,
+      "sha256": "B54DC5A476E9210D075BA687340700C5333FE4ADF1ADD88902758B5583487A68"
+    },
+    {
+      "path": "Assets/_Project/Resources/S3Section2/HM03_wear_eye_v2.png.meta",
+      "bytes": 3660,
+      "sha256": "7CB5303547D1411BEF88B6F0C14B6BA1934AC809BAF7E3D13A4118A4E9DD332E"
+    },
+    {
+      "path": "Assets/_Project/Resources/S3Section2/OP01_meadow_eye_v2.png",
+      "bytes": 6094661,
+      "sha256": "8A79996818010D6513C16FA22913798257A65CC404E19DEEE6C7BB92C406BCC5"
+    },
+    {
+      "path": "Assets/_Project/Resources/S3Section2/OP01_meadow_eye_v2.png.meta",
+      "bytes": 3666,
+      "sha256": "D594BD9026398905F170F90BA85E52DF0EC4DE3F0596867A32F1EDBBE65B83A4"
+    },
+    {
+      "path": "Assets/_Project/Resources/S3Section2/OP03_chase_eye_v2.png",
+      "bytes": 4577821,
+      "sha256": "FF2A571228EF9664E52B2370617CA5A84B96226E96A32F192A52E7740B86F0F8"
+    },
+    {
+      "path": "Assets/_Project/Resources/S3Section2/OP03_chase_eye_v2.png.meta",
+      "bytes": 3666,
+      "sha256": "F8AFA662C5448047B657781706829C527895D0EFFC07262C3D322576338C6A02"
+    },
+    {
+      "path": "Assets/_Project/Data/Storyboards/Opening_Chapter1.asset",
+      "bytes": 2405,
+      "sha256": "CAD577726A9F509F29F9962DE2401C83F55A585065FEAC28439D2E3EBEBC0D94"
+    },
+    {
+      "path": "Assets/_Project/Data/Storyboards/S3_HairpinReplay.asset",
+      "bytes": 1844,
+      "sha256": "9AC87E9BF69D6CADE3E9A7E286DA6FFFC7183808DD480162FD7847F26B67DD2A"
+    }
+  ]
+}

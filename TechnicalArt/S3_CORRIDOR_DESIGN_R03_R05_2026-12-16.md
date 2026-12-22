@@ -30,7 +30,7 @@
 
 ## 4　拾簪回忆和人物校正
 
-[三镜合成](../MJ_ref/Slideshow/S3_Hairpin_Memory_v1/preview_r03.html)沿用银簪 v3，银簪 3.5 秒，画花 3 秒，戴簪 4.2 秒。画花看笔尖和红花，戴簪看两人交谈。奥伊辛是咖啡色眼睛，妮芙是绿色。用金发遮住侧脸拼接痕迹，第三镜把“She liked it that way.”放在红披肩上。字幕独立保留，回到关卡用挎包验证两件物品并存。
+[三镜合成](../MJ_ref/Slideshow/S3_Hairpin_Memory_v1/preview_r03.html)沿用银簪 v3，银簪 3.5 秒，画花 3 秒，戴簪 4.2 秒。画花看笔尖和红花，戴簪看两人交谈。奥伊辛为咖啡色，妮芙依 2026-12-21 负责人确认改用 v3 浅灰褐色。原镜头绿色为旧稿，见[眼色对照](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/Eyes/index.html)。用金发遮住侧脸拼接痕迹，第三镜把“She liked it that way.”放在红披肩上。字幕独立保留，回到关卡用挎包验证两件物品并存。
 
 ## 7　Prompt 集增补与原文
 

@@ -1,0 +1,22 @@
+0.004 audio 48000 Stereo
+0.005 start 1920x1080 Ch1_S1_Village 0 0 grass True
+0.008 claim 0 0 grass (3.50, 0.00) ground=True
+0.009 hud hidden pause=False 0 0 grass (3.50, 0.00)
+0.709 snap Zero 0 0 grass hidden at=(3.50, 0.00)
+1.057 claim 1 0 grass (5.52, 0.00) ground=True
+1.419 hud hidden pause=True 1 0 grass (7.53, 0.00)
+1.802 card Shamrock ResourceCard(Clone) 480x270 pause=True caption=Shamrock/ANY KEY — NEXT · ESC — SKIP
+2.355 snap Shamrock 1 0 grass hidden at=(7.53, 0.00)
+2.828 freeze Shamrock dx=0 dt=0 held=True
+3.235 hud hidden pause=False 1 0 grass (7.53, 0.00)
+3.239 hud grass 1 c=True w=False pause=False 1 0 grass (7.53, 0.00)
+3.776 restored Shamrock bg=False pos=(7.53, 0.00) clock=4.542563 grass 1 c=True w=False
+3.779 snap ShamrockAfter 1 0 grass grass 1 c=True w=False at=(7.53, 0.00)
+4.857 move (8.76, 0.00)
+5.584 claim 2 0 grass (12.20, 1.20) ground=True
+5.591 hud grass 2 c=True w=False pause=False 2 0 grass (12.20, 1.20)
+6.016 land (12.97, 0.02) True
+6.899 snap NextGrass 2 0 grass grass 2 c=True w=False at=(12.97, 0.02)
+7.462 end 2 0 grass pause=False bound=False
+7.505 saved 223 failures 0 time 7.45368890000009 mixBytes 2883584
+7.508 FINISHED

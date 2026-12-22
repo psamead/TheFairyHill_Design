@@ -1,0 +1,23 @@
+6.26 -1 walk flower  
+6.26 -1 flower   
+6.26 -1 field   
+19.52 -1 walk   
+19.52 -1 touch   
+19.52 -1 legend   
+31.04 -1 walk cross  
+33.70 -1 tile  1 
+32.96 -1 walk  1 
+29.50 0 walk  1 
+28.99 0 walk  1 
+25.54 1 walk tile 1 
+25.30 1 tile  13 
+22.97 1 walk  13 
+19.52 2 walk tile 13 
+19.38 2 tile  132 
+17.00 2 walk  132 
+13.54 3 walk  132 
+10.98 3 walk  132 
+7.52 4 walk  132 
+4.96 4 walk slot 132 
+2.25 4 end  132 213
+2.25 4 end  132 213

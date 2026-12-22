@@ -1,0 +1,6 @@
+2026-12-22T06:33:57.0479825+08:00
+Unity 6000.3.24f1 · original TheFairyHill2D Editor PID 20716.
+playing=False compiling=False view=3 scenes=MainMenu dirty=False
+Game View 3 = Full HD 1920 x 1080.
+Main 947d1fdfca01380d53bf2398d0ab222b6f4b5b81, staged paths 0.
+Final Console cursor 42, compile failed False, 1 error / 4 warnings / 7 logs. See Console.json for entries since receipt cursor 31.

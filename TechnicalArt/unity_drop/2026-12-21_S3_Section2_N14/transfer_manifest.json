@@ -1,0 +1,492 @@
+{
+  "order": "2026-12-21_S3_Section2_N14_Unity.md",
+  "copied": [
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/wall_u2_r04.html",
+      "sha256": "8B0BB2B82EAA3BB069E80ECF1F2AB55A2B81A292F4EC79A9EBF18D6ADC1CF87E",
+      "bytes": 5633
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/wall_u2_r04_n14.html",
+      "sha256": "C44960D6793C58C35F6F019DB65DCA65E2C34FEEA9B1B5F2C4804C1B12725E58",
+      "bytes": 5659
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/wall_u2_r04_pickup_n14.html",
+      "sha256": "DC7EC21BBC02F5A0AABEEBF037C5BF18EAE57539E6DC955CD64CA642EC304258",
+      "bytes": 5660
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/wall_u2_r04_n13.html",
+      "sha256": "43B0595A44F982616A5D038704051494BD6717C04A2B80159EDA9765078D2504",
+      "bytes": 5660
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/HI_v1/satchel.css",
+      "sha256": "558310266E37F0B54B00806DF5BD0DC73210169C9F69849B9C9B73FA40D9AF53",
+      "bytes": 2332
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/U2_v1/slate.png",
+      "sha256": "405ABC65A1458152E93B7D66BFAC71DFF41EE9859E4D412BFD6FFB6D7B4499D3",
+      "bytes": 705289
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/U2_v1/fixed.webp",
+      "sha256": "75EA93E072ED86A82ABEA9E3E5DC763A39BF39B98AFA4BD1910ABF3CCA0912A2",
+      "bytes": 738590
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/U2_v1/raw.webp",
+      "sha256": "26191E3B6E88BB9A2CDF9BFDBAE8333379E8C893BD0EBBAA835947E2B68EADF0",
+      "bytes": 744450
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/U2_v1/S3_section2_A_wall_r01_U2_repair_v1.png",
+      "sha256": "4ACB8BAF6D15BD1B6D577DF1CEC0058318E253B4AB93617ABC3B43FB9921E591",
+      "bytes": 22384537
+    },
+    {
+      "path": "Source/TechnicalArt/fonts/Fondamento-Regular.ttf",
+      "sha256": "EE03A7CCB3B7CDF3CD095D0CC34F9E70C16B1779CBC7C466BF9077323A6EA764",
+      "bytes": 87160
+    },
+    {
+      "path": "Source/TechnicalArt/fonts/UncialAntiqua-Regular.ttf",
+      "sha256": "33A5128B59D1C95D4F3788164F4AB3A1196F0A982263CB2CD278C47418366766",
+      "bytes": 63404
+    },
+    {
+      "path": "Source/TechnicalArt/SLIDESHOW_PRODUCTION_RULES.md",
+      "sha256": "C564D6C8649E25815E31979BABFCBBAA80665558AFCF7827DA6C36A9D5A13FF5",
+      "bytes": 5212
+    },
+    {
+      "path": "Source/TechArtAsset/UI/Satchel/Satchel_Leather_U3_tile_v1.png",
+      "sha256": "19A6510C4DE76DBB79F6BFB2B8831D216D08A9EC177B6E75D9B2F8DCE8C8BF63",
+      "bytes": 1903155
+    },
+    {
+      "path": "Source/TechArtAsset/UI/Satchel/Satchel_Linen_U4_tile_v1.png",
+      "sha256": "6D9A4052A18D659C0E54270ACE55B97D22A61EA500AE4DE829B606C860A313D0",
+      "bytes": 1864090
+    },
+    {
+      "path": "Source/TechArtAsset/Characters/Niamh/Niamh_side_static_v3.png",
+      "sha256": "64D3639F2552DD2C57051A6D23693F91D32E8C887CCD5AE5CC04E4F841DFEA53",
+      "bytes": 260403
+    },
+    {
+      "path": "Source/MJ_ref/Scenes/S3_TombCorridor_v1/S3_L2_wall_r01_U1_download_v1.png",
+      "sha256": "8E694AEDFC8DB209F523F3A34AB2D34E7751B0D1A0BDC54282D12C5AEE71024C",
+      "bytes": 22937262
+    },
+    {
+      "path": "Source/MJ_ref/Scenes/S3_TombCorridor_v1/S3_L3_floor_r01_U4_download_v1.png",
+      "sha256": "A339DD37C88E42DB0148EDD9D744509CCB0C2219137BCA6829C3C4324F98E082",
+      "bytes": 15820957
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/J_study.png",
+      "sha256": "46D3F1DDCC550B3A92FC940ADC79F61C78563A5B43FC5103236FD88C22A651AD",
+      "bytes": 1161832
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/K_study.png",
+      "sha256": "1E9E1F1BF630963D7A7ACE5489D79189F03328587C319271BB7F46DFB4E8EFE4",
+      "bytes": 1255980
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/S3_2_L_short_petal_v1.png",
+      "sha256": "AE9B6D4FB54C0E69E9A5320E06ED3D68D02DF85554BEF5D4A37299A821F889B6",
+      "bytes": 1394552
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/left_wash.png",
+      "sha256": "2062E83AE32B5E7C2D9AA449C3DBCFA744AB220A0F9E076A9CCED273DB195151",
+      "bytes": 912097
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/right_wash.png",
+      "sha256": "7B42F6B0CBB988693FE59D7F002D6CE00743870F4997F687A5E664EDFB44047D",
+      "bytes": 935308
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/left_lines.png",
+      "sha256": "299744499D07B757F43CCD6A288DE79CCFDD56401DFAF8C864093026771FE391",
+      "bytes": 887054
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/right_lines.png",
+      "sha256": "071330FCC624BC0905A729F06263EF8253C6891BB91CB586A6EA0DB5EE5583E1",
+      "bytes": 920365
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/Eyes/OP01_meadow_eye_v1.png",
+      "sha256": "C5F1BC2DA6340F215A16CAB9F4F3BAC8CB8560599194F808771A52059EDA6CAF",
+      "bytes": 6094888
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/N12/S3_2_N12_cross_wash_v1.png",
+      "sha256": "2BA09B8D638CDE58A849E05C590272EF6ABF81406C3314433788574444B56E3F",
+      "bytes": 510641
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/N10/S3_2_N10_cross_v1.png",
+      "sha256": "33201B2C6EB3450460FD2414BD1B8AEDFB457FA2D18562790B214E7365EEA5F3",
+      "bytes": 509941
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/N08/A_U4_B_U2_v2.png",
+      "sha256": "47272AE29BFEA13D67D59DE64A6B56943C92EE45EA29430F8365B49EA94FCA5D",
+      "bytes": 754044
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/N08/A_U1_B_U2_v2.png",
+      "sha256": "0D531DA86E76128C3812868B00679C92879CF669F5D567DA9F61A2893D9A8792",
+      "bytes": 745191
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/N08/S3_2_N08_AU4_BU2_ink_v1.png",
+      "sha256": "588ABBE35953567F497E40DD0A712A077E2D2D1213AE7E80D8274C9E8B753752",
+      "bytes": 1356830
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/N13/legend.jpg",
+      "sha256": "AD0683E649CE3778AD4B4066DF133C14F7B1B29E6BA38D178648191C11F34C37",
+      "bytes": 80400
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/N13/pulse.jpg",
+      "sha256": "D1BC8BCB91094F70AAB3DBA5C82CE05AF7D0F414DFC573C5608DB10BEAD9389A",
+      "bytes": 87074
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/N13/N13_palm_pulse.mp4",
+      "sha256": "AB24F20595A21197D1E05B09E7B6D664D4DBF32DB5A71DD6E5EA015F68596C20",
+      "bytes": 878698
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/README.md",
+      "sha256": "4BE14B48B8553F15D5064B0AF51426DE96AA77DA58987BF589D4EC0633786BA5",
+      "bytes": 8338
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/bloom.jpg",
+      "sha256": "8360923A58DD1C5F005B6AB5C8A104BAEDFD329E51B1E236F9597B0C9A775966",
+      "bytes": 48852
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/survey.jpg",
+      "sha256": "F8F4771EF4F01D294C0907B85600E0682D120CED64AF40278B37A81ED4AA6448",
+      "bytes": 113269
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/lit.jpg",
+      "sha256": "FC2C78632B68A58BC9C60AA67146C20EA86622D89FABBB9299474316DFE6BB1C",
+      "bytes": 113284
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/pages.jpg",
+      "sha256": "133E8D7D7BA4536884D61713E68D8A784E3378CC5481AFC09BE82965F1D81EE6",
+      "bytes": 74486
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/hover.jpg",
+      "sha256": "7AA3D3FDE817FA34EE3EBCCC0600735BE4A1AF0D6B2304BA61F0ECB3EF3D241B",
+      "bytes": 128433
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/dark.jpg",
+      "sha256": "2036EA019CB31B744BAB5AE69B96A0E2FE889432762D189CA70B28EA0FEADCFC",
+      "bytes": 105887
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/meadow.jpg",
+      "sha256": "BC77EA831DEB8A66CB8EAF4349594E3522D4023D0CFE35E9C6303165B527F1B3",
+      "bytes": 185054
+    },
+    {
+      "path": "Source/TechArtAsset/Characters/Niamh/Motion_v8/parts/body.png",
+      "sha256": "372D55D958CAB561316AC5F0454F46F4977F34A602FBAAABCAB2ED9DC21CA472",
+      "bytes": 140490
+    },
+    {
+      "path": "Source/TechArtAsset/Characters/Niamh/Motion_v8/parts/head.png",
+      "sha256": "02D62246823A9F4AA2F863E22DD6559CB4BE76C3453CA719BAD7D6C822E37D05",
+      "bytes": 78338
+    },
+    {
+      "path": "Source/TechArtAsset/Characters/Niamh/Motion_v8/parts/leg.png",
+      "sha256": "E5DD2563C515B6A12EEA522AA727411CFD0D8EDC3BE1C22D275EE9C962FA1989",
+      "bytes": 9430
+    },
+    {
+      "path": "Source/TechArtAsset/Characters/Niamh/Motion_v8/parts/boot.png",
+      "sha256": "96480E1241CD11B45628C15E4A70B53946BE8E796F2545AA36364073F7C21382",
+      "bytes": 18380
+    },
+    {
+      "path": "Source/TechArtAsset/Characters/Niamh/Motion_v8/parts/hair_back.png",
+      "sha256": "F3CBD6D3A5427DD38055EB4E139EE29C3BB0955B08A913BA08BABF0108369E01",
+      "bytes": 89851
+    },
+    {
+      "path": "Source/TechArtAsset/Characters/Niamh/Motion_v8/parts/arm.png",
+      "sha256": "70A584D17D392387C54BC7AEDCC3A23B281E67368ABBDBC7FD1519F10EB2D222",
+      "bytes": 13026
+    },
+    {
+      "path": "Source/MJ_ref/Slideshow/S3_Corridor_v1/01b_pulse_v1/01b_Arc_cyan_v1.png",
+      "sha256": "16AE41CE9060E5BFE1F39F016B6F560FB834BFD9D9EA162D619C3EA8E7ACACE3",
+      "bytes": 64807
+    },
+    {
+      "path": "Source/MJ_ref/Slideshow/S3_Corridor_v1/01b_pulse_v1/01b_Ring_cyan_v1.png",
+      "sha256": "AEC4D96ED79EEBBF1089A7F1DE4092B4875E65DA8B2F50A77D2A283965792428",
+      "bytes": 220971
+    },
+    {
+      "path": "Source/MJ_ref/Slideshow/S3_Corridor_v1/01b_pulse_v1/01b_Star_cyan_v1.png",
+      "sha256": "F7A6270A220EAB5BA30D59FEFF6046FC7046D249DB8B53BFF886A336408FF7A0",
+      "bytes": 80613
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/HI_v1/components/A1.png",
+      "sha256": "B5BA40E4FB17BC80E50EF6EEF0BEDBBDF321B1C1292FB938B254AFDFA169530F",
+      "bytes": 450390
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/HI_v1/components/A4.png",
+      "sha256": "2EC23D417105277DA31EA79DAF7ED1E0338F1FAF422E024D11D0C7267678D7A5",
+      "bytes": 360111
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/HI_v1/components/B1.png",
+      "sha256": "8399953A083E8329CBD434E2FBA8C3748CA593E43F577B855317C1A409309F4E",
+      "bytes": 278527
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/HI_v1/components/B2.png",
+      "sha256": "2EDEC6872BFD8E3786E1670C7FEF548CA7DAD434EEE8C1C2FD4FD21CDD35DB58",
+      "bytes": 435244
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/HI_v1/components/B4.png",
+      "sha256": "AB01D4FD733B9D7D7B46D41F42DA00A9C2736866F11B69F12560F2B82C3566CC",
+      "bytes": 349227
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/HI_v1/components/H4b.png",
+      "sha256": "AEFB624BDD030F6E6CE886CD6FD88F6260D3CA424EDBB691B8A916D785DDC463",
+      "bytes": 279935
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/HI_v1/S3_2_01_First_v1.png",
+      "sha256": "FD9ED5F45D17F875B0DD72D0088FE2A4224BE515A9B7E81EAFB9BD31B169DF9A",
+      "bytes": 512569
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/HI_v1/S3_2_02_Bridge_v1.png",
+      "sha256": "1DAED52D4A633669B4E36B6BA4D1BAA94A1DFB2D80215F982BF20332C3D4B494",
+      "bytes": 440352
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/HI_v1/S3_2_03_Tablet_v1.png",
+      "sha256": "4A11A130C354C4CD2844E71FA53038FB4D24FA3352B48C9791B2CB82A926949B",
+      "bytes": 433393
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/HI_v1/S3_2_04_Threshold_v1.png",
+      "sha256": "827A7AE276AFA24D2F61154B5DEA58006F765605BFD5A3FB04E8EF0D00F2C575",
+      "bytes": 434327
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/HI_v1/S3_2_05_Canopy_v1.png",
+      "sha256": "AD096A18FC633F9C883C65F134466752AB7D196A6665EFB13CE8E5C8CC39E9FA",
+      "bytes": 1243652
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/HI_v1/S3_2_06_Ink_v1.png",
+      "sha256": "A161A4A6A95445952CDAC5E3975765B0332A038766A45B0595EEA0D19EEDC557",
+      "bytes": 592373
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/HI_v1/S3_2_07_Gallery_v1.png",
+      "sha256": "86995EB3C12427D225E2ED958512AE5D0295FC3E55A132F9C8246FB62720AED4",
+      "bytes": 4139168
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/art.js",
+      "sha256": "E49CC06EAF4056B97BEC4316A94DF7F560AA5D25B2A4C7BB6D9980072F9C66A8",
+      "bytes": 1913
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/gate.js",
+      "sha256": "987479FCDCCDA4B60284DE2E3112996FA8C96471E609355D20A59C010AA77E0D",
+      "bytes": 12333
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/play.js",
+      "sha256": "6C2949E9151CECB3B5A25E6DC56E0B8A8310C8A317356CB7E38708693DDFE9AE",
+      "bytes": 5633
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/route.js",
+      "sha256": "FFC5AE8A8C8AEDBA249BC0F941C8614A8346E1D4A74CB2A0CEFE3E2425BCF427",
+      "bytes": 3965
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/satchel.js",
+      "sha256": "554674523767757126CAB66A4373EF298EB7B1B8D678AF9976CE4B4FAE4CF5BD",
+      "bytes": 2923
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/scenes.js",
+      "sha256": "663DB53131405272313FC3AA1F8D5D54FB5F68702514670806A779A52DF5F0F6",
+      "bytes": 10686
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/stage.js",
+      "sha256": "9AA4A988C1ABEE3ACC5556EB8F6CB301C04E83E0CDBE31970A441C30EC5D2408",
+      "bytes": 9340
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/study.js",
+      "sha256": "4822D66BB45EF329FD9065CD89DDDE9BF82C4DED28147C6BE37D31AD90E0CF4F",
+      "bytes": 4127
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/sweep.js",
+      "sha256": "11DE337CA7A63D3060D4DE46DF4657C575053D8BD5CA9AEF98F3717440464D52",
+      "bytes": 5750
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/N14/blur.jpg",
+      "sha256": "5093F29D87263E26255B051560E0AA0C29DAD220B96D571771CF24A13FF4907F",
+      "bytes": 72489
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/N14/frames.js",
+      "sha256": "4B2548CC1033102A0A7A8684886D44ACA3FE1FF2B1248B8176E9292E59FE1DBC",
+      "bytes": 1246134
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/N14/N14_wall_pulse.mp4",
+      "sha256": "EE814B0D0BBD2AEC7EA0AF145EBAF3763FF6C40551554E6B32D1812DBE633E8E",
+      "bytes": 3961180
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/N14/ring.jpg",
+      "sha256": "A96962CE2B318FCDEF5E39D6C41B3D80BD0F99D23DEEB739F87C53C38082E843",
+      "bytes": 70573
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/N14/star.jpg",
+      "sha256": "93CEE4C9BDFD58ED939FE0D883F02962CA531F78F62D0A55F08C0CEB1151577F",
+      "bytes": 119010
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/N14/tile1.jpg",
+      "sha256": "03368DC6E68D88BFB080625165CC23C3D7F976B7F957211D4BE5B3147E088374",
+      "bytes": 42893
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/N14/tile2.jpg",
+      "sha256": "0626DC892BBA1460B57D998FD1100A4D843DC51D4C0C4EBB09DCB458DD30B10C",
+      "bytes": 42032
+    },
+    {
+      "path": "Source/TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/N14/tile3.jpg",
+      "sha256": "0F329756A9B3094C489BD8849F9DC96B9203C5A7482AE65F62B6D642B372289A",
+      "bytes": 43749
+    }
+  ],
+  "existing": [
+    {
+      "path": "Assets/Scenes/Ch2_S3_TombCorridor.unity",
+      "sha256": "3E3EC21A81BAED6A5C54489CD5002F0363FF0FDA74017A7054E64FA79EFEDADB",
+      "bytes": 329262
+    },
+    {
+      "path": "Assets/Editor/Chapter1/TombCorridorBuilder.cs",
+      "sha256": "3D8988AF6FA79C3D3A1BF8F6DA9C070ED98745F6152F9EB7C6FF2D3625DF3216",
+      "bytes": 25508
+    },
+    {
+      "path": "Assets/_Project/Shaders/S3ChestSweep.shader",
+      "sha256": "3B6929ED3351C43C2BD556872B7B042B36965CD5CA021182D1DA38D85D417997",
+      "bytes": 2642
+    },
+    {
+      "path": "Assets/_Project/Shaders/ChestMemoryTransition.shader",
+      "sha256": "7CBBCF2DE971A6D526AAE8D57AEDE64FDCAE8E8CC97C23630268A78BFBFCDFD2",
+      "bytes": 4120
+    },
+    {
+      "path": "Docs/S3_Corridor_Playtest_R11.md",
+      "sha256": "6550DE05848F5189428928CCAF2269CDE642ECF4781AF526E7BCAC280B0DAF50",
+      "bytes": 12845
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/TombCorridorSequence.cs",
+      "sha256": "1A2E6C75EF14CDA09F8C56AF0942C6455E8B49E2DB2488C49BC3C6C634A701E6",
+      "bytes": 18748
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/S3ColdPulse.cs",
+      "sha256": "CF43D89FA79DFA0ED69FA7A72811CD91FDF906A9900D0A07219A7D9B145D6553",
+      "bytes": 5116
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/S3PulseShadow.cs",
+      "sha256": "CC8361BF6D481D50C9FEDF5713A384C5237ACA2DBD0B96D230B1F4971E9BDE9D",
+      "bytes": 1115
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/S3CorridorLights.cs",
+      "sha256": "6672C7CC7BEB76B4C2839435888C85DB5FA017D35E5956A3B3EB5398E9F978AC",
+      "bytes": 5334
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/ChestMemoryTransition.cs",
+      "sha256": "CDCA92710A0089F9B84C7F41F4EF2073E08706CC808E6EAB25F8968511A7EECE",
+      "bytes": 2804
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/ChapterCameraFollow.cs",
+      "sha256": "33432C82A4695E654797A79B41ED7457FDD2EF8522393FF8BA7FC7E42F677261",
+      "bytes": 1307
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/PlayerController2D.cs",
+      "sha256": "98EFA14209B8550AE6BD936891564733B809F1A418BE0E7088E307F950B1AD45",
+      "bytes": 24486
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/ChapterHUD.cs",
+      "sha256": "0E813B252331D580DA27C7272270F0807B64F86D1786C67956AFB2F63F854780",
+      "bytes": 14032
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/AcquisitionCard.cs",
+      "sha256": "E716F010F10B86193A2814247C19AC6D0204E32CE918C09A1648FB2E0E601C03",
+      "bytes": 4846
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/GameState.cs",
+      "sha256": "1284DA6852236DDD0BB2EAEA9ECC6E11E82F90C6F72C70BFDF5C1BD46E6D2FC6",
+      "bytes": 4261
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/SatchelPages.cs",
+      "sha256": "4BBE43255A6ADEAFC69FFC78FF009F85EA8CD93DDF789A417ADE7D99721FA393",
+      "bytes": 11255
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/RelicSatchel.cs",
+      "sha256": "1F4C59AE233C797008CA94A8F5B2E5F33D84DA447E3F79502EA85FF0609955BC",
+      "bytes": 4814
+    }
+  ]
+}

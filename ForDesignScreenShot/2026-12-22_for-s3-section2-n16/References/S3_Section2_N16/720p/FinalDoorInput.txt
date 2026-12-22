@@ -1,0 +1,47 @@
+0.000 start 1280x720 Ch2_S3_TombCorridor
+0.007 key Escape
+0.265 positioned at first exit with forest and hairpin prerequisites
+1.119 pipeline UniversalRP renderer=Renderer2D rig materials=Universal Render Pipeline/2D/Sprite-Lit-Default@Default
+1.120 entry fires=0 guides=13 bank=0.890,0.815,0.889,0.895
+1.146 mark Uncollected Ch2_S3_TombCorridor pos=(65.55, -0.65) pause=False
+1.149 visible -1 (70.00, 8.30) 0/0 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=air
+2.547 positioned on gallery with three unplaced stones
+3.314 move (69.17, 8.30)
+3.315 upper 0/0 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Landing 4
+3.316 key E
+3.976 key LeftArrow
+4.234 key E
+4.493 key E
+4.752 key E
+6.462 camera at gallery (71.70, 11.13, -10.00) ortho=5.4
+6.496 mark DoorOpen Ch2_S3_TombCorridor pos=(69.17, 8.30) pause=False
+7.034 BeyondDoor 1 velocity=(0.00, 0.00)
+8.336 camera at hold (71.70, 11.13, -10.00) ortho=5.4
+8.337 held E after crossing, events=1 0/0 pin=True flower=True wall=True lit=True stones=132 placed=3 floor=Landing 4
+8.361 mark Beyond Ch2_S3_TombCorridor pos=(66.15, 8.30) pause=True
+8.883 held E + D pos=(66.15, 8.30) v=(0.00, 0.00) pause=True hud=False visible=0 fill=False
+9.397 held E + Space pos=(66.15, 8.30) v=(0.00, 0.00) pause=True hud=False visible=0 fill=False
+9.909 held E + G pos=(66.15, 8.30) v=(0.00, 0.00) pause=True hud=False visible=0 fill=False
+10.423 held E + Q pos=(66.15, 8.30) v=(0.00, 0.00) pause=True hud=False visible=0 fill=False
+10.939 held E + Escape pos=(66.15, 8.30) v=(0.00, 0.00) pause=True hud=False visible=0 fill=False
+11.391 key A
+11.652 fresh conflict A pos=(66.15, 8.30) scene=Ch2_S3_TombCorridor paused=True
+11.652 key Space
+11.912 fresh conflict Space pos=(66.15, 8.30) scene=Ch2_S3_TombCorridor paused=True
+11.913 key G
+12.172 fresh conflict G pos=(66.15, 8.30) scene=Ch2_S3_TombCorridor paused=True
+12.173 key Q
+12.433 fresh conflict Q pos=(66.15, 8.30) scene=Ch2_S3_TombCorridor paused=True
+12.434 key Escape
+12.693 fresh conflict Escape pos=(66.15, 8.30) scene=Ch2_S3_TombCorridor paused=True
+12.693 key E
+13.853 menu events=1 timescale=1 listeners=1 eventSystems=1
+13.853 key DownArrow
+14.111 menu focus Settings
+14.111 key UpArrow
+14.393 mark Menu MainMenu pos=- pause=False
+14.393 key Enter
+17.287 key Escape
+24.101 fresh core visible=8 S2 fill=False paused=False
+24.127 mark Restart Ch1_S1_Village pos=(3.50, 0.00) pause=False
+24.628 FINISHED

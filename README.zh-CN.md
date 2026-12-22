@@ -1,5 +1,40 @@
 # 妖精丘陵 The Fairy Hills · 设计仓库
 
+<!-- N17-review -->
+**截至 N17 回传 · 2026-12-22　[设计与试玩、开发与反馈、提示词图解](StoryDesign/N17_REVIEW_2026-12-22.md)**　每册有 Word 与 PDF。[Agent 接续](STORYBOARD_RESUME.md) · [实测与发布边界](TechnicalArt/N17_UNITY_REVIEW_2026-12-22.md) · [试色和 MJ 复盘](MJ_ref/Slideshow/2026-12-22_SilverEyes_N17/README.md)。工作站 N15 已发布，N16 与 N17 在原工程完成模拟复测，负责人已认可 N17 银灰瞳实机效果。
+<!-- /N17-review -->
+
+**2026-12-22　设计端 16 → 17**　[当前任务与分仓状态](STORYBOARD_RESUME.md) · [R10 分段](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R10/index.html) · [工作站 N15](CommandForAgentToInitialRun/2026-12-22_S3_Section2_N15_Unity.md)。
+
+[设计与资料总览](StoryDesign/S3_SECTION2_N15_2026-12-22.md) · [开发复核](TechnicalArt/S3_SECTION2_PRODUCTION_N15_2026-12-22.md) · [选稿与原词](MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R10/README.md)。工作站 [N15 唯一执行单](CommandForAgentToInitialRun/2026-12-22_S3_Section2_N15_Unity.md) · [04:10 接单](ForDesignScreenShot/2026-12-22_for-s3-section2-n15/00_Received.md) · [交付与发布回执](ForDesignScreenShot/2026-12-22_for-s3-section2-n15/README.md)。此前方案按日期保留。
+
+<!-- Epilogue-R01 -->
+**2026-12-21　Demo 计划改到石廊收尾。**　[当前任务](STORYBOARD_RESUME.md) · [五段尾声计划](DEMO_IMPLEMENTATION_PLAN.md)。S4 改用幻灯片表现，旧版可走门厅和自由切换视野暂缓。以下 N14 状态仍有效。
+<!-- /Epilogue-R01 -->
+
+
+<!-- N14-current -->
+**2026-12-21　石廊第二节《花落石廊》N14**　第一节 R11 与第二节 HTML 已确认。工作站已交付原工程 Play Mode，待负责人试玩和听音。从下层的落花与石刻，到上层用三枚石字开门。门厅入口暂为终点。
+
+[分段回看实机](ForDesignScreenShot/2026-12-21_for-s3-section2-n14/review.html) · [设计与试玩](StoryDesign/石廊第二节_花落石廊_设计与试玩_N14_2026-12-21.pdf) · [开发与反馈](TechnicalArt/石廊第二节_从手势到光环_开发与反馈_N14_2026-12-21.pdf) · [玩法依据](StoryDesign/S3_SECTION2_N14_2026-12-21.md) · [工程与测试](TechnicalArt/S3_SECTION2_PRODUCTION_N14_2026-12-21.md) · [提示词复盘](MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R04/N14_prompt_review.md)
+
+[全程预览](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/wall_u2_r04.html) · [直达触墙](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/wall_u2_r04_n14.html) · [直达石字](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/wall_u2_r04_pickup_n14.html) · [32 张反馈](ForDesignScreenShot/2026-12-21_for-s3-section2-r03-feedback/README.md) · [回传与待验项](ForDesignScreenShot/2026-12-21_for-s3-section2-n14/README.md)
+
+## 过往记录（按各版当时状态留档）
+<!-- /N14-current -->
+
+[项目通用开发方法，第 5 节](AGENT_PROCESS_GUIDELINES.md)　方案可修改，分开记录预览、实机和负责人确认。
+
+**石廊第二节 R01　墙还记得。** [三页蓝本](StoryDesign/石廊第二节_墙还记得_环境蓝本_R01_2026-12-20.pdf) · [Word](StoryDesign/石廊第二节_墙还记得_环境蓝本_R01_2026-12-20.docx) · [交互试排](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/index.html) · [第一组墙面提示词](MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/A_wall_discord.txt) · [剧情与尺寸](StoryDesign/S3_SECTION2_R01_2026-12-20.md)。当时尚待放大图，后续素材和工程以 N14 为准。
+
+**2026-12-20　负责人确认 R11 五项无问题。** [设计与开发记录](TechnicalArt/S3_CORRIDOR_DESIGN_R11_2026-12-20.md) · [回传导读](ForDesignScreenShot/2026-12-20_for-s3-corridor-playtest-r11/README.md) · [原速录像](ForDesignScreenShot/2026-12-20_for-s3-corridor-playtest-r11/References/S3_Corridor_Playtest_R11/Corridor_R11.mp4)。R10 试玩反馈已收齐。旧单不重发。
+
+[设计图解 PDF](TechnicalArt/石廊字幕与银簪_设计图解_R11_2026-12-20.pdf) · [Word](TechnicalArt/石廊字幕与银簪_设计图解_R11_2026-12-20.docx) · [开发过程 PDF](TechnicalArt/石廊字幕与银簪_开发过程_R11_2026-12-20.pdf) · [Word](TechnicalArt/石廊字幕与银簪_开发过程_R11_2026-12-20.docx)
+
+**2026-12-20　R11 派发记录，已回传。** [唯一执行单](CommandForAgentToInitialRun/2026-12-20_S3_Corridor_Playtest_R11_Unity.md) · [R10 试玩反馈和标注图](ForDesignScreenShot/2026-12-20_for-s3-corridor-r10-feedback/README.md) · [回传目录](ForDesignScreenShot/2026-12-20_for-s3-corridor-playtest-r11/)。R10 已完成并收到反馈，旧单勿重发。
+
+**2026-12-19　R10 已回传，待负责人试玩。** 首次拾取、四种获得卡、银簪与完整遗物滚动。[设计图解](TechnicalArt/首次拾取与遗物背包_设计图解_R10_2026-12-19.pdf) · [开发过程](TechnicalArt/首次拾取与遗物背包_开发过程_R10_2026-12-19.pdf) · [制作与验收记录](TechnicalArt/S3_CORRIDOR_DESIGN_R10_2026-12-19.md) · [接单证据](ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r10/00_Received.md) · [当前任务](STORYBOARD_RESUME.md)。以下为历史。
+
 **2026-12-19　R09 工作站已回传，待负责人试玩。** [七页图解 PDF](TechnicalArt/森林铁十字与石廊里火_设计与开发图解_R09_2026-12-19.pdf) · [Word](TechnicalArt/森林铁十字与石廊里火_设计与开发图解_R09_2026-12-19.docx) · [设计与开发记录](TechnicalArt/S3_CORRIDOR_DESIGN_R09_2026-12-19.md) · [影片时间与数据](ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r09/README.md) · [当前任务](STORYBOARD_RESUME.md) 下方为历史记录。
 
 **2026-12-18　R08 已回传，待负责人验收。**　[八页设计图解](TechnicalArt/石门、里火与银簪_设计与实测图解_R08_2026-12-18.pdf)　[可编辑 Word](TechnicalArt/石门、里火与银簪_设计与实测图解_R08_2026-12-18.docx)　[制作记录与提示词](TechnicalArt/S3_CORRIDOR_DESIGN_R08_2026-12-18.md)　[录像与实测](ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/README.md)　[当前任务](STORYBOARD_RESUME.md) 下方按日期保留旧记录。

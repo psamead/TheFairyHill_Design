@@ -1,0 +1,80 @@
+{
+  "ChapterCard.mp4": {
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "avg_frame_rate": "30/1",
+        "duration": "18.433333",
+        "nb_frames": "553"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "duration": "18.433000",
+        "nb_frames": "866"
+      }
+    ],
+    "sampledFramesInClip": 487,
+    "maxSampleGapSeconds": 0.522,
+    "decodedAudioDb": {
+      "mean_volume": "-28.1",
+      "max_volume": "-11.5"
+    }
+  },
+  "CorridorLighting.mp4": {
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "avg_frame_rate": "30/1",
+        "duration": "39.200000",
+        "nb_frames": "1176"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "duration": "39.200000",
+        "nb_frames": "1839"
+      }
+    ],
+    "sampledFramesInClip": 922,
+    "maxSampleGapSeconds": 0.113,
+    "decodedAudioDb": {
+      "mean_volume": "-25.7",
+      "max_volume": "-2.2"
+    }
+  },
+  "DoorAndRestart.mp4": {
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "avg_frame_rate": "30/1",
+        "duration": "24.500000",
+        "nb_frames": "735"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "duration": "24.500000",
+        "nb_frames": "1150"
+      }
+    ],
+    "sampledFramesInClip": 531,
+    "maxSampleGapSeconds": 0.918,
+    "decodedAudioDb": {
+      "mean_volume": "-26.5",
+      "max_volume": "-5.4"
+    }
+  }
+}

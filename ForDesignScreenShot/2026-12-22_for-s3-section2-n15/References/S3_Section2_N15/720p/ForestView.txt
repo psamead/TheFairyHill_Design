@@ -1,0 +1,28 @@
+0.001 start 1280x720 Ch1_S1b_ForestPath 0/0 pin=False flower=False wall=False lit=False stones= placed=0 floor=Ground_0.0_to_30.0
+1.255 local setup x45.6
+2.487 snap Iron 1/0 pin=False flower=False wall=False lit=False stones= placed=0 floor=Ground_44.6_to_60.0  at=(47.73, 0.00)
+2.488 key Space
+8.034 snap Queue 1/0 pin=False flower=False wall=False lit=False stones= placed=0 floor=Ground_44.6_to_60.0  at=(47.73, 0.00)
+12.721 learned=True
+12.808 snap BeforeQ 1/0 pin=False flower=False wall=False lit=False stones= placed=0 floor=Ground_44.6_to_60.0  at=(49.00, 0.00)
+12.809 key Q
+17.237 snap FP01 1/0 pin=False flower=False wall=False lit=False stones= placed=0 floor=Ground_44.6_to_60.0  at=(49.00, 0.00)
+17.238 page 0 FP01_cross_eye_v2 group=1 <align=center><color=#5A392B>The iron cross was
+a family heirloom. Niamh
+had asked Oisín to keep it safe. Opening_Fondamento size=28 color=1F2629FF lines=3 anchor=(0.330, 0.460)(0.670, 0.632) under=False hint=ANY KEY — NEXT · ESC — SKIP Opening_Fondamento size=20 color=EFE3C2DF lines=1 anchor=(0.600, 0.026)(0.972, 0.073) under=True
+17.239 key Escape
+25.874 Iron=True cleared=True unlocked=True Q=True free=True
+25.952 snap AfterQ 1/0 pin=False flower=False wall=False lit=False stones= placed=0 floor=Ground_44.6_to_60.0  at=(49.00, 0.00)
+25.953 key G
+26.512 click Memories hit=Memories
+27.055 key DownArrow
+27.312 key Enter
+28.599 snap ReplayFP01 1/0 pin=False flower=False wall=False lit=False stones= placed=0 floor=Ground_44.6_to_60.0 focus=null fills=0.00 playing=True at=(49.00, 0.00)
+28.599 page 0 FP01_cross_eye_v2 group=1 <align=center><color=#5A392B>The iron cross was
+a family heirloom. Niamh
+had asked Oisín to keep it safe. Opening_Fondamento size=28 color=1F2629FF lines=3 anchor=(0.330, 0.460)(0.670, 0.632) under=False hint=ANY KEY — NEXT · ESC — SKIP Opening_Fondamento size=20 color=EFE3C2DF lines=1 anchor=(0.600, 0.026)(0.972, 0.073) under=True
+28.600 key Escape
+29.430 snap Focus 1/0 pin=False flower=False wall=False lit=False stones= placed=0 floor=Ground_44.6_to_60.0 focus=Iron Cross fills=0.17 playing=False at=(49.00, 0.00)
+29.430 key G
+30.288 end 1/0 pin=False flower=False wall=False lit=False stones= placed=0 floor=Ground_44.6_to_60.0 paused=False
+30.289 FINISHED

@@ -1,0 +1,96 @@
+{
+  "copied": [
+    {
+      "path": "01_chapter_eyes.png",
+      "bytes": 1267944,
+      "sha256": "D061C2DFE63C51ACE54B7524A61B47A1FF45DB706AEBC4FFB3C29B85395E4B8B",
+      "source": "ForDesignScreenShot/2026-12-22_for-s3-section2-n15-feedback/01_chapter_eyes.png"
+    },
+    {
+      "path": "02_monument.png",
+      "bytes": 1257411,
+      "sha256": "69EC07109A194996ECDB1610802B07FC7D88AE0256BEF7E9DD1CD32295DEFC39",
+      "source": "ForDesignScreenShot/2026-12-22_for-s3-section2-n15-feedback/02_monument.png"
+    },
+    {
+      "path": "03_ledge.png",
+      "bytes": 1285149,
+      "sha256": "9EC8DA7A36746DCAB0EB04994D2E88995C36ED7332480979EAA541D45B09186C",
+      "source": "ForDesignScreenShot/2026-12-22_for-s3-section2-n15-feedback/03_ledge.png"
+    },
+    {
+      "path": "04_beyond.png",
+      "bytes": 1106651,
+      "sha256": "240FAC5ADBBD4DA5D48FB1BD937E1F81B17DEA1B42FA38142562EB2018107B65",
+      "source": "ForDesignScreenShot/2026-12-22_for-s3-section2-n15-feedback/04_beyond.png"
+    },
+    {
+      "path": "FairyHills_N16_preview.mp4",
+      "bytes": 5770875,
+      "sha256": "79DB444F8038CECB91EED49F8BB9B72F127D1832C9B49DF6DE448DDC3EAE8014",
+      "source": "TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R11/FairyHills_N16_preview.mp4"
+    }
+  ],
+  "existing": [
+    {
+      "path": "Assets/_Project/Data/Storyboards/Opening_Chapter1.asset",
+      "bytes": 2405,
+      "sha256": "60EA754AB2F14C1C1DCC2B74996D7E672E0418FF7FCF1A92F14954CF1DCE8B6F"
+    },
+    {
+      "path": "Assets/_Project/Resources/S3Section2/OP01_meadow_eye_v2.png",
+      "bytes": 6094661,
+      "sha256": "8A79996818010D6513C16FA22913798257A65CC404E19DEEE6C7BB92C406BCC5"
+    },
+    {
+      "path": "Assets/_Project/Resources/S3Section2/OP01_meadow_eye_v2.png.meta",
+      "bytes": 3666,
+      "sha256": "D594BD9026398905F170F90BA85E52DF0EC4DE3F0596867A32F1EDBBE65B83A4"
+    },
+    {
+      "path": "Assets/Scenes/Ch2_S3_TombCorridor.unity",
+      "bytes": 329262,
+      "sha256": "3E3EC21A81BAED6A5C54489CD5002F0363FF0FDA74017A7054E64FA79EFEDADB"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/OpeningSequencePlayer.cs",
+      "bytes": 35164,
+      "sha256": "BBC45BAAF7F52FFC6C42C595265B4EEDBB4947F0689A58A0E4861A433CD24B28"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/ChapterSceneLoader.cs",
+      "bytes": 12575,
+      "sha256": "340F949897DD7D62BB82E95701B62157C747F9E99E2C21294A8CA860BC57D0F8"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/S3CorridorLights.cs",
+      "bytes": 5334,
+      "sha256": "6672C7CC7BEB76B4C2839435888C85DB5FA017D35E5956A3B3EB5398E9F978AC"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/SectionTwo.cs",
+      "bytes": 9358,
+      "sha256": "C62155614B4AA98A8CF2B0DBED5BFAAD9011EB3DCD0796C1F222B06C2E9C82F4"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/SectionTwoPages.cs",
+      "bytes": 19360,
+      "sha256": "5D8D58E69EE3D4BD3210C16EA295A93F130C46317680D3637A0136E17E3D1C74"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/SectionTwoWorld.cs",
+      "bytes": 13333,
+      "sha256": "EDFB1D3CEE77F1F09998A2C7C67B9CC5C2502C28A3E5FE4B743C132F02D38332"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/SectionTwoProgress.cs",
+      "bytes": 3676,
+      "sha256": "9090315E4A6289A5E165CF83F608E531075557C97D9A78F560D5D2CE5FE9357C"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/AcquisitionCard.cs",
+      "bytes": 4846,
+      "sha256": "E716F010F10B86193A2814247C19AC6D0204E32CE918C09A1648FB2E0E601C03"
+    }
+  ]
+}

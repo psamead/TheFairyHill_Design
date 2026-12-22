@@ -1,0 +1,89 @@
+0.000 start 1280x720 Ch2_S2_TombEntrance 0/0 pin=False
+2.893 snap Grass 1/0 pin=False  at=(9.50, -0.26)
+2.894 key Space
+4.027 snap GrassAfter 1/0 pin=False  at=(9.50, -0.26)
+6.820 move (22.38, 1.31)
+6.820 key G
+7.078 click Memories hit=Memories
+7.713 snap One 5/0 pin=False focus=Memories fills=0.00 playing=False at=(22.38, 1.31)
+7.713 key DownArrow
+8.064 snap OneKey 5/0 pin=False focus=Iron Cross fills=0.17 playing=False at=(22.38, 1.31)
+8.444 key Enter
+9.513 snap IronReplay 5/0 pin=False focus=null fills=0.00 playing=True at=(22.38, 1.31)
+9.514 key Escape
+10.324 snap EscReturn 5/0 pin=False focus=Iron Cross fills=0.17 playing=False at=(22.38, 1.31)
+10.324 key G
+20.346 snap Cold 5/0 pin=False  at=(2.70, 0.01)
+20.348 page 0 S3_corridor_01b_U3_cold_v1 group=1 The iron cross Opening_Fondamento size=36 color=655642FF lines=1 anchor=(0.140, 0.210)(0.440, 0.270) under=False hint=ANY KEY — NEXT · ESC — SKIP Opening_Fondamento size=20 color=F1C1A2FF lines=1 anchor=(0.600, 0.026)(0.972, 0.073) under=True
+20.349 split began to glow. Opening_Fondamento size=36 color=655642FF lines=1 anchor=(0.520, 0.210)(0.850, 0.270) under=False gold=0.12
+22.210 snap White 5/0 pin=False  at=(2.70, 0.01)
+22.211 page 0 S3_corridor_01b_U3_cold_v1 group=0 The iron cross Opening_Fondamento size=36 color=655642FF lines=1 anchor=(0.140, 0.210)(0.440, 0.270) under=False hint=ANY KEY — NEXT · ESC — SKIP Opening_Fondamento size=20 color=F1C1A2FF lines=1 anchor=(0.600, 0.026)(0.972, 0.073) under=True
+22.211 split began to glow. Opening_Fondamento size=36 color=655642FF lines=1 anchor=(0.520, 0.210)(0.850, 0.270) under=False gold=0.12
+26.923 snap Stones 5/0 pin=False  at=(2.70, 0.01)
+26.924 page 2 S3_02_BlueFire_U4_R02 group=1 Then the stones lit up. Fondamento SDF size=42 color=EFE3C2FF lines=1 anchor=(0.065, 0.415)(0.415, 0.525) under=True hint=ANY KEY — NEXT · ESC — SKIP Fondamento SDF size=20 color=EFE3C2DF lines=1 anchor=(0.600, 0.026)(0.972, 0.073) under=True
+34.738 snap Fire 5/1 pin=False  at=(6.06, 0.11)
+34.739 key Space
+35.882 snap FireAfter 5/1 pin=False  at=(6.06, 0.11)
+36.705 move (9.08, -0.45)
+37.877 land (15.11, 0.29) True
+38.365 move (16.04, -1.32)
+39.536 land (19.80, 0.29) True
+40.576 move (21.60, -0.40)
+40.666 snap Ground 5/3 pin=False  at=(21.60, -0.40)
+40.666 ground S3_Oisin_hairpin_r06_composite_v1 root=(23.80, -0.22, 0.00) rotation=(0.00, 0.00, 289.00) flash=(794.58, 167.75, 10.00)
+41.707 move (22.94, -0.40)
+41.798 snap Near 5/3 pin=False  at=(22.94, -0.40)
+42.401 key E
+44.611 snap Card 5/3 pin=True  at=(22.94, -0.40)
+44.612 first S3_HM_01_Relic_R08 One petal was always shorter. Fondamento SDF size=44 color=EFE3C2FF lines=1 anchor=(0.000, 0.000)(1.000, 1.000) under=False hint=ANY KEY — NEXT · ESC — SKIP Fondamento SDF size=23 color=EFE3C2FF lines=1 anchor=(0.000, 0.000)(1.000, 1.000) under=True
+45.092 key Space
+46.557 snap Made 5/3 pin=True  at=(22.94, -0.40)
+46.558 first S3_HM_02_Painting_R08 I made it for her. Fondamento SDF size=45 color=EFE3C2FF lines=1 anchor=(0.000, 0.000)(1.000, 1.000) under=True hint=ANY KEY — NEXT · ESC — SKIP Fondamento SDF size=20 color=EFE3C2DF lines=1 anchor=(0.600, 0.026)(0.972, 0.073) under=True
+50.267 snap Liked 5/3 pin=True  at=(22.94, -0.40)
+50.268 first S3_HM_03_Wearing_R08 She liked it that way. Fondamento SDF size=45 color=EFE3C2FF lines=1 anchor=(0.000, 0.000)(1.000, 1.000) under=True hint=ANY KEY — NEXT · ESC — SKIP Fondamento SDF size=20 color=EFE3C2DF lines=1 anchor=(0.600, 0.026)(0.972, 0.073) under=True
+54.597 move (25.07, -0.40)
+55.178 move (23.50, -0.40)
+55.179 key E
+55.521 snap Recross 5/3 pin=True  at=(23.50, -0.40)
+55.521 pin active=False
+55.521 key G
+56.353 snap Pair 5/3 pin=True focus=Memories fills=0.00/0.00 playing=False at=(23.50, -0.40)
+56.354 click Relics hit=Relics
+57.775 wheel -1 = 1.743862E-07
+57.854 snap RelicsBottom 5/3 pin=True focus=Relics fills= playing=False at=(23.50, -0.40)
+58.729 wheel 1 = 1
+58.809 snap RelicsTop 5/3 pin=True focus=Relics fills= playing=False at=(23.50, -0.40)
+58.810 click Memories hit=Memories
+59.353 stationary pointer Iron Cross
+59.731 snap Reenter 5/3 pin=True focus=Memories fills=0.00/0.00 playing=False at=(23.50, -0.40)
+59.732 key DownArrow
+60.065 snap First 5/3 pin=True focus=Iron Cross fills=0.17/0.00 playing=False at=(23.50, -0.40)
+60.066 move Silver Hairpin hit=Silver Hairpin
+60.685 snap Hover 5/3 pin=True focus=Silver Hairpin fills=0.00/0.17 playing=False at=(23.50, -0.40)
+60.685 key UpArrow
+61.240 snap Keyboard 5/3 pin=True focus=Iron Cross fills=0.17/0.00 playing=False at=(23.50, -0.40)
+61.241 move Silver Hairpin hit=Silver Hairpin
+61.782 exit Silver Hairpin hit=Silver Hairpin
+62.402 snap Exit 5/3 pin=True focus=Memories fills=0.00/0.00 playing=False at=(23.50, -0.40)
+62.403 click Silver Hairpin hit=Silver Hairpin
+63.627 snap ReplayMade 5/3 pin=True focus=null fills=0.00/0.00 playing=True at=(23.50, -0.40)
+63.628 page 0 S3_HM_02_Painting_R08 group=1 <align=center>I made it for her. Opening_Fondamento size=45 color=EFE3C2FF lines=1 anchor=(0.045, 0.221)(0.377, 0.281) under=True hint=ANY KEY — NEXT · ESC — SKIP Opening_Fondamento size=20 color=EFE3C2DF lines=1 anchor=(0.600, 0.026)(0.972, 0.073) under=True
+67.151 snap ReplayLiked 5/3 pin=True focus=null fills=0.00/0.00 playing=True at=(23.50, -0.40)
+67.151 page 1 S3_HM_03_Wearing_R08 group=1 <align=center>She liked it that way. Opening_Fondamento size=45 color=EFE3C2FF lines=1 anchor=(0.609, 0.261)(0.942, 0.320) under=True hint=ANY KEY — NEXT · ESC — SKIP Opening_Fondamento size=20 color=EFE3C2DF lines=1 anchor=(0.600, 0.026)(0.972, 0.073) under=True
+71.002 snap Back 5/3 pin=True focus=Silver Hairpin fills=0.00/0.17 playing=False at=(23.50, -0.40)
+71.003 key G
+71.742 key G
+72.578 snap Reopen 5/3 pin=True focus=Memories fills=0.00/0.00 playing=False at=(23.50, -0.40)
+72.578 key G
+73.814 move (25.29, -0.40)
+73.902 snap Restored 5/3 pin=True  at=(25.29, -0.40)
+87.289 snap PreSkip 5/3 pin=True  at=(2.70, 0.01)
+87.289 page 0 S3_corridor_01b_U3_cold_v1 group=1 The iron cross Opening_Fondamento size=36 color=655642FF lines=1 anchor=(0.140, 0.210)(0.440, 0.270) under=False hint=ANY KEY — NEXT · ESC — SKIP Opening_Fondamento size=20 color=F1C1A2FF lines=1 anchor=(0.600, 0.026)(0.972, 0.073) under=True
+87.289 split began to glow. Opening_Fondamento size=36 color=655642FF lines=1 anchor=(0.520, 0.210)(0.850, 0.270) under=False gold=0.12
+87.290 key Escape
+88.200 snap Skipped 5/3 pin=True  at=(2.70, 0.01)
+88.201 skip returned pin active=False insert=False
+89.053 move (5.84, 0.09)
+89.139 snap Moved 5/3 pin=True  at=(5.84, 0.09)
+89.742 end 5/3 pin=True paused=False
+89.742 FINISHED

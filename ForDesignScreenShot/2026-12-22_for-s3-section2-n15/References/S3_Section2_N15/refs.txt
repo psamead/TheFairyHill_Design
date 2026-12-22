@@ -1,0 +1,5 @@
+HM02 S3_HM_02_Painting_R08 -> HM02_paint_eye_v2 (5824.00, 3264.00)
+HM03 S3_HM_03_Wearing_R08 -> HM03_wear_eye_v2 (5824.00, 3264.00)
+OP01 OP01_MJ_r04_U4_upscale_candidate_v1 -> OP01_meadow_eye_v2 (2912.00, 1632.00)
+OP03 OP03_U1_duo_layout_v6 -> OP03_chase_eye_v2 (2912.00, 1632.00)
+FP01 FP01_U3_cross_entrusted_composite_v4 -> FP01_cross_eye_v2 (2912.00, 1632.00)

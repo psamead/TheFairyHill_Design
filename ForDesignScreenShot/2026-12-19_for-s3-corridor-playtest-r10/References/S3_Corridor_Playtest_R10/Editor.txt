@@ -1,0 +1,33 @@
+Command	Success	Result	Parameters
+eval	true	{"output":null,"diagnostics":[],"success":true,"result":"10 -> 3"}	{"code":"var view=UnityEditor.EditorWindow.GetWindow(System.Type.GetType(\"UnityEditor.GameView,UnityEditor\"));var info=view.GetType().GetProperty(\"selectedSizeIndex\",System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.Public);var old=info.GetValue(view);info.SetValue(view,3);view.Focus();return old+\" -> \"+info.GetValue(view);"}
+
+Command	Success	Result	Parameters
+eval	true	{"output":null,"diagnostics":[],"success":true,"result":"MainMenu"}	{"code":"var s=UnityEngine.SceneManagement.SceneManager.GetActiveScene(); if(!s.isDirty && !UnityEditor.EditorApplication.isPlaying && UnityEngine.SceneManagement.SceneManager.sceneCount==1)UnityEditor.SceneManagement.EditorSceneManager.OpenScene(\"Assets/Scenes/MainMenu.unity\");return UnityEngine.SceneManagement.SceneManager.GetActiveScene().name;"}
+
+Command	Success	Result	Parameters
+eval	true	{"output":null,"diagnostics":[],"success":true,"result":"scenes=1 active=MainMenu dirty=False play=False shaderErrors=False"}	{"code":"var s=UnityEngine.SceneManagement.SceneManager.GetActiveScene();return \"scenes=\"+UnityEngine.SceneManagement.SceneManager.sceneCount+\" active=\"+s.name+\" dirty=\"+s.isDirty+\" play=\"+UnityEditor.EditorApplication.isPlaying+\" shaderErrors=\"+UnityEditor.ShaderUtil.ShaderHasError(UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.Shader>(\"Assets/_Project/Shaders/FireCard.shader\"));"}
+
+12
+
+sampledUtc        : 12/19/2026 7:34:34 AM
+ageMs             : 129
+compilationFailed : False
+compiling         : False
+consoleErrors     : 0
+consoleWarnings   : 4
+consoleLogs       : 3
+seeded            : True
+
+
+Failed to collect Windows signature for C:\Users\Administrator\.unity\relay\relay_win.exe: Input data cannot be coded as a valid certificate.
+Failed to collect Windows signature for C:\Users\Administrator\.unity\relay\relay_win.exe: Input data cannot be coded as a valid certificate.
+Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus.
+Failed to collect Windows signature for C:\Users\Administrator\AppData\Local\OpenAI\Codex\bin\d548e7a364c983ca\codex.exe: Input data cannot be coded as a valid certificate.
+Failed to collect Windows signature for C:\Users\Administrator\AppData\Local\OpenAI\Codex\bin\d548e7a364c983ca\codex.exe: Input data cannot be coded as a valid certificate.
+Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus.
+Editor is already in edit mode
+Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus.
+Iron Cross revealed at (48.50, 0.53) (distance 2.93).
+Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus.
+Iron Cross revealed at (48.50, 0.53) (distance 2.93).
+Iron Cross revealed at (48.50, 0.53) (distance 2.95).

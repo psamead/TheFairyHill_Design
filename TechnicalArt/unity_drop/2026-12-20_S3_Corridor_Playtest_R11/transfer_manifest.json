@@ -1,0 +1,144 @@
+{
+  "order": "2026-12-20_S3_Corridor_Playtest_R11_Unity.md",
+  "copied": [
+    {
+      "path": "2026-12-20_S3_Corridor_Playtest_R11_Unity.md",
+      "sha256": "D8BA3FFF159A47C653717A2D5C94B3CD1CE45187DC21B60DD09073A992A9F71A",
+      "bytes": 8032
+    },
+    {
+      "path": "Art/S3_Oisin_hairpin_r06_composite_v1.png",
+      "sha256": "013609F3732C207D8FBE4CFDF64268F0A50B8D955C97F9D5E05A656460AEC14F",
+      "bytes": 677577
+    },
+    {
+      "path": "README.md",
+      "sha256": "915B36437EB912A38389125C5CE6861E6C5A3020EAFB9F7F52E61B61251441FB",
+      "bytes": 1004
+    },
+    {
+      "path": "Review/Originals/10.PNG",
+      "sha256": "8ADD82FE8FD1464F80EE1E123C1EF4563AF933C1CC188122D1FAD9A7B7CAFDC2",
+      "bytes": 792010
+    },
+    {
+      "path": "Review/Originals/10a_hint.png",
+      "sha256": "2F8B8D055FB3962097B1BB7413AAD9E30B6361A49698DF1C537B12C2122B8C07",
+      "bytes": 12857
+    },
+    {
+      "path": "Review/Originals/10b_caption.png",
+      "sha256": "FAAFDEACC70D991BC4FFA4AC6BF9D4F7B88F620FD333F735AA3E0E7B82677DBC",
+      "bytes": 15668
+    },
+    {
+      "path": "Review/Originals/11.PNG",
+      "sha256": "61EAAE09C33377E3679D2AF7303006EE07C8B4F875B5BA6AC1224B2D81BF03A2",
+      "bytes": 724154
+    },
+    {
+      "path": "Review/Originals/12.PNG",
+      "sha256": "7B57B7E4939C1CAB89393E8C26D8E6FAC088E3A3D666D6A2CADB9652FF6DE7C4",
+      "bytes": 1122611
+    },
+    {
+      "path": "Review/Originals/13.PNG",
+      "sha256": "E9809821921471DBF534E6A78117D8BD9BA3CB0CFC57E42BBB859C3EEA1B4555",
+      "bytes": 895188
+    },
+    {
+      "path": "Review/Originals/15.PNG",
+      "sha256": "9CB2BF05F5D4F689CB616A8AF6213F830DDCE952D18113ABB53274654A249666",
+      "bytes": 1218907
+    },
+    {
+      "path": "Review/Originals/16.PNG",
+      "sha256": "D36E7C4B04877175D6A82E885C65702B72A5C07E89DDB86BCB0F01DCA54939CC",
+      "bytes": 1481481
+    },
+    {
+      "path": "Review/Originals/16b_clipboard.png",
+      "sha256": "59F1DCB091CE4DF6A877A8AC57DAFE535EC68F0232EF74240B5752C4BE7A9613",
+      "bytes": 1442805
+    },
+    {
+      "path": "Review/Originals/17.PNG",
+      "sha256": "6095D4C8E21CDAE29A88DA8E4BF3D1821B395BCC2EEE148F7242C61B8312161A",
+      "bytes": 1449080
+    },
+    {
+      "path": "Review/Originals/17b_clipboard.png",
+      "sha256": "C39D3B660805C07410A82242AC785A9DC12DAFD55B80A9C5B5C91F4B9DA4F972",
+      "bytes": 1389699
+    },
+    {
+      "path": "Review/README.md",
+      "sha256": "FCEF44A1C635B7404DFDE534306B96FEA164615F1E1407204008D19368FCA1F9",
+      "bytes": 1522
+    },
+    {
+      "path": "Review/sources.csv",
+      "sha256": "B9BC9D780ABD45A06136EFF121C11532BE8EF43AD6D9AC15D2D48E80FE2E11D5",
+      "bytes": 1214
+    },
+    {
+      "path": "Rules/SLIDESHOW_PRODUCTION_RULES.md",
+      "sha256": "456E1AA36071D7ECC17ECE42DC60D281294DC4789D5C11BF08BDC9B229ACF4D5",
+      "bytes": 4337
+    }
+  ],
+  "existing": [
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/TombCorridorSequence.cs",
+      "sha256": "ED57BB813B94DB634F5E1B1DA83A63D471BF49F85AE51BD7545628D62C60717C"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/SatchelPages.cs",
+      "sha256": "43CE2075064B47BA8D58C2B23F61808C7C119BB756842E8F0999D368AB9B25A2"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/RelicSatchel.cs",
+      "sha256": "7F61C12449521F0D070B7BC28A35164A40163CDD6D92755F5D9820FB2FCA46A7"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/OpeningSequencePlayer.cs",
+      "sha256": "42DCF44AB74B0858A56FCB0CDB60F3F0731CA918D1F4B1BA653415F21E3405FD"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/OpeningSequenceData.cs",
+      "sha256": "CB409F4AEF4601934AD8936B5D3B0A789698A0BACA296D8D9DB38EFFF68761D8"
+    },
+    {
+      "path": "Assets/_Project/Resources/FirstIronPulseStory.asset",
+      "sha256": "D9685D20AE0649D77ED86B9A69786DF97660ED3EF5A04429E753852B0A480296"
+    },
+    {
+      "path": "Assets/_Project/Resources/RelicSatchel.prefab",
+      "sha256": "4D6B2C16422C165A375FB3A16443FCE944FD0F6C19AB2C407C340E466018A580"
+    },
+    {
+      "path": "Assets/_Project/Data/Storyboards/S3_CorridorStory.asset",
+      "sha256": "710A970D10A24B7B2678F8A36CAA58C4B4D98F45AAAA25C06E60355BFEB08F9C"
+    },
+    {
+      "path": "Assets/_Project/Data/Storyboards/S3_HairpinReplay.asset",
+      "sha256": "B6ACE5E8A7A7C90B4F884331B1E447FF474497879E926A969C85BDE25EAD583C"
+    },
+    {
+      "path": "Assets/_Project/Art/Backgrounds/S3_TombCorridor/Hairpin.png",
+      "sha256": "5F0431337F88C51A9105883B48BC55EBC620A97621359B7D45268A2F5312C9FD"
+    },
+    {
+      "path": "Assets/_Project/Art/Storyboards/S3_Hairpin_Memory/S3_HM_01_Relic_R08.png",
+      "sha256": "CA6796CE85D57DA1DB92DF34F495BAFCBE67FB3599BAC629EA14D93B6CF09C91"
+    },
+    {
+      "path": "Assets/Editor/Chapter1/TombCorridorBuilder.cs",
+      "sha256": "DAD54E494274A398A192FE9BC0D96DF39D124D1CFC25C219C1FB68D86317CADC"
+    },
+    {
+      "path": "Assets/Scenes/Ch2_S3_TombCorridor.unity",
+      "sha256": "3A6E2549750A2D168A5C83ED715EAC8E6751A3EDA30A8AC148DFEF99B68C3335"
+    }
+  ]
+}

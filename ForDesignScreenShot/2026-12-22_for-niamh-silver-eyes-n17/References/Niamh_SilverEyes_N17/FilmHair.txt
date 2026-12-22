@@ -1,0 +1,30 @@
+0.000 start 1920x1080 Ch2_S3_TombCorridor
+0.005 audio 48000 Stereo
+0.007 key Escape
+0.267 positioned at hairpin x=23.28 with prior forest prerequisites
+1.019 key E
+2.979 key Space
+4.155 hairpin HM02_paint_eye_v2 I made it for her.
+4.389 mark HM02 Ch2_S3_TombCorridor pos=(23.28, -0.40) pause=False
+4.389 key Space
+5.559 hairpin HM03_wear_eye_v2 She liked it that way.
+5.818 mark HM03 Ch2_S3_TombCorridor pos=(23.28, -0.40) pause=False
+5.819 key Space
+6.826 key G
+7.396 click Memories hit=Memories
+7.941 key DownArrow
+8.200 key DownArrow
+8.501 key Enter
+9.862 story HM02_paint_eye_v2 caption=<align=center>I made it for her. page=0 fade=replay overlay
+9.864 focus=null fills=0.00/0.00 playing=True
+10.127 mark ReplayHM02 Ch2_S3_TombCorridor pos=(23.28, -0.40) pause=True
+10.128 key Space
+11.491 story HM03_wear_eye_v2 caption=<align=center>She liked it that way. page=1 fade=replay overlay
+11.491 focus=null fills=0.00/0.00 playing=True
+11.756 mark ReplayHM03 Ch2_S3_TombCorridor pos=(23.28, -0.40) pause=True
+11.757 key Escape
+12.712 focus=Silver Hairpin fills=0.00/0.17 playing=False
+12.712 key G
+13.746 restored movement x=23.28 -> 22.04801 pause=False free=True
+14.294 saved 308 failures 0 time 14.2377477999835 mixBytes 5459912
+14.299 FINISHED

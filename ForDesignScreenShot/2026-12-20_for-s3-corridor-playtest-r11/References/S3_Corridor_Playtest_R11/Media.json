@@ -1,0 +1,27 @@
+{
+  "samples": 2175,
+  "end": 75.13007,
+  "maxGap": 0.11265099999999961,
+  "audioSeconds": 75.15733333333333,
+  "peak": 0.6703125238418579,
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "avg_frame_rate": "30/1",
+      "duration": "75.133333",
+      "nb_frames": "2254"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "avg_frame_rate": "0/0",
+      "duration": "75.133000",
+      "nb_frames": "3523"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+0.000 start 1920x1080 Ch2_S3_TombCorridor
+0.005 audio 48000 Stereo
+0.092 key Escape
+0.385 key Escape
+0.643 positioned at first exit with forest and hairpin prerequisites
+1.642 pipeline UniversalRP renderer=Renderer2D rig materials=Universal Render Pipeline/2D/Sprite-Lit-Default@Default
+1.643 entry fires=0 guides=13 bank=0.876,0.814,0.897,0.895
+1.702 mark Uncollected Ch2_S3_TombCorridor pos=(65.55, -0.65) pause=False
+1.710 visible -1 (70.00, 8.30) 0/0 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Landing 4
+3.104 positioned on gallery with three unplaced stones
+3.863 move (69.17, 8.30)
+3.864 upper 0/0 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Landing 4
+3.864 key E
+4.524 key LeftArrow
+4.782 key E
+5.039 key E
+5.297 key E
+7.008 camera at gallery (71.70, 11.13, -10.00) ortho=5.4
+7.057 mark DoorOpen Ch2_S3_TombCorridor pos=(69.17, 8.30) pause=False
+7.602 BeyondDoor 1 velocity=(0.00, 0.00)
+8.907 camera at hold (71.70, 11.13, -10.00) ortho=5.4
+8.907 held E after crossing, events=1 0/0 pin=True flower=True wall=True lit=True stones=132 placed=3 floor=Landing 4
+8.954 mark Beyond Ch2_S3_TombCorridor pos=(66.15, 8.30) pause=True
+9.467 held E + D pos=(66.15, 8.30) v=(0.00, 0.00) pause=True hud=False visible=0 fill=False
+9.996 held E + Space pos=(66.15, 8.30) v=(0.00, 0.00) pause=True hud=False visible=0 fill=False
+10.509 held E + G pos=(66.15, 8.30) v=(0.00, 0.00) pause=True hud=False visible=0 fill=False
+11.030 held E + Q pos=(66.15, 8.30) v=(0.00, 0.00) pause=True hud=False visible=0 fill=False
+11.545 held E + Escape pos=(66.15, 8.30) v=(0.00, 0.00) pause=True hud=False visible=0 fill=False
+11.996 key E
+13.169 menu events=1 timescale=1 listeners=1 eventSystems=1
+13.169 key DownArrow
+13.432 menu focus Settings
+13.434 key UpArrow
+13.740 mark Menu MainMenu pos=- pause=False
+13.741 key Enter
+17.104 key Escape
+23.935 fresh core visible=8 S2 fill=False paused=False
+23.980 mark Restart Ch1_S1_Village pos=(3.50, 0.00) pause=False
+24.532 saved 531 failures 0 time 24.4740354999958 mixBytes 9417760
+24.535 FINISHED

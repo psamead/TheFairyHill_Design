@@ -1,0 +1,84 @@
+# R10 delivery · 19 December 2026
+
+Implemented the short pin, scrollable full relics, shared acquisition backdrop and independent first discoveries. Verified in the original Unity Editor at 1080p and 720p. MainMenu and Game View restored. Zero Console errors. Four warnings are covered in the report. Kept all implementation work local without staging, commit, push or LFS operations.
+
+See [the report](S3_Corridor_Playtest_R10.md) for directed inputs, temporary state, event times and checks. Watch [Village](References/S3_Corridor_Playtest_R10/Village.mp4), [Forest](References/S3_Corridor_Playtest_R10/Forest.mp4) and [Corridor](References/S3_Corridor_Playtest_R10/Corridor.mp4).
+
+No requested recording is missing. The corridor listener track ends about 0.25 s before the video and has a silent tail. Exact sync, a standalone build and long-term profiling are unverified. Owner review remains open for the images, UI feel, timing and sound.
+
+
+Verified 73 files (105320730 bytes) by size and SHA-256 on 2026-12-19T15:35:33.322983.
+
+    dcf73ad5c39c41c8a62faf3f425f02a77a631169bd866e4d07659fdc77e15471  S3_Corridor_Playtest_R10.md
+    c531922400b678de82c85079e0e23efd29843c53b26c284248a236265b028bd3  References/S3_Corridor_Playtest_R10/Changes.csv
+    e4aca8505bc6d455e13567df93ac2e8c8861b2a8386c2fb2cd01da9078eb9075  References/S3_Corridor_Playtest_R10/Corridor.mp4
+    3ad9f15dc9cb3681ab193047a33d458864e6febaa29a4b479e430fd043ad6cec  References/S3_Corridor_Playtest_R10/Corridor.txt
+    a8f30791f3671c5a506c7f0e3893e57e62b474dda2d505e964247d8970857fa6  References/S3_Corridor_Playtest_R10/Corridor_BothTop.jpg
+    92fdce0221521fe5ea4e80d240a24dbf5b45702295a0b7269c770f273b92d57f  References/S3_Corridor_Playtest_R10/Corridor_Closed.jpg
+    d379ca758adfb685ef41a2312d19d1f659182f77e42a15246fa0295434024b7f  References/S3_Corridor_Playtest_R10/Corridor_DragTop.jpg
+    a691b709ef8f6526c0ac3c1c8a4a96e98d01f1e52b5dd90612198815c0727354  References/S3_Corridor_Playtest_R10/Corridor_Fire.jpg
+    fb0e614d537ba6e93c08a98bc411f617f42b19a478fbc01e4bff317e0f54a5ef  References/S3_Corridor_Playtest_R10/Corridor_FireAfter.jpg
+    7e15ba52c1e265a279da3e6c54f429ab8ea051d7847a599ba24840637c1fc2a8  References/S3_Corridor_Playtest_R10/Corridor_Five.jpg
+    0f2339128a437155c37e9a06af23e78dc8d6defac0b3804864ef72de45dae306  References/S3_Corridor_Playtest_R10/Corridor_HM03.jpg
+    8a03b00f42711d57f9e24cf2d67967a68aea40f9135f830cc2cd85c3fe85f9e0  References/S3_Corridor_Playtest_R10/Corridor_Lit.jpg
+    87b2049baebfcb15c1fa44e44305338670163086bc4edb9a171bb602a825a8f1  References/S3_Corridor_Playtest_R10/Corridor_Memories.jpg
+    cc22707055029af8b254ebbfd5bb3c663060fb397581cd1e00a30c27d7859977  References/S3_Corridor_Playtest_R10/Corridor_Pin.jpg
+    144de1e43071a9b4460e1ed14282b2e98a573af4f62f4fb8c10a06272c29efe6  References/S3_Corridor_Playtest_R10/Corridor_PinAfter.jpg
+    e0a4c99673346bb9f793d8792e16d9cd3369120cdb835e3c4a962f04896cfa0d  References/S3_Corridor_Playtest_R10/Corridor_Repeat.jpg
+    892286fd87ee86f9aad817dfb9c9d44de7d4a34c98073dafc7a01a42fd449da5  References/S3_Corridor_Playtest_R10/Corridor_Replay0.jpg
+    b84786aeba5f159d7355dfa42d926977e537646f959ace3a4cf59a4c30d18ca6  References/S3_Corridor_Playtest_R10/Corridor_Replay1.jpg
+    f865567e794b4301f2132fda03fa0f3b73b952d6c94e6064850cedcc95a0e5db  References/S3_Corridor_Playtest_R10/Corridor_Revisit.jpg
+    8b75d0aef7f5dfb08c00ef43e5b76c25a03b2175ee225d5b4b3af297f0b9dc11  References/S3_Corridor_Playtest_R10/Corridor_Six.jpg
+    f63ef689140360ecfb9da9b2a0c86f488c0b209d44aba4445205c08a159e49b8  References/S3_Corridor_Playtest_R10/Corridor_Three.jpg
+    7d959d8a266df34e7e08cccb12d0c5ed9b4e9ba1f9efc0d92fbf9d74db30c066  References/S3_Corridor_Playtest_R10/Corridor_Two.jpg
+    b0c0138aa5ff398aaa5cddf2ce83f35b40ee07818670c6c48e609c5cf258c27f  References/S3_Corridor_Playtest_R10/Corridor_WheelBottom.jpg
+    83a1a5ee74e7ae47ecb039fae24e8119d2b5a4db8bcd3c9238661f555093fc47  References/S3_Corridor_Playtest_R10/Editor.txt
+    887b12d0e1cc853fd149d44bdd26f8c46007d51f28cb2b83c0c04c9846a3e360  References/S3_Corridor_Playtest_R10/Forest.mp4
+    32418888d3871c5973b9448fcfbe83393331dde5cb5aff586f32fac99812e9fc  References/S3_Corridor_Playtest_R10/Forest.txt
+    18e3256082309052cb4951febe1b87cbf120bfb840dd14b24e33a7fff07104d9  References/S3_Corridor_Playtest_R10/Forest_FP02.jpg
+    9a6efb18b7fd044a944fdb54996dd3afefe68038ab77a3e272b0625997933f4a  References/S3_Corridor_Playtest_R10/Forest_Iron.jpg
+    7e8804d460d1f9f6bdc29b02a3d9a57872a510b25779b1b28b298196e6e49384  References/S3_Corridor_Playtest_R10/Forest_IronAfter.jpg
+    bef15c7cb8ae389cc8357cbb207c907b76ac93c6cf020eb889e9f04d460f765a  References/S3_Corridor_Playtest_R10/Forest_Returned.jpg
+    1dc8bef6a0065c7a377abf4ccf86d72fc9cbf97eb8f7bb4a87540f807444d1f7  References/S3_Corridor_Playtest_R10/Forest_Single.jpg
+    593224d3d34b73c61a3b6731c7d619d78530f48c9c6a3049ad4f47ca6f3043c9  References/S3_Corridor_Playtest_R10/Forest_Trail.jpg
+    3b3312106aa16aba8f72d58ca7d5a31b565d9cf65a43ea5f89d40801e4e2ef8c  References/S3_Corridor_Playtest_R10/Intake.csv
+    06a4e30aca30451ca1b476c4223a89edeb1c5eed0351230fb8b1e5ba83b11b4d  References/S3_Corridor_Playtest_R10/Media.json
+    c98f77d650b49c17f0e49cbc9db4bcdd9618e6070e903044f49d9df1b52a610b  References/S3_Corridor_Playtest_R10/Nested.txt
+    3c4035de57e911e748044bac7a0eadd8d31e7ba344eae099f41cc4ca8b0a51cb  References/S3_Corridor_Playtest_R10/Nested_First.png
+    4c685302d0eb012f344e8e8064ec1b7cc13788c131273d74bb6a290551ac2509  References/S3_Corridor_Playtest_R10/Nested_SecondAfter.png
+    e92ef9db3c98e82b18d9ce2cb22d66afb025fc0d120829e7dea91e55248815f4  References/S3_Corridor_Playtest_R10/SHA256SUMS.txt
+    2d69637ecf984d47ed85cc025105ff0b13c67add47182b72f5597032f13bf254  References/S3_Corridor_Playtest_R10/SmallForest.txt
+    e5a2fee99a766f149201096de335b531418fc29112468b8917f574dcc59e1f9d  References/S3_Corridor_Playtest_R10/SmallForest_FP02.png
+    ce53c39da93caadacb4c00be7a39e22b81c6338ea7875ef70fe1d200542eb475  References/S3_Corridor_Playtest_R10/SmallForest_Iron.png
+    142ba195032a9e7f6e215bdc6230a6ac3ff4d30c5b995efb7df6b9be084d7170  References/S3_Corridor_Playtest_R10/SmallForest_Returned.png
+    bd26b2067cfcaf6cd39e3dfebfb855bc6a45094da1c39b5e9e8551eb95a13840  References/S3_Corridor_Playtest_R10/SmallForest_Single.png
+    d25e54c6d806c53170a2e2106cacd6ab53acefedcf364b65a16644773509a9e1  References/S3_Corridor_Playtest_R10/SmallS3.txt
+    1009dfdbbcc6301095965c6bb90e33016641b5edc2a2e962725bd4f67125104b  References/S3_Corridor_Playtest_R10/SmallS3_BothTop.png
+    6ea2185c6b318ca85623dcbaa1764b0e8b5bb6de8daeca18cd08cf3b4b536979  References/S3_Corridor_Playtest_R10/SmallS3_DragBottom.png
+    741a5d6ff76045def7487130d4d73f1145fca0ed4c6b7f7ab6cc885abc4a68e6  References/S3_Corridor_Playtest_R10/SmallS3_Fire.png
+    6a215ab0860e02d53f5ded510e8d7ea9d6c1d1bfcfd4dca3580468776e595bcd  References/S3_Corridor_Playtest_R10/SmallS3_FireAfter.png
+    46fd6126f22e8f7fb20279a8d85b90b9303c650b27123fecdcf1605b664c822e  References/S3_Corridor_Playtest_R10/SmallS3_HM03.png
+    8b23cf73a188565b1857ce14248a9b2f423e8530199acf2d894fe5c3368d5e25  References/S3_Corridor_Playtest_R10/SmallS3_Lit.png
+    fc6728334336fc634d3a285be0d2a4ff21cfcf44f3f1a8a2f0cf445d62ba262d  References/S3_Corridor_Playtest_R10/SmallS3_Memories.png
+    be3f07b0632092a2ee3d845328154f4c321071376580e91ab05e50c12c2b9c79  References/S3_Corridor_Playtest_R10/SmallS3_Pin.png
+    9fd28ee46bf177a590f367c4864a90204babe70c78783c8cafd37b85a5c9f49d  References/S3_Corridor_Playtest_R10/SmallS3_PinAfter.png
+    6b20bb10ce01892aed8b79095477d94a8003c0ccadf75a862a20b94831420d91  References/S3_Corridor_Playtest_R10/SmallS3_Replay0.png
+    bfffa49a362a44991f14ee60f3fe4a017e221f384193aba2d59ca90a2192e69d  References/S3_Corridor_Playtest_R10/SmallS3_Replay1.png
+    35f67ed95865a7100d95b3dcc087451442a58d8327c21021edd7d5c5e9436f52  References/S3_Corridor_Playtest_R10/SmallS3_Revisit.png
+    05a1c85c5d54bd37289c4ec78e754860ae72e002dda2a7e37b878a9a317869b5  References/S3_Corridor_Playtest_R10/SmallS3_Six.png
+    d01e7890d609e3b0b39753bf4e75f6b007c657bd04ba6dca84accc995ca5b9d0  References/S3_Corridor_Playtest_R10/SmallS3_Three.png
+    642d6353bdc0f22fb89b99302239b456593c50b702943b5e25db855f8f345908  References/S3_Corridor_Playtest_R10/SmallVillage.txt
+    96485cf1444241d88dc2082f96805ad220e71f7332babe41e32f8860431dd0ab  References/S3_Corridor_Playtest_R10/SmallVillage_NextGrass.png
+    d4481b802a31479028abe445473d8534924f1568be115f77d4811716dd7da9d6  References/S3_Corridor_Playtest_R10/SmallVillage_Shamrock.png
+    50ec668e486198734e1bae260cc562c5980e08f918b926cdea3def0254c7078e  References/S3_Corridor_Playtest_R10/SmallVillage_ShamrockAfter.png
+    9d7c80abc77b1cea30554bd94057b5922d0ca8e0b227de4480acd064748a0b86  References/S3_Corridor_Playtest_R10/SmallVillage_Zero.png
+    0cf0e32b32db4ce7260a19895bb90b37a0141e427c54b712a4ae6b9b956d7344  References/S3_Corridor_Playtest_R10/Solo.txt
+    de4137425d18f89cde1ea039bee7ec4a54595bb8e4681137084640d878ab97f0  References/S3_Corridor_Playtest_R10/Solo_Control.png
+    316da2fbb4fbab2b3d83ec48c28bf0ee1fe932e36fd648d361529cac627f985f  References/S3_Corridor_Playtest_R10/Solo_OnlyFire.png
+    8abfb9fbfe45bdbfb2cd7dfa60c6f047bcf0afb8e05e87c6fe8916758bd3766e  References/S3_Corridor_Playtest_R10/Solo_OnlyFireAfter.png
+    094c45d9b396bacc0c1973bd8667de68b6dff4e219198008a19b9a6796c1ef6d  References/S3_Corridor_Playtest_R10/Village.mp4
+    a3399b7708a46a13ab6397c4040a7b855a6b4378b2588aa5de8e0b856bfd38ae  References/S3_Corridor_Playtest_R10/Village.txt
+    aa1e8bc64e3c4dc10973ac83fa9e5567f0bfa3bc1a65a8b5cc2e75e00901448e  References/S3_Corridor_Playtest_R10/Village_NextGrass.jpg
+    5b6b0fddafd9290bf7d567206fbbe43fb727c5c4a224865e62302a0a82cd8757  References/S3_Corridor_Playtest_R10/Village_Shamrock.jpg
+    1cc4b601e97f22de5490562024059b75b17a716cb56f38e58dfed5c29602bc7e  References/S3_Corridor_Playtest_R10/Village_ShamrockAfter.jpg
+    ecbdcf91ce8c17747cc54386fb13e94061c387aa981c9035950698c2d6342b8e  References/S3_Corridor_Playtest_R10/Village_Zero.jpg

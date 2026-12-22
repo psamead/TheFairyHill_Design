@@ -1,5 +1,44 @@
 # ForDesignScreenShot · 设计核对截图
 
+<!-- N17-review -->
+**2026-12-22　[N15–N17 三轮录像时间表](../StoryDesign/N17_REVIEW_2026-12-22.md)**　[N15 反馈四图](../ForDesignScreenShot/2026-12-22_for-s3-section2-n15-feedback/README.md) → [N16 补光与门后](../ForDesignScreenShot/2026-12-22_for-s3-section2-n16/S3_Section2_N16.md) → [N16 反馈六图及原名校验](../ForDesignScreenShot/2026-12-22_for-s3-section2-n16-feedback/README.md) → [N17 银灰瞳首播与回看](../ForDesignScreenShot/2026-12-22_for-niamh-silver-eyes-n17/References/Niamh_SilverEyes_N17/Feedback.md)。三批交付清单分别核对 116、30、28 份。六张编号归档保留原件。
+<!-- /N17-review -->
+
+**2026-12-22　[N17 妮芙银灰瞳回传](2026-12-22_for-niamh-silver-eyes-n17/README.md)**　[任务单](../CommandForAgentToInitialRun/2026-12-22_Niamh_SilverEyes_N17_Unity.md) · [R12 对照](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R12/Eyes/index.html)。N16 已交付，待新一轮回执。
+
+**2026-12-22　根目录编号截图 33 张**　1–32 及 6a。31 张与在用原图一致，历史副本保留原名。新增村口幸运草卡与石门嵌字页。按内容和原号查阅下列索引。
+
+[N14 石廊第二节与跨场景对照（22）](2026-12-21_for-s3-section2-n14-feedback/ROOT_ARCHIVE.md) · [第一章村口幸运草获得卡（1）](2026-12-21_for-ch1-village-shamrock-reference/ROOT_ARCHIVE.md) · [石刻与石门试排（4）](2026-12-22_for-s3-section2-totem/ROOT_ARCHIVE.md) · [R10 站位与遮挡反馈（2）](2026-12-22_for-s3-section2-r10-feedback/ROOT_ARCHIVE.md) · [N15 章卡、照明与临时结尾（4）](2026-12-22_for-s3-section2-n15-feedback/ROOT_ARCHIVE.md)
+
+**2026-12-22　[N16 章卡、补光与返回主菜单](../CommandForAgentToInitialRun/2026-12-22_S3_Section2_N16_Unity.md)**　[四张实机反馈](2026-12-22_for-s3-section2-n15-feedback/README.md) · [20 秒合成](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R11/FairyHills_N16_preview.mp4) · [工作站输入](../TechnicalArt/unity_drop/2026-12-22_S3_Section2_N16/README.md) · [回传区](2026-12-22_for-s3-section2-n16/README.md)。工作站 06 已登记，按回执确认进展。[N15 已交付发布](2026-12-22_for-s3-section2-n15/02_Publish.md)。N16 无提交和推送授权，设计端 17 号尾声独立继续。
+
+<!-- R10-N15 -->
+**2026-12-22　石廊第二节**　[设计与资料总览](../StoryDesign/S3_SECTION2_N15_2026-12-22.md) · [开发复核](../TechnicalArt/S3_SECTION2_PRODUCTION_N15_2026-12-22.md) · [选稿与原词](../MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R10/README.md) · [R10 试玩](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/wall_u2_r10.html) · [分段检查](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R10/index.html)。[N15 唯一执行单](../CommandForAgentToInitialRun/2026-12-22_S3_Section2_N15_Unity.md) · [04:10 接单](2026-12-22_for-s3-section2-n15/00_Received.md) · [交付与发布回执](2026-12-22_for-s3-section2-n15/README.md)。网页已认可，原工程待回传。旧轮次下文按当时状态查阅。
+<!-- /R10-N15 -->
+
+
+<!-- S3-R05-review -->
+**2026-12-21　[N14 试玩反馈与心形扣补充](2026-12-21_for-s3-section2-n14-feedback/README.md)**　27 张原图按反馈顺序归档。
+<!-- /S3-R05-review -->
+
+<!-- N14-current -->
+**2026-12-21　石廊第二节 N14**　95.87 秒带声原片从 36.99 秒进入第二节，另有 720p 补拿与森林回归。[分段回看](2026-12-21_for-s3-section2-n14/review.html) · [当前设计](../StoryDesign/S3_SECTION2_N14_2026-12-21.md)
+<!-- /N14-current -->
+
+**2026-12-21**　[石廊第二节 R03 反馈与修订](2026-12-21_for-s3-section2-r03-feedback/README.md)。
+
+**2026-12-20　[第二节 R02 五图反馈已收齐](2026-12-20_for-s3-section2-r02-feedback/README.md)**　落花、先祖十字、金框石牌、拾取介绍与 E 检查后按 Q 照明。
+
+**2026-12-20　[石廊第二节路线草图、上层范围与补字反馈](2026-12-20_for-s3-section2-route-r02/README.md)**
+
+**2026-12-20　[第二节人物反馈](2026-12-20_for-s3-section2-characters-r01/README.md)**　短瓣小花、炭画和往事三个局部已收，待人物试稿。
+
+**2026-12-20　R10 试玩反馈已收齐。** [五项标注图](2026-12-20_for-s3-corridor-r10-feedback/README.md) · [R11 任务单](../CommandForAgentToInitialRun/2026-12-20_S3_Corridor_Playtest_R11_Unity.md) · [R11 回传目录](2026-12-20_for-s3-corridor-playtest-r11/)。工作站于 11:31 [接单](2026-12-20_for-s3-corridor-playtest-r11/00_Received.md)，[R11 五项已获负责人确认](2026-12-20_for-s3-corridor-playtest-r11/README.md)。
+
+**2026-12-20　根目录编号截图归档。** [R09 反馈 1–9，共 9 张](2026-12-19_for-s3-corridor-r09-feedback/ROOT_ARCHIVE.md) · [R10 反馈 10–13、15–17，共 7 张](2026-12-20_for-s3-corridor-r10-feedback/ROOT_ARCHIVE.md)。按内容名打开原尺寸截图，逐图附原编号、文件日期、去向和 SHA-256。未收到 14。以下为历史记录。
+
+**2026-12-19　R10 已回传，待负责人试玩。** [R09 反馈与 R10 认可预览](2026-12-19_for-s3-corridor-r09-feedback/README.md) · [接单与回传](2026-12-19_for-s3-corridor-playtest-r10/README.md) · [设计及开发记录](../TechnicalArt/S3_CORRIDOR_DESIGN_R10_2026-12-19.md)。
+
 **2026-12-19　R09 工作站已回传，待负责人试玩。** [七页图解 PDF](../TechnicalArt/森林铁十字与石廊里火_设计与开发图解_R09_2026-12-19.pdf) · [Word](../TechnicalArt/森林铁十字与石廊里火_设计与开发图解_R09_2026-12-19.docx) · [设计与开发记录](../TechnicalArt/S3_CORRIDOR_DESIGN_R09_2026-12-19.md) · [影片时间与数据](2026-12-19_for-s3-corridor-playtest-r09/README.md) · [当前任务](../STORYBOARD_RESUME.md) 下方为历史记录。
 
 **2026-12-18　R08 已回传，待负责人验收。**　[制作记录与提示词](../TechnicalArt/S3_CORRIDOR_DESIGN_R08_2026-12-18.md)　[录像与实测](2026-12-18_for-s3-corridor-playtest-r08/README.md)　[当前任务](../STORYBOARD_RESUME.md) 下方按日期保留旧记录。

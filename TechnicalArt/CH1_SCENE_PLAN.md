@@ -1,5 +1,7 @@
 # 妖精丘陵 · 第一章场景制作计划 v1（S1 / 森林小径 / S2 / S3 + S4 规划，2026-10-26）
 
+**2026-12-20　第二章石廊第二节独立试排 38.4 u。** [三页蓝本](../StoryDesign/石廊第二节_墙还记得_环境蓝本_R01_2026-12-20.pdf) · [Word](../StoryDesign/石廊第二节_墙还记得_环境蓝本_R01_2026-12-20.docx) · [交互试排](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/index.html) · [第一组墙面提示词](../MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/A_wall_discord.txt) · [剧情与尺寸](../StoryDesign/S3_SECTION2_R01_2026-12-20.md)。第一节出口 37.6 属前段局部坐标。第二节位置重新计量，两段相接待实测。
+
 **首轮 Unity 范围**　[石廊第一节 R01](../CommandForAgentToInitialRun/2026-12-14_S3_Corridor_Section1_R01_Unity.md) 采用 R06 的两屏 38.4u，发簪在 23.8u，终点 37.6u。下文 48u 旧灰盒与首次发光的旧叙述保留作沿革。森林已完成首次破障。
 
 **2026-12-14　[S3 第一节照明 R06](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-14_section1_r06/README.md)**　保留 R05 首步时序，独立漏光贴合横石左上的斜缝，点火后按角色离门距离减弱暖光。[蓝火与铁十字原生点光组件](S3_Corridor_R06/README.md)待接入。

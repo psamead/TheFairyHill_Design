@@ -1,0 +1,18 @@
+0.000 start 1920x1080 MainMenu
+0.003 audio 48000 Stereo
+0.806 key Enter
+3.269 key Space
+4.877 key Space
+6.290 OP01 OP01_meadow_eye_v2
+6.515 mark OP01 ch1_S0_prologue pos=- pause=False
+7.866 key Space
+9.474 key Space
+11.086 OP03 OP03_chase_eye_v2 Oisín ran towards the trees. “Wait for me!” Niamh called, and raced after her.
+11.293 mark OP03 ch1_S0_prologue pos=- pause=False
+12.534 key Space
+13.994 title ASTRAY image=OP01_meadow_eye_v2 dim=0.64
+14.180 mark Astray ch1_S0_prologue pos=- pause=False
+19.724 village lighting=Niamh_Light enabled=False intensity=1.20, Global Light 2D enabled=True intensity=1.00 visible player=8
+19.925 mark Village Ch1_S1_Village pos=(3.50, 0.00) pause=False
+20.471 saved 434 failures 0 time 20.4181121000147 mixBytes 7856784
+20.474 FINISHED

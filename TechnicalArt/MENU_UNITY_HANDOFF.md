@@ -1,5 +1,11 @@
 # 开始菜单 → Unity 场景搭建交接（给 Claude / Codex）
 
+<!-- N17-review -->
+**2026-12-22　截至 N17　N16 穿门后释放 E 再按，调用一次 ReturnToMenu。复测菜单导航、监听器交接和重开。**
+
+[实机依据](N17_UNITY_REVIEW_2026-12-22.md) · [设计回看](../StoryDesign/N17_REVIEW_2026-12-22.md)
+<!-- /N17-review -->
+
 > 2026-10-24。项目：《妖精丘陵 The Fairy Hills》，2D 手绘高清 + 骨骼动画，先做 PC 版。
 > 先读：`ART_HANDOFF.md`（美术总览）、`handoff.md`（项目与 Demo 范围）。本文件只讲开始菜单。
 

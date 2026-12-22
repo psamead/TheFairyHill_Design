@@ -1,0 +1,12 @@
+0.001 key Space
+1.214 key Space
+3.612 snap OP01
+3.614 page 2 OP01_meadow_eye_v2 group=1 Niamh and Oisín had played here
+for as long as either could remember. Opening_Fondamento size=36 color=EFE3C2FF lines=2 anchor=(0.655, 0.063)(0.965, 0.188) under=True hint=ANY KEY — NEXT · ESC — SKIP Opening_Fondamento size=20 color=EFE3C2DF lines=1 anchor=(0.600, 0.026)(0.972, 0.073) under=True
+3.614 key Space
+4.824 key Space
+7.240 snap OP03
+7.241 page 4 OP03_chase_eye_v2 group=1 Oisín ran towards the trees.
+“Wait for me!” Niamh
+called, and raced after her. Opening_Fondamento size=36 color=EFE3C2FF lines=3 anchor=(0.697, 0.301)(0.941, 0.450) under=True hint=ANY KEY — NEXT · ESC — SKIP Opening_Fondamento size=20 color=EFE3C2DF lines=1 anchor=(0.600, 0.026)(0.972, 0.073) under=True
+7.242 FINISHED

@@ -1,0 +1,123 @@
+{
+  "entries": [
+    {
+      "seq": 32,
+      "timestampUtc": "2026-12-21T22:22:57.2033823Z",
+      "level": "warn",
+      "logType": "Warning",
+      "message": "Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus.",
+      "stackTrace": "UnityEngine.Debug:LogWarning (object)\nUnity.AI.Toolkit.Accounts.Services.States.ApiAccessibleState/<WaitForCloudProjectSettings>d__4:MoveNext () (at ./Library/PackageCache/com.unity.ai.assistant@1b11b9bfd84a/Modules/Unity.AI.Toolkit.Accounts/Services/States/ApiAccessibleState.cs:46)\nSystem.Threading.Tasks.TaskCompletionSource`1<bool>:TrySetResult (bool)\nUnity.AI.Toolkit.EditorTask/<>c__DisplayClass22_0:<WaitForCondition>b__0 () (at ./Library/PackageCache/com.unity.ai.assistant@1b11b9bfd84a/Modules/Unity.AI.Toolkit.Async/EditorTask.cs:420)\nUnityEditor.EditorApplication:Internal_CallUpdateFunctions ()\n",
+      "seeded": false
+    },
+    {
+      "seq": 33,
+      "timestampUtc": "2026-12-21T22:23:58.0669235Z",
+      "level": "error",
+      "logType": "Exception",
+      "message": "NullReferenceException: Object reference not set to an instance of an object",
+      "stackTrace": "Trip+<Corridor>d__32.MoveNext () (at Temp/N16/Trip.cs:91)\nUnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) (at <4188a0f79dff4b4191dbeaff03bfe462>:0)\n",
+      "seeded": false
+    },
+    {
+      "seq": 34,
+      "timestampUtc": "2026-12-21T22:28:40.7995782Z",
+      "level": "log",
+      "logType": "Log",
+      "message": "There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene",
+      "stackTrace": "",
+      "seeded": false
+    },
+    {
+      "seq": 35,
+      "timestampUtc": "2026-12-21T22:28:40.8196813Z",
+      "level": "log",
+      "logType": "Log",
+      "message": "There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene",
+      "stackTrace": "",
+      "seeded": false
+    },
+    {
+      "seq": 36,
+      "timestampUtc": "2026-12-21T22:29:58.99216Z",
+      "level": "warn",
+      "logType": "Warning",
+      "message": "Editor is already in edit mode",
+      "stackTrace": "UnityEngine.Debug:LogWarning (object)\nUnity.Pipeline.Editor.Commands.PlayModeCommands:ExitPlayMode () (at ./Library/PackageCache/com.unity.pipeline@62c08c808737/Editor/Commands/PlayModeCommands.cs:33)\nSystem.Reflection.MethodBase:Invoke (object,object[])\nUnity.Pipeline.BasePipelineServer:ExecuteCommandDirect (Unity.Pipeline.Commands.CommandInfo,object[]) (at ./Library/PackageCache/com.unity.pipeline@62c08c808737/Runtime/Common/BasePipelineServer.cs:2820)\nUnity.Pipeline.BasePipelineServer/<>c__DisplayClass138_0:<ExecuteCommand>b__1 () (at ./Library/PackageCache/com.unity.pipeline@62c08c808737/Runtime/Common/BasePipelineServer.cs:2694)\nUnity.Pipeline.Threading.Dispatcher/WorkItem`1<object>:ExecuteCore () (at ./Library/PackageCache/com.unity.pipeline@62c08c808737/Runtime/Common/Dispatcher.cs:284)\nUnity.Pipeline.Threading.Dispatcher/WorkItem:Execute () (at ./Library/PackageCache/com.unity.pipeline@62c08c808737/Runtime/Common/Dispatcher.cs:229)\nUnity.Pipeline.Threading.Dispatcher:ProcessWorkQueue (int) (at ./Library/PackageCache/com.unity.pipeline@62c08c808737/Runtime/Common/Dispatcher.cs:195)\nUnity.Pipeline.Threading.Dispatcher:ProcessWorkQueue () (at ./Library/PackageCache/com.unity.pipeline@62c08c808737/Runtime/Common/Dispatcher.cs:210)\nUnityEditor.EditorApplication:Internal_CallUpdateFunctions ()\n",
+      "seeded": false
+    },
+    {
+      "seq": 37,
+      "timestampUtc": "2026-12-21T22:30:13.1768306Z",
+      "level": "warn",
+      "logType": "Warning",
+      "message": "Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus.",
+      "stackTrace": "UnityEngine.Debug:LogWarning (object)\nUnity.AI.Toolkit.Accounts.Services.States.ApiAccessibleState/<WaitForCloudProjectSettings>d__4:MoveNext () (at ./Library/PackageCache/com.unity.ai.assistant@1b11b9bfd84a/Modules/Unity.AI.Toolkit.Accounts/Services/States/ApiAccessibleState.cs:46)\nSystem.Threading.Tasks.TaskCompletionSource`1<bool>:TrySetResult (bool)\nUnity.AI.Toolkit.EditorTask/<>c__DisplayClass22_0:<WaitForCondition>b__0 () (at ./Library/PackageCache/com.unity.ai.assistant@1b11b9bfd84a/Modules/Unity.AI.Toolkit.Async/EditorTask.cs:420)\nUnityEditor.EditorApplication:Internal_CallUpdateFunctions ()\n",
+      "seeded": false
+    },
+    {
+      "seq": 38,
+      "timestampUtc": "2026-12-21T22:30:16.993804Z",
+      "level": "log",
+      "logType": "Log",
+      "message": "There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene",
+      "stackTrace": "",
+      "seeded": false
+    },
+    {
+      "seq": 39,
+      "timestampUtc": "2026-12-21T22:30:17.0238014Z",
+      "level": "log",
+      "logType": "Log",
+      "message": "There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene",
+      "stackTrace": "",
+      "seeded": false
+    },
+    {
+      "seq": 40,
+      "timestampUtc": "2026-12-21T22:31:25.493591Z",
+      "level": "log",
+      "logType": "Log",
+      "message": "There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene",
+      "stackTrace": "",
+      "seeded": false
+    },
+    {
+      "seq": 41,
+      "timestampUtc": "2026-12-21T22:31:25.5085905Z",
+      "level": "log",
+      "logType": "Log",
+      "message": "There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene",
+      "stackTrace": "",
+      "seeded": false
+    },
+    {
+      "seq": 42,
+      "timestampUtc": "2026-12-21T22:32:51.5366111Z",
+      "level": "warn",
+      "logType": "Warning",
+      "message": "Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus.",
+      "stackTrace": "UnityEngine.Debug:LogWarning (object)\nUnity.AI.Toolkit.Accounts.Services.States.ApiAccessibleState/<WaitForCloudProjectSettings>d__4:MoveNext () (at ./Library/PackageCache/com.unity.ai.assistant@1b11b9bfd84a/Modules/Unity.AI.Toolkit.Accounts/Services/States/ApiAccessibleState.cs:46)\nSystem.Threading.Tasks.TaskCompletionSource`1<bool>:TrySetResult (bool)\nUnity.AI.Toolkit.EditorTask/<>c__DisplayClass22_0:<WaitForCondition>b__0 () (at ./Library/PackageCache/com.unity.ai.assistant@1b11b9bfd84a/Modules/Unity.AI.Toolkit.Async/EditorTask.cs:420)\nUnityEditor.EditorApplication:Internal_CallUpdateFunctions ()\n",
+      "seeded": false
+    }
+  ],
+  "cursor": 42,
+  "session": "51c91c0bf9f64b73b3096d5bfbc6ce87",
+  "returned": 11,
+  "dropped": false,
+  "reset": false,
+  "counts": {
+    "error": 2,
+    "warn": 23,
+    "log": 17
+  },
+  "groundTruth": {
+    "sampledUtc": "2026-12-21T22:33:40.6973521Z",
+    "ageMs": 34,
+    "compilationFailed": false,
+    "compiling": false,
+    "consoleErrors": 1,
+    "consoleWarnings": 4,
+    "consoleLogs": 7,
+    "seeded": true
+  }
+}

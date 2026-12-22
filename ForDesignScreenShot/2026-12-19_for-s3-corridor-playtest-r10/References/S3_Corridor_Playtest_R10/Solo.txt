@@ -1,0 +1,18 @@
+0.001 start 1280x720 Ch2_S3_TombCorridor 0 0 grass True
+0.003 claim 0 0 grass (2.70, 0.01) ground=True
+0.005 hud hidden pause=False 0 0 grass (2.70, 0.01)
+1.714 snap Zero 0 0 grass hidden at=(2.70, 0.01)
+1.952 claim 0 1 fire (4.04, 1.90) ground=False
+2.315 hud hidden pause=True 0 1 fire (6.05, 0.11)
+2.701 card OnlyFire ResourceCard(Clone) 320x180 pause=True caption=Otherworld Fire/ANY KEY — NEXT · ESC — SKIP
+3.301 snap OnlyFire 0 1 fire hidden at=(6.05, 0.11)
+3.772 freeze OnlyFire dx=0 dt=0 held=True
+4.182 hud hidden pause=False 0 1 fire (6.05, 0.11)
+4.187 hud fire 1 c=False w=True pause=False 0 1 fire (6.05, 0.11)
+4.724 restored OnlyFire bg=False pos=(6.05, 0.11) clock=5.503865 fire 1 c=False w=True
+4.815 snap OnlyFireAfter 0 1 fire fire 1 c=False w=True at=(6.05, 0.11)
+6.117 snap FireLanded 0 1 fire fire 1 c=False w=True at=(6.05, 0.11)
+7.063 move (2.69, 0.01)
+7.163 snap Control 0 1 fire fire 1 c=False w=True at=(2.69, 0.01)
+7.725 end 0 1 fire pause=False bound=False
+7.725 FINISHED

@@ -1,0 +1,32 @@
+0.006 audio 48000 Stereo
+0.007 start 1920x1080 Ch1_S1b_ForestPath 0 0 grass True
+0.011 claim 0 0 grass (3.50, 0.00) ground=True
+0.012 hud hidden pause=False 0 0 grass (3.50, 0.00)
+1.587 snap Trail 0 0 grass hidden at=(45.60, 0.00)
+1.767 claim 1 0 grass (46.61, 0.00) ground=True
+1.975 hud hidden pause=True 1 0 grass (47.73, 0.00)
+2.381 card Iron Iron Cross pickup card 480x270 pause=True caption=The cord has snapped, but the iron is whole./ANY KEY — NEXT · ESC — SKIP
+2.924 snap Iron 1 0 grass hidden at=(47.73, 0.00)
+3.436 freeze Iron dx=0 dt=0 held=False
+3.896 hud hidden pause=False 1 0 grass (47.73, 0.00)
+4.055 hud hidden pause=True 1 0 grass (47.73, 0.00)
+4.436 restored Iron bg=True pos=(47.73, 0.00) clock=4.720529 hidden
+4.440 snap IronAfter 1 0 grass hidden at=(47.73, 0.00)
+8.368 hud hidden pause=False 1 0 grass (47.73, 0.00)
+8.373 hud grass 1 c=True w=False pause=False 1 0 grass (47.73, 0.00)
+9.237 hud grass 1 c=True w=False pause=True 1 0 grass (47.73, 0.00)
+9.243 hud hidden pause=True 1 0 grass (47.73, 0.00)
+10.335 snap Single 1 0 grass hidden at=(47.73, 0.00)
+10.336 bar False
+11.162 hud hidden pause=False 1 0 grass (47.73, 0.00)
+11.166 hud grass 1 c=True w=False pause=False 1 0 grass (47.73, 0.00)
+13.714 learned True at (49.00, 0.00)
+13.802 hud hidden pause=False 1 0 grass (49.00, 0.00)
+23.191 page FP02_U3_fallen_cross_composite_v3 bg=False
+23.193 snap FP02 1 0 grass hidden at=(49.00, 0.00)
+23.859 hud grass 1 c=True w=False pause=False 1 0 grass (49.00, 0.00)
+30.731 snap Returned 1 0 grass grass 1 c=True w=False at=(48.55, 0.00)
+30.732 cleared True
+31.294 end 1 0 grass pause=False bound=False
+31.333 saved 892 failures 0 time 31.2810107999999 mixBytes 12025856
+31.336 FINISHED

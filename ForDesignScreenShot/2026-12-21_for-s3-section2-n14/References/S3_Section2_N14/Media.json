@@ -1,0 +1,32 @@
+{
+  "samples": 2779,
+  "end": 95.837728,
+  "maxGap": 0.11519499999999994,
+  "audioSeconds": 95.82933333333334,
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "avg_frame_rate": "30/1",
+      "duration": "95.866667",
+      "nb_frames": "2876"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "avg_frame_rate": "0/0",
+      "duration": "95.866000",
+      "nb_frames": "4495"
+    }
+  ],
+  "rawCapturePeak": 1.0418449640274048,
+  "recordingGainDb": -2,
+  "decodedPeakDb": -1.7,
+  "decodedMeanDb": -26.2,
+  "fullDecode": "passed",
+  "captureFailures": 0
+}

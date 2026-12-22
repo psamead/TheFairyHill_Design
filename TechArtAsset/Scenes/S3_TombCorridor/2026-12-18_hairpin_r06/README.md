@@ -1,5 +1,9 @@
 # 奥伊芯的银簪 · R06 大花与圆环
 
+**2026-12-20　负责人确认 R11 五项无问题。** 地面采用[大花单体](S3_Oisin_hairpin_r06_composite_v1.png)，视觉子物件旋转 71°、等比 0.53，交互根不转。保留 HM01 横版给获得卡与背包，手修版给两幅回忆。下文原用途按当时日期理解。[原倍率](../../../../ForDesignScreenShot/2026-12-20_for-s3-corridor-playtest-r11/References/S3_Corridor_Playtest_R11/Ground.jpg) · [输入与验证](../../../../TechnicalArt/S3_CORRIDOR_DESIGN_R11_2026-12-20.md)。
+
+**R10 修订（2026-12-19）**　背包现改用同一 HM01 红花短簪，若回放行共用旧长针也同步。HM02、HM03 与场景物件维持原样。下文“挎包贴图未变”为 R08 快照。[交接依据](../../../../TechnicalArt/S3_CORRIDOR_DESIGN_R10_2026-12-19.md)。
+
 **2026-12-18　R08 已回传，待负责人验收。**　大花获得卡与手修回忆稿已分别接入。布面最终采用下面的等比 v2，旧的 v1 只供追溯。　[制作记录与提示词](../../../../TechnicalArt/S3_CORRIDOR_DESIGN_R08_2026-12-18.md)　[录像与实测](../../../../ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/README.md)　[当前任务](../../../../STORYBOARD_RESUME.md) 下方保留各阶段记录。
 
 **2026-12-18　HM02 画簪 R05 v2**　沿用手修单体，等比旋转约 72°，取消布面压窄，HM01、HM03 保持原样。[局部](../../../../MJ_ref/Slideshow/S3_Hairpin_Memory_v1/S3_hairpin_painting_r05_detail_v2.png) · [全图](../../../../MJ_ref/Slideshow/S3_Hairpin_Memory_v1/S3_hairpin_painting_r05_composite_v2.png) · [PSD](../../../../MJ_ref/Slideshow/S3_Hairpin_Memory_v1/S3_hairpin_painting_r05_composite_v2.psd) · [PhotoCraft](../../../../MJ_ref/Slideshow/S3_Hairpin_Memory_v1/S3_hairpin_painting_r05_composite_v2.pcraft)。原 R05 v1 留作对照。 [Word](../../../../TechnicalArt/石廊拾取_R08_里火收集与翻转计数_2026-12-18.docx) · [PDF](../../../../TechnicalArt/石廊拾取_R08_里火收集与翻转计数_2026-12-18.pdf)

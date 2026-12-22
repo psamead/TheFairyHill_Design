@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>妮芙 · 银灰瞳｜六镜对照</title>
+<style>
+@font-face{font-family:Uncial;src:url(../../../../../../TechnicalArt/fonts/UncialAntiqua-Regular.ttf)}
+*{box-sizing:border-box}body{margin:0;background:#101b1d;color:#f6e8c8;font:15px/1.6 "Microsoft YaHei",sans-serif}main{max-width:1020px;margin:auto;padding:24px 32px}header,.bar,footer,.links{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}h1{font:600 29px/1.5 SimSun,serif;letter-spacing:.08em;margin:0}small,.bar{color:#aec3bb}small{font:14px Georgia;letter-spacing:.14em}
+#grid{display:grid;grid-template-columns:128px 1fr 1fr;column-gap:10px;row-gap:10px;align-items:center;margin:14px auto 26px}#grid>span{color:#aec3bb;font-size:14px;text-align:center}#grid>span:nth-child(3){color:#efcc82}button,.links a{font:inherit;color:inherit;cursor:pointer;border:1px solid #49615f;border-radius:5px;padding:6px 13px;background:#182b2d;text-decoration:none}button:hover,.links a:hover{border-color:#f1d08a}button:focus-visible{outline:2px solid #efcc82}#grid button{position:relative;overflow:hidden;aspect-ratio:2.4;width:100%;padding:0;border:0;border-radius:0;background:#0c1616}canvas{display:block;width:100%}strong{font-weight:500;font-size:17px}strong span{font:13px/2 Georgia;color:#bcad8e;display:block;letter-spacing:.1em}footer{border-top:1px solid #47605c;padding:16px 0;font-size:14px;color:#b2c5bf}
+dialog{color:inherit;border:1px solid #57716d;background:#101b1d;width:min(1400px,97vw);padding:12px}dialog::backdrop{background:#000d}.bar{padding:0 0 10px}.links{justify-content:center;font-size:14px;margin-top:12px}.scene{width:min(100%,124vh);margin:auto;position:relative;container-type:inline-size;cursor:pointer}#art{display:block;width:100%;aspect-ratio:16/9;object-fit:fill}#title{position:absolute;inset:36% 0 auto;text-align:center;font:2.4cqw Uncial,serif;color:#ffeccc}#title b{display:block;margin-top:3.7cqw;font:4cqw Uncial,serif}
+@media(max-width:650px){main{padding:14px 10px}#grid{grid-template-columns:68px 1fr 1fr;gap:6px}strong, strong span{font-size:12px}h1{font-size:22px}}
+</style>
+<main><header><h1>妮芙 · 银灰瞳</h1><small>THE FAIRY HILLS　 /　 R12</small></header>
+<div id="grid"><span>镜头</span><span>原版　灰白</span><span>新版　银灰</span></div>
+<footer>点击眼部查看整幅。左右键换镜，空格切换版本，Esc 关闭。<br>章卡模拟原画亮度的 64%，与草地共用同一张图。</footer></main>
+<dialog id="modal"><div class="bar"><button id="prev">上一镜</button><span id="name"></span><button id="next">下一镜</button><button id="close">关闭</button></div>
+<div class="scene"><img id="art" alt="妮芙剧情原画"><div hidden id="title">CHAPTER I<b>ASTRAY</b></div></div><div class="links"><button id="toggle">切换</button><a id="png" target="_blank">新版原图</a><a id="psd">分层 PSD</a><a id="pcraft">PhotoCraft</a></div></dialog>
+<script>
+const shots=[['OP01_meadow','草地对白',1202,390,372],['OP03_chase','村口追跑',1130,1064,112],['OP01_meadow','章节标题',1202,390,372],['FP01_cross','托付十字',930,642,508],['HM02_paint','画簪',1960,1478,1040],['HM03_wear','戴簪',2064,1272,930]];
+const q=id=>document.getElementById(id),src=(i,v)=>(v?'':'../../R05/Eyes/')+shots[i][0]+'_eye_v'+(v?3:2);
+let idx=0,version=1;
+function show(i,v){idx=(i+6)%6;version=v;const ch=idx===2;q('title').hidden=!ch;q('name').textContent=shots[idx][1]+'　·　'+(v?'新版银灰':'原版灰白');q('art').style.filter=ch?'brightness(0.64)':'none';q('art').src=src(idx,v)+'.png';q('toggle').textContent=v?'看原版':'看新版';for(let ext of ['png','pcraft','psd'])q(ext).href=src(idx,1)+'.'+ext;if(!q('modal').open)q('modal').showModal()}
+q('prev').onclick=()=>show(idx-1,version);q('next').onclick=()=>show(idx+1,version);q('toggle').onclick=q('art').parentElement.onclick=()=>show(idx,1-version);q('close').onclick=()=>q('modal').close();
+window.onkeydown=e=>{if(q('modal').open&&['ArrowLeft','ArrowRight',' '].includes(e.key)){e.preventDefault();if(!e.repeat)show(idx+Number(e.key==='ArrowRight')-Number(e.key==='ArrowLeft'),e.key===' '?1-version:version)}};
+if(location.hash==='#proof')document.querySelector('footer').textContent='五张原画 · 六个画面　　章节标题按实机亮度的 64% 模拟，和草地对白共用原画。';
+let loaded=0;
+shots.forEach(([id,label,x,y,w],i)=>{
+let h=document.createElement('strong');h.innerHTML=label+'<span>'+(i===2?'ASTRAY':id.split('_')[0])+'</span>';q('grid').append(h);
+for(let v of [0,1]){let b=document.createElement('button'),c=document.createElement('canvas'),img=new Image();c.width=816;c.height=340;b.append(c);b.setAttribute('aria-label',label+(v?'新版':'原版'));q('grid').append(b);b.onclick=()=>show(i,v);
+img.onload=()=>{let g=c.getContext('2d');g.imageSmoothingQuality='high';g.drawImage(img,x-w/2,y-w/4.8,w,w/2.4,0,0,816,340);if(i===2){g.fillStyle='rgba(0,0,0,0.36)';g.fillRect(0,0,816,340)}if(++loaded===12)document.body.dataset.ready='yes'};img.src=src(i,v)+'.png'}
+});
+</script></html>

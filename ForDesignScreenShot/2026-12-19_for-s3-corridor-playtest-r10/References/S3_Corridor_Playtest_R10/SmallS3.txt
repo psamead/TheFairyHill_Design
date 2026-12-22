@@ -1,0 +1,117 @@
+0.000 start 1280x720 Ch2_S2_TombEntrance 0 0 grass True
+0.011 claim 0 0 grass (4.80, -0.26) ground=True
+0.012 hud hidden pause=False 0 0 grass (4.80, -0.26)
+3.750 claim 1 0 grass (7.49, -0.26) ground=True
+4.113 hud hidden pause=True 1 0 grass (9.50, -0.26)
+4.498 card FirstGrass ResourceCard(Clone) 320x180 pause=True caption=Shamrock/ANY KEY — NEXT · ESC — SKIP
+5.104 snap FirstGrass 1 0 grass hidden at=(9.50, -0.26)
+5.576 freeze FirstGrass dx=0 dt=0 held=True
+5.985 hud hidden pause=False 1 0 grass (9.50, -0.26)
+5.992 hud grass 1 c=True w=False pause=False 1 0 grass (9.50, -0.26)
+6.528 restored FirstGrass bg=False pos=(9.50, -0.26) clock=5.984525 grass 1 c=True w=False
+6.598 snap FirstGrassAfter 1 0 grass grass 1 c=True w=False at=(9.50, -0.26)
+6.746 claim 2 0 grass (10.40, -0.26) ground=True
+6.750 hud grass 2 c=True w=False pause=False 2 0 grass (10.40, -0.26)
+7.385 claim 3 0 grass (13.98, 0.29) ground=True
+7.389 hud grass 3 c=True w=False pause=False 3 0 grass (13.98, 0.29)
+7.925 claim 4 0 grass (17.01, 1.08) ground=True
+7.930 hud grass 4 c=True w=False pause=False 4 0 grass (17.01, 1.08)
+8.544 claim 5 0 grass (20.47, 1.31) ground=True
+8.548 hud grass 5 c=True w=False pause=False 5 0 grass (20.47, 1.31)
+9.605 move (22.38, 1.31)
+9.682 snap Five 5 0 grass grass 5 c=True w=False at=(22.38, 1.31)
+9.809 hud hidden pause=False 5 0 grass (2.70, 0.03)
+10.648 hud grass 5 c=True w=False pause=False 5 0 grass (2.70, 0.01)
+12.004 lights 0.8811443/0.8839486/0.9334428/0.84551/0.8207846
+12.092 snap Lit 5 0 grass grass 5 c=True w=False at=(2.70, 0.01)
+12.327 claim 5 1 fire (4.04, 0.01) ground=True
+12.686 hud hidden pause=True 5 1 fire (6.06, 0.11)
+13.070 card Fire ResourceCard(Clone) 320x180 pause=True caption=Otherworld Fire/ANY KEY — NEXT · ESC — SKIP
+13.663 snap Fire 5 1 fire hidden at=(6.06, 0.11)
+14.135 freeze Fire dx=0 dt=0 held=True
+14.542 hud grass 5 c=True w=False pause=False 5 1 fire (6.06, 0.11)
+14.548 hud grass 5 c=True w=True pause=False 5 1 fire (6.06, 0.11)
+14.723 hud fire 1 c=True w=True pause=False 5 1 fire (6.06, 0.11)
+15.085 restored Fire bg=False pos=(6.06, 0.11) clock=12.68407 fire 1 c=True w=True
+15.186 snap FireAfter 5 1 fire fire 1 c=True w=True at=(6.06, 0.11)
+15.187 RT count 17 backdrops 0 frame 4789
+16.226 move (2.70, 0.01)
+17.444 move (6.40, 0.14)
+17.535 snap Repeat 5 1 fire fire 1 c=True w=True at=(6.40, 0.14)
+18.385 move (9.09, -0.45)
+18.884 claim 5 2 fire (11.89, 1.81) ground=False
+18.888 hud fire 2 c=True w=True pause=False 5 2 fire (11.89, 1.81)
+19.525 land (15.05, 0.29) True
+19.615 snap Two 5 2 fire fire 2 c=True w=True at=(15.05, 0.29)
+20.443 claim 6 2 grass (15.56, -1.32) ground=True
+20.619 hud grass 6 c=True w=True pause=False 6 2 grass (16.00, -1.32)
+21.923 move (16.00, -1.32)
+22.016 snap Six 6 2 grass grass 6 c=True w=True at=(16.00, -1.32)
+22.583 claim 6 3 fire (18.29, 0.92) ground=False
+22.760 hud fire 3 c=True w=True pause=False 6 3 fire (19.16, 0.29)
+23.155 land (19.80, 0.29) True
+23.248 snap Three 6 3 fire fire 3 c=True w=True at=(19.80, 0.29)
+24.775 move (23.72, -0.40)
+24.786 hud hidden pause=False 6 3 fire (23.72, -0.40)
+25.981 hud hidden pause=True 6 3 fire (23.72, -0.40)
+26.366 card Pin Curtain 320x180 pause=True caption=One petal was always shorter./ANY KEY — NEXT · ESC — SKIP
+26.963 snap Pin 6 3 fire hidden at=(23.72, -0.40)
+27.434 freeze Pin dx=0 dt=0 held=False
+27.840 hud hidden pause=False 6 3 fire (23.72, -0.40)
+28.381 restored Pin bg=False pos=(23.72, -0.40) clock=24.1195 hidden
+28.495 snap PinAfter 6 3 fire hidden at=(23.72, -0.40)
+31.402 snap HM03 6 3 fire hidden at=(23.72, -0.40)
+35.847 hud fire 3 c=True w=True pause=False 6 3 fire (23.72, -0.40)
+36.536 hud fire 3 c=True w=True pause=True 6 3 fire (23.72, -0.40)
+36.545 hud hidden pause=True 6 3 fire (23.72, -0.40)
+37.326 snap BothTop 6 3 fire hidden at=(23.72, -0.40)
+37.338 wheel -1 hit=Viewport (UnityEngine.GameObject)
+38.279 scroll result 1.743862E-07
+38.360 snap WheelBottom 6 3 fire hidden at=(23.72, -0.40)
+38.781 wheel 1 hit=Viewport (UnityEngine.GameObject)
+39.724 scroll result 1
+39.806 snap WheelTop 6 3 fire hidden at=(23.72, -0.40)
+40.227 drag -1 hit=Gold handle (UnityEngine.GameObject)
+41.196 scroll result 1.743862E-07
+41.276 snap DragBottom 6 3 fire hidden at=(23.72, -0.40)
+41.700 drag 1 hit=Gold handle (UnityEngine.GameObject)
+42.647 scroll result 1
+42.734 snap DragTop 6 3 fire hidden at=(23.72, -0.40)
+43.157 click Memories Memories (UnityEngine.GameObject)
+43.729 snap Memories 6 3 fire hidden at=(23.72, -0.40)
+43.730 click Silver Hairpin Silver Hairpin (UnityEngine.GameObject)
+44.369 replay 0 S3_HM_02_Painting_R08 bg=False
+44.474 snap Replay0 6 3 fire hidden at=(23.72, -0.40)
+47.769 replay 1 S3_HM_03_Wearing_R08 bg=False
+47.876 snap Replay1 6 3 fire hidden at=(23.72, -0.40)
+52.184 snap Back 6 3 fire hidden at=(23.72, -0.40)
+52.188 hud hidden pause=False 6 3 fire (23.72, -0.40)
+52.192 hud fire 3 c=True w=True pause=False 6 3 fire (23.72, -0.40)
+53.046 snap Closed 6 3 fire fire 3 c=True w=True at=(23.72, -0.40)
+53.047 RT count 17 backdrops 0 frame 15836
+53.049 hud fire 3 c=True w=True pause=True 6 3 fire (23.72, -0.40)
+53.055 hud hidden pause=True 6 3 fire (23.72, -0.40)
+53.542 hud hidden pause=False 6 3 fire (23.72, -0.40)
+53.547 hud fire 3 c=True w=True pause=False 6 3 fire (23.72, -0.40)
+54.027 RT count 17 backdrops 0 frame 16134
+54.032 hud fire 3 c=True w=True pause=True 6 3 fire (23.72, -0.40)
+54.038 hud hidden pause=True 6 3 fire (23.72, -0.40)
+54.522 hud hidden pause=False 6 3 fire (23.72, -0.40)
+54.527 hud fire 3 c=True w=True pause=False 6 3 fire (23.72, -0.40)
+55.007 RT count 17 backdrops 0 frame 16431
+55.012 hud fire 3 c=True w=True pause=True 6 3 fire (23.72, -0.40)
+55.019 hud hidden pause=True 6 3 fire (23.72, -0.40)
+55.502 hud hidden pause=False 6 3 fire (23.72, -0.40)
+55.506 hud fire 3 c=True w=True pause=False 6 3 fire (23.72, -0.40)
+55.990 RT count 17 backdrops 0 frame 16721
+55.996 hud hidden pause=False 6 3 fire (23.72, -0.40)
+59.586 hud fire 3 c=True w=True pause=False 6 3 fire (4.80, -0.26)
+60.534 snap S2 6 3 fire fire 3 c=True w=True at=(4.80, -0.26)
+60.555 hud hidden pause=False 6 3 fire (2.70, 0.03)
+61.312 hud fire 3 c=True w=True pause=False 6 3 fire (2.70, 0.01)
+62.669 revisit (0.00, 0.00, 0.00) pin=False
+64.049 move (6.06, 0.11)
+64.140 snap Revisit 6 3 fire fire 3 c=True w=True at=(6.06, 0.11)
+64.140 RT count 17 backdrops 0 frame 19270
+64.702 end 6 3 fire pause=False bound=False
+64.703 FINISHED

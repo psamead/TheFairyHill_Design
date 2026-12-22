@@ -1,5 +1,32 @@
 <!-- 美术交接文件：给新对话（美术宣传 + 技术美术）、Codex 和日后追踪用。2026-10-12 由故事框架对话拆出。 -->
 
+<!-- N17-review -->
+**2026-12-22　N17 银灰瞳接入范围。** [N17 运行映射](ForDesignScreenShot/2026-12-22_for-niamh-silver-eyes-n17/References/Niamh_SilverEyes_N17/AssetMapping.csv) 使用 [R12 五套分层](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R12/Eyes/README.md)。OP01 草地与章卡共图，OP03 追跑，FP01 铁十字，HM02、HM03 银簪。保留眼线、细反光与奥伊芯棕瞳。工作站保留旧名，按哈希比图。花海、传光、背影不换。[试色与证据](MJ_ref/Slideshow/2026-12-22_SilverEyes_N17/README.md) · [给美术的图解](TechnicalArt/妮芙的银灰瞳与局部试色_附录B与提示词第7章_N17_2026-12-22.pdf)。
+<!-- /N17-review -->
+
+**2026-12-22　设计端 16 → 17**　[当前任务与分仓状态](STORYBOARD_RESUME.md) · [R10 分段](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R10/index.html) · [工作站 N15](CommandForAgentToInitialRun/2026-12-22_S3_Section2_N15_Unity.md)。
+
+[设计与资料总览](StoryDesign/S3_SECTION2_N15_2026-12-22.md) · [开发复核](TechnicalArt/S3_SECTION2_PRODUCTION_N15_2026-12-22.md) · [选稿与原词](MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R10/README.md)。工作站 [N15 唯一执行单](CommandForAgentToInitialRun/2026-12-22_S3_Section2_N15_Unity.md) · [04:10 接单](ForDesignScreenShot/2026-12-22_for-s3-section2-n15/00_Received.md) · [交付与发布回执](ForDesignScreenShot/2026-12-22_for-s3-section2-n15/README.md)。 保留 R05 花海 v2 与 R08 双镜，门扇 U2 用轮廓，花海 U3 与 R09 花饰不入场。停止 MJ。此前方案按日期保留。
+
+<!-- Epilogue-R01 -->
+**2026-12-21　Demo 计划改到石廊收尾。**　[当前任务](STORYBOARD_RESUME.md) · [五段尾声计划](DEMO_IMPLEMENTATION_PLAN.md)。S4 改用幻灯片表现，旧版可走门厅和自由切换视野暂缓。以下 N14 状态仍有效。
+<!-- /Epilogue-R01 -->
+
+
+<!-- S3-R05-review -->
+**2026-12-21　花落石廊 R05 · 设计稿待回看**　负责人已反馈 Unity N14。当前以[互动试玩](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/wall_u2_r05.html)、[画面复核](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R05/index.html)和[技术记录](TechnicalArt/S3_SectionTwo_R05/README.md)为准。妮芙灰白眼，奥伊芯腰前为一枚心形扣。N14 为上一版实机，壁画段卡顿仍需实测。未更新工作站或派发任务。
+<!-- /S3-R05-review -->
+
+<!-- N14-current -->
+**2026-12-21　第二节美术交接**　落花 L U3 修短瓣。M U4 只参考跑姿。先祖用 N08 重绘，经 N12 裁青色、N13 居中。N14 墙光与白页闪光分开检查。妮芙按 v3 正面浅灰褐，奥伊芯咖啡色。旧稿绿色说明已撤回。第二节使用 OP01 花海修色版。OP03、FP01、HM02、HM03 为修色校样，未统一替换工程原件。
+
+[选图与原词](MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R04/N14_prompt_review.md) · [眼色对照](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/Eyes/index.html) · [实机来源](ForDesignScreenShot/2026-12-21_for-s3-section2-n14/References/S3_Section2_N14/Resources.csv) · [开发对照](TechnicalArt/石廊第二节_从手势到光环_开发与反馈_N14_2026-12-21.pdf) · [实机回看](ForDesignScreenShot/2026-12-21_for-s3-section2-n14/review.html)
+<!-- /N14-current -->
+
+**2026-12-20　R02 路线获认可，浮石与背包 v1 待看。** [交互预览](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/wall_u2_hi.html) · [分层与测试](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/HI_v1/README.md) · [原图登记](MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/README.md)。已收 17 张放大图及路线 PDN。E U3 取双人三旋纹，F U3 与 U2 拼中景，H 四块浮石搭配 I 横竖藤。按 E 收石牌，G 查看 Ogham Stones，门前翻页嵌入后扣除可用数。仅 HTML，未接 Unity。
+
+**2026-12-20　负责人确认 R11 五项无问题。** 地面单独引用 [R06 大花短簪](TechArtAsset/Scenes/S3_TombCorridor/2026-12-18_hairpin_r06/S3_Oisin_hairpin_r06_composite_v1.png)。获得卡和背包仍用 HM01，回忆画用手修版。旧记录中的“地面未换”截至 R10。[正常倍率](ForDesignScreenShot/2026-12-20_for-s3-corridor-playtest-r11/References/S3_Corridor_Playtest_R11/Ground.jpg) · [花心局部](ForDesignScreenShot/2026-12-20_for-s3-corridor-playtest-r11/References/S3_Corridor_Playtest_R11/Flower_5x.png) · [各版依据](TechnicalArt/S3_CORRIDOR_DESIGN_R11_2026-12-20.md)。
+
 **2026-12-18　R08 已回传，待负责人验收。**　美术看 U3 门面、HM01 大花卡、HM02 等比旋转 v2、HM03 戴簪 v1。旧的地面图和挎包小图保留。[八页图解](TechnicalArt/石门、里火与银簪_设计与实测图解_R08_2026-12-18.pdf)　[制作记录与提示词](TechnicalArt/S3_CORRIDOR_DESIGN_R08_2026-12-18.md)　[录像与实测](ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/README.md)　[当前任务](STORYBOARD_RESUME.md) 下方保留各阶段记录。
 
 **2026-12-18　[幸运草与里火 HUD R01](TechArtAsset/UI/HUD/Shamrock_OtherworldFire_R01/README.md)**　幸运草用于今后购买物品，里火单独累计。共用原幸运草位置，分别计数。当前拾取的图标翻到前方并显示数量，另一枚退后、缩小、变淡且隐藏数字。原稿供布局参考，运行时由 Unity 实现。
@@ -67,6 +94,8 @@
 任务单唯一入口为共享设计目录 `CommandForAgentToInitialRun/2026-11-18_Opening_Immersive_Cross_Raise_Unity_Validation.md`，对方直接读取，无需复制任务单到Unity工程。负责人已将任务发给网络电脑Codex执行；反馈以Unity `Docs/Opening_Immersive_Cross_Raise_Unity_Handoff.md` 为准。人读版 `TechnicalArt/妖精丘陵_开场界面与举高动作试装_2026-11-18.docx`，完整状态/经验 `TechnicalArt/OPENING_IMMERSIVE_CROSS_RAISE_TRIAL_2026-11-18.md`。用户已授权当前项完成后整理文档并git push，尚未运行的项目继续明确标注待验。
 
 # ART_HANDOFF：《The Fairy Hills》美术宣传 + 技术美术交接
+
+**2026-12-19　R10 已回传，待负责人试玩。** [里火获得卡 v2](TechArtAsset/UI/Satchel/OtherworldFire_R01/README.md)是本轮唯一新增运行图。1024 透明图自带晕光，勿将设计页截图或 SVG 放入游戏。小图仍用三形 Wisp。R08 的“银簪小图不改”只适用于当时，背包改取 HM01 大花短簪，地面及回忆画保留。[物件与位置](TechnicalArt/S3_CORRIDOR_DESIGN_R10_2026-12-19.md)。以下为历史。
 
 ## 2026-12-09　古墓入口试玩版资源
 

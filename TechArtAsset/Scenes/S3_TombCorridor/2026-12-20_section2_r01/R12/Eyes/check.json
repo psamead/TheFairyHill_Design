@@ -1,0 +1,103 @@
+[
+  {
+    "key": "FP01",
+    "size": [
+      2912,
+      1632
+    ],
+    "eyeBounds": [
+      900,
+      584,
+      60,
+      117
+    ],
+    "inputSHA256": "0D78EBF8E56F9DEC3192125F065B59A047681B1977D3BD9FF1267893B143127C",
+    "pngSHA256": "95E734F828C550143DFDCA1A65724903A0BEB32A62E492D8E647AFCB253B06A5",
+    "layers": [
+      "01  Niamh - soft silver",
+      "02  Oisin - coffee brown",
+      "00  Source - unaltered"
+    ],
+    "psdReopenRGBA": "MD5=c8ad366e513907b9b337358bc7cdb759"
+  },
+  {
+    "key": "HM02",
+    "size": [
+      5824,
+      3264
+    ],
+    "eyeBounds": [
+      1704,
+      1377,
+      511,
+      203
+    ],
+    "inputSHA256": "9A295874DA078CDF6C8BF7DA1D76A3543E9900CBFA759EFE4E6507384A3D1582",
+    "pngSHA256": "D0018BD74CF1EC90154B481A2BC4BC300136169AC46E673775EDE412BFE32512",
+    "layers": [
+      "01  Niamh - soft silver",
+      "00  Source - unaltered"
+    ],
+    "psdReopenRGBA": "MD5=9dc4cde6e06858591dfe1c39ae3d0f1f"
+  },
+  {
+    "key": "HM03",
+    "size": [
+      5824,
+      3264
+    ],
+    "eyeBounds": [
+      2026,
+      1158,
+      77,
+      227
+    ],
+    "inputSHA256": "61F9715D324591AF803F91D7AB9EAA71972FF8391B01B7703980064D943B40E3",
+    "pngSHA256": "72CB7E43F013901CBF98FD3963BF3E18E3F399FD534088551E84E85E1662053D",
+    "layers": [
+      "01  Niamh - soft silver",
+      "00  Source - unaltered"
+    ],
+    "psdReopenRGBA": "MD5=ad962fffb63ea23284dd0ef1a6963461"
+  },
+  {
+    "key": "OP01",
+    "size": [
+      2912,
+      1632
+    ],
+    "eyeBounds": [
+      1150,
+      358,
+      105,
+      64
+    ],
+    "inputSHA256": "229AA2757C0EAA1C8096AB2EF09FCF905CCD3D83C1318CE59FD5AE59E9E79F93",
+    "pngSHA256": "174C92B4C25B6860DBC29B20432B96F7ED7B78C2E7AD2F15BFDC197121514501",
+    "layers": [
+      "01  Niamh - soft silver",
+      "00  Source - unaltered"
+    ],
+    "psdReopenRGBA": "MD5=ea460cb342eb650d0286120f4a459ae9"
+  },
+  {
+    "key": "OP03",
+    "size": [
+      2912,
+      1632
+    ],
+    "eyeBounds": [
+      1112,
+      1055,
+      36,
+      19
+    ],
+    "inputSHA256": "17641EC5441F939598162920D8149A41745CE834B84FD1EBAC7BCDAD8F48D602",
+    "pngSHA256": "B436E9704E0A60787E3E5CFEA9ACBF3396F3EAF2A8614E79B40FE1D4219E9221",
+    "layers": [
+      "01  Niamh - soft silver",
+      "00  Source - unaltered"
+    ],
+    "psdReopenRGBA": "MD5=eaa2966f48e2822f9ec0cdb275b259e6"
+  }
+]

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>花落石廊 · N14 实机回看</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b181a;color:#eee7d5;font:15px/1.65 "Microsoft YaHei",sans-serif}main{max-width:1440px;padding:3vw 4vw;margin:auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+small,time,.meta{color:#9ac6bd;font-size:13px;letter-spacing:.06em}h1{font:normal clamp(30px,4vw,48px) Georgia,"SimSun",serif;margin:6px 0 14px;letter-spacing:.09em}
+a{color:#edce93;text-underline-offset:5px}nav{display:flex;gap:20px;flex-wrap:wrap}.grid{display:grid;grid-template-columns:minmax(0,1fr) 255px;gap:2vw;align-items:start;margin:16px 0 28px}video{display:block;background:#071010;width:100%;aspect-ratio:16/9}
+aside{border-top:1px solid #405352}button{padding:10px 12px;width:100%;border:0;border-bottom:1px solid #304141;color:inherit;cursor:pointer;background:none;display:flex;gap:20px;font:inherit}
+button:hover{background:#1c3637}button[aria-current=true]{background:#b8ded3;color:#0b2626}button[aria-current=true] time{color:#134943}time{font-variant-numeric:tabular-nums;letter-spacing:0;min-width:47px}
+#caption{margin:15px 0 0;padding-left:14px;border-left:2px solid #e7c38a}footer{padding:16px 0;border-top:1px solid #405352}p{color:#c5d9d6}strong{color:#edd5a7}a:focus-visible,button:focus-visible{outline:3px solid #ffcd77}
+@media(max-width:890px){.grid{grid-template-columns:1fr;gap:20px}aside{display:grid;grid-template-columns:1fr 1fr}button{gap:8px;font-size:13px;padding:9px 4px}nav{gap:12px}main{padding-top:22px}}
+</style>
+<main><header><div><small>THE FAIRY HILLS　 /　S3　 ·　02　　N14</small><h1>花落石廊</h1></div>
+<nav><a href="../../StoryDesign/石廊第二节_花落石廊_设计与试玩_N14_2026-12-21.pdf">设计与试玩</a><a href="../../TechnicalArt/石廊第二节_从手势到光环_开发与反馈_N14_2026-12-21.pdf">开发与反馈</a><a href="../../TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/wall_u2_r04.html">交互预览</a></nav></header>
+<div class="meta">Unity 原工程录像　·　1080p　·　约 96 秒　　模拟操作已跑通　/　待本人试玩</div>
+<div class="grid"><section><video controls playsinline preload="auto" aria-label="石廊连续试玩录像" src="References/S3_Section2_N14/Corridor_N14.mp4"></video>
+<p id="caption" aria-live="polite"></p></section><aside aria-label="按时间定位"></aside></div>
+<footer><nav><a href="References/S3_Section2_N14/Corridor_N14.mp4">原片</a><a href="References/S3_Section2_N14/720p/Branch_Missing.png">漏拿时的门</a><a href="References/S3_Section2_N14/720p/Final720_Legend.png">720p 字幕</a><a href="References/S3_Section2_N14/N14.txt">逐项记录</a></nav><small>2026.12.21　/　设计回看</small></footer>
+<p>试玩时可在第二块板前分别试一次持续跑和松键收步，留意落点、下一块板出现的时机和失足后的返回路线。反馈时记下秒数、按键和看到的结果。</p></main>
+<script>
+const cues=[
+[0,'第一节开场','对照开场胸前的冷光。前置能力已设定，银簪、里火和第二节物品从零开始。'],
+[36.991,'进入第二节','看到第一节出口过渡后，沿路向右。注意石墙接缝与地面高度。'],
+[39.356,'落花与花冠','她先怀疑花的来历，才想起花冠。听拾取声是否压住音乐。'],
+[43.992,'触墙与蓝环','看十字交点是否稳定，蓝环外能否看见石墙。'],
+[49.579,'先祖的手势','指尖之间应留空。闪光结束后，十字和两句字幕共用画面中轴。'],
+[60.281,'图腾与近板','E 先展示四块浮石。等它们隐去再按 Q，观察靠近的第一块。'],
+[64.793,'地面石字','第一枚用 E 收取。关掉介绍后向左折返，观察脚下和前方。'],
+[70.898,'两次落板','第二板和第三板各收一枚石字。介绍关闭后脚下仍有支撑。'],
+[76.453,'背包回看','取得顺序为一、三、二。比较键盘和鼠标回看后的位置。'],
+[86.367,'嵌字与续放','先看错选，再看置入第一枚、退出和续放。正确顺序为二、一、三。'],
+[90.596,'开门与折返','升门后到达 The Vine Hall，E 返回，又一次进入。留意停留位置和声音。']]
+const video=document.querySelector('video'),aside=document.querySelector('aside'),cap=document.querySelector('#caption')
+let active=-1
+function sync(){let i=cues.findLastIndex(row=>row[0]<=video.currentTime+.01)
+if(i===active)return
+active=i
+Array.from(aside.children).forEach((button,j)=>button.setAttribute('aria-current',i===j))
+cap.textContent=cues[i][2]}
+cues.forEach(([t,name])=>{let button=document.createElement('button')
+button.innerHTML='<time>'+new Date(t*1000).toISOString().slice(14,19)+'</time>'+name
+button.onclick=()=>{video.currentTime=t;sync();video.play().catch(()=>{})}
+aside.append(button)})
+function start(){video.currentTime=cues[1][0];sync()}
+if(video.readyState)start()
+else video.addEventListener('loadedmetadata',start,{once:true})
+video.addEventListener('timeupdate',sync)
+video.addEventListener('seeked',sync)
+video.addEventListener('error',()=>{cap.textContent='浏览器无法播放时，可用下方原片链接在本机播放器打开。'})
+</script></html>

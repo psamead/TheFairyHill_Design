@@ -1,0 +1,17 @@
+FP01_cross e79640fb86a3d1540b84634996d3b8a0 loaded=FP01_cross_eye_v2 rect=(2912.00, 1632.00)
+HM02_paint 72f914a351a6c144bb7de61f656a361e loaded=HM02_paint_eye_v2 rect=(5824.00, 3264.00)
+HM03_wear b34a7058265443f41954825afbb5b804 loaded=HM03_wear_eye_v2 rect=(5824.00, 3264.00)
+OP01_meadow 3c41141bfcc62ee4eacc158642603cfa loaded=OP01_meadow_eye_v2 rect=(2912.00, 1632.00)
+OP03_chase 6b62ca5c111d6f148aab71edfd7f1ce5 loaded=OP03_chase_eye_v2 rect=(2912.00, 1632.00)
+Opening_Chapter1 BG01 BG01_MJ_r01_U4_village_edit_v1
+Opening_Chapter1 BG02 BG02_U4_PhotoCraft_foreshadow_v4
+Opening_Chapter1 OP01 OP01_meadow_eye_v2
+Opening_Chapter1 OP02 OP02_Oisin_listening_composite_v1
+Opening_Chapter1 OP03 OP03_chase_eye_v2
+chapter=OP01_meadow_eye_v2 duration=3.5 fade=1
+FirstIronPulseStory FP01 FP01_cross_eye_v2
+FirstIronPulseStory FP02 FP02_U3_fallen_cross_composite_v3
+FirstIronPulseStory FP03 FP03_U1_chest_glow_composite_v1
+FirstIronPulseStory FP04 FP04_U3_U1_forest_release_trial_v1
+S3_HairpinReplay HM02 HM02_paint_eye_v2
+S3_HairpinReplay HM03 HM03_wear_eye_v2

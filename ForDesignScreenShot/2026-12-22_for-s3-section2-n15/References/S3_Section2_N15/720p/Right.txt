@@ -1,0 +1,25 @@
+0.001 start 1280x720 Ch2_S3_TombCorridor 0/0 pin=False flower=False wall=False lit=False stones= placed=0 floor=Stone 0
+0.655 key Escape
+3.203 snap PriorFire 0/1 pin=False flower=False wall=False lit=False stones= placed=0 floor=Stone 5  at=(6.06, 0.11)
+3.204 key Space
+4.346 snap PriorFireAfter 0/1 pin=False flower=False wall=False lit=False stones= placed=0 floor=Stone 5  at=(6.06, 0.11)
+5.082 snap Locked 0/1 pin=False flower=False wall=False lit=False stones= placed=0 floor=Stone 33.6  at=(37.69, 0.21)
+6.739 snap Entry 0/1 pin=True flower=False wall=False lit=False stones= placed=0 floor=Flowers in the corridor  at=(65.55, -0.65)
+12.792 move (97.24, 0.59)
+12.793 key E
+13.842 snap Right 0/5 pin=True flower=False wall=False lit=False stones= placed=0 floor=Flowers in the corridor  at=(97.24, 0.59)
+14.418 snap Gold 0/5 pin=True flower=False wall=False lit=False stones= placed=0 floor=Flowers in the corridor  at=(97.24, 0.59)
+14.418 key Escape
+15.247 snap Ready 0/5 pin=True flower=False wall=False lit=False stones= placed=0 floor=Flowers in the corridor  at=(97.24, 0.59)
+15.248 key Q
+15.250 visible -1 (97.24, 0.59) 0/5 pin=True flower=False wall=False lit=True stones= placed=0 floor=Flowers in the corridor
+15.257 visible 0 (97.24, 0.59) 0/5 pin=True flower=False wall=False lit=True stones= placed=0 floor=Flowers in the corridor
+17.154 snap Held 0/5 pin=True flower=False wall=False lit=True stones=1 placed=0 floor=Flowers in the corridor  at=(97.35, 0.59)
+17.729 snap Released 0/5 pin=True flower=False wall=False lit=True stones=1 placed=0 floor=Flowers in the corridor  at=(97.35, 0.59)
+17.730 key A
+18.496 snap Dismissed 0/5 pin=True flower=False wall=False lit=True stones=1 placed=0 floor=Flowers in the corridor  at=(97.35, 0.59)
+19.675 visible -1 (90.74, 0.55) 0/5 pin=True flower=False wall=False lit=True stones=1 placed=0 floor=Flowers in the corridor
+23.976 move (68.90, -0.48)
+24.061 snap Count 0/5 pin=True flower=False wall=False lit=True stones=1 placed=0 floor=Flowers in the corridor  at=(68.90, -0.48)
+24.663 end 0/5 pin=True flower=False wall=False lit=True stones=1 placed=0 floor=Flowers in the corridor paused=False
+24.663 FINISHED

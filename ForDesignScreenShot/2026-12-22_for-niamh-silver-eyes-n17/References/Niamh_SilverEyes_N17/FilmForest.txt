@@ -1,0 +1,23 @@
+0.000 start 1920x1080 Ch1_S1b_ForestPath
+0.003 audio 48000 Stereo
+1.259 local setup x45.6
+2.445 key Space
+12.682 learned=True
+12.682 key Q
+17.009 story FP01_cross_eye_v2 caption=<align=center><color=#5A392B>The iron cross was a family heirloom. Niamh had asked Oisín to keep it safe. page=0 fade=0
+17.219 mark FP01 Ch1_S1b_ForestPath pos=(49.00, 0.00) pause=False
+17.219 key Escape
+25.857 Iron=True cleared=True unlocked=True Q=True free=True
+25.858 key G
+26.419 click Memories hit=Memories
+26.965 key DownArrow
+27.221 key Enter
+28.881 story FP01_cross_eye_v2 caption=<align=center><color=#5A392B>The iron cross was a family heirloom. Niamh had asked Oisín to keep it safe. page=0 fade=replay overlay
+28.882 focus=null fills=0.00 playing=True
+29.088 mark ReplayFP01 Ch1_S1b_ForestPath pos=(49.00, 0.00) pause=True
+29.089 key Escape
+29.847 focus=Iron Cross fills=0.17 playing=False
+29.847 key G
+30.511 restored movement x=49.00001 -> 47.76801 pause=False free=True
+31.070 saved 721 failures 0 time 31.0096245000022 mixBytes 11930520
+31.073 FINISHED

@@ -1,0 +1,142 @@
+0.001 start 1280x720 Ch2_S3_TombCorridor 0/0 pin=False flower=False wall=False lit=False stones= placed=0 floor=Stone 0
+0.657 key Escape
+3.225 snap PriorFire 0/1 pin=False flower=False wall=False lit=False stones= placed=0 floor=Stone 5  at=(6.06, 0.11)
+3.226 key Space
+4.368 snap PriorFireAfter 0/1 pin=False flower=False wall=False lit=False stones= placed=0 floor=Stone 5  at=(6.06, 0.11)
+6.043 snap Entry 0/1 pin=True flower=False wall=False lit=False stones= placed=0 floor=Flowers in the corridor  at=(65.55, -0.65)
+11.712 move (95.11, 0.59)
+11.713 key Q
+12.056 snap Early 0/5 pin=True flower=False wall=False lit=False stones= placed=0 floor=Flowers in the corridor  at=(95.11, 0.59)
+12.057 key E
+13.105 snap Left 0/5 pin=True flower=False wall=False lit=False stones= placed=0 floor=Flowers in the corridor  at=(95.11, 0.59)
+13.574 snap Gold 0/5 pin=True flower=False wall=False lit=False stones= placed=0 floor=Flowers in the corridor  at=(95.11, 0.59)
+13.575 key Space
+14.808 snap J1 0/5 pin=True flower=False wall=False lit=False stones= placed=0 floor=Flowers in the corridor  at=(95.11, 0.59)
+14.809 key Space
+16.005 snap J2 0/5 pin=True flower=False wall=False lit=False stones= placed=0 floor=Flowers in the corridor  at=(95.11, 0.59)
+16.006 key Escape
+16.764 snap Ready 0/5 pin=True flower=False wall=False lit=False stones= placed=0 floor=Flowers in the corridor  at=(95.11, 0.59)
+16.764 key Q
+16.767 visible -1 (95.11, 0.59) 0/5 pin=True flower=False wall=False lit=True stones= placed=0 floor=Flowers in the corridor
+16.781 visible 0 (95.11, 0.59) 0/5 pin=True flower=False wall=False lit=True stones= placed=0 floor=Flowers in the corridor
+17.615 snap Light 0/5 pin=True flower=False wall=False lit=True stones= placed=0 floor=Flowers in the corridor  at=(95.11, 0.59)
+18.422 move (97.35, 0.59)
+18.979 snap One 0/5 pin=True flower=False wall=False lit=True stones=1 placed=0 floor=Flowers in the corridor  at=(97.35, 0.59)
+18.979 key Space
+20.206 move (96.68, 0.59)
+21.601 jump (94.04, 2.11) 0/5 pin=True flower=False wall=False lit=True stones=1 placed=0 floor=Landing 0
+21.696 snap First 0/5 pin=True flower=False wall=False lit=True stones=1 placed=0 floor=Landing 0  at=(94.04, 2.11)
+22.306 move (92.81, 2.11)
+22.528 visible 1 (91.58, 3.96) 0/5 pin=True flower=False wall=False lit=True stones=1 placed=0 floor=air
+23.699 jump (90.16, 3.65) 0/5 pin=True flower=False wall=False lit=True stones=1 placed=0 floor=Landing 1
+24.187 move (89.60, 3.65)
+24.848 snap Three 0/5 pin=True flower=False wall=False lit=True stones=13 placed=0 floor=Landing 1  at=(89.60, 3.65)
+24.848 key Escape
+26.372 move (86.80, 3.65)
+26.594 visible 2 (85.57, 5.50) 0/5 pin=True flower=False wall=False lit=True stones=13 placed=0 floor=air
+27.766 jump (84.15, 5.20) 0/5 pin=True flower=False wall=False lit=True stones=13 placed=0 floor=Landing 2
+28.234 move (83.71, 5.20)
+28.894 snap Two 0/5 pin=True flower=False wall=False lit=True stones=132 placed=0 floor=Landing 2  at=(83.71, 5.20)
+28.894 key E
+29.577 key G
+30.460 snap Pouch 0/5 pin=True flower=False wall=False lit=True stones=132 placed=0 floor=Landing 2 focus=Ogham Stones fills=0.00/0.00/0.00 playing=False at=(83.71, 5.20)
+30.461 key DownArrow
+30.718 key Enter
+31.551 snap Review 0/5 pin=True flower=False wall=False lit=True stones=132 placed=0 floor=Landing 2 focus=null fills=0.00/0.00/0.00 playing=True at=(83.71, 5.20)
+31.551 key Space
+32.228 snap BagBack 0/5 pin=True flower=False wall=False lit=True stones=132 placed=0 floor=Landing 2 focus=Stone 1 fills=0.17/0.00/0.00 playing=False at=(83.71, 5.20)
+32.229 key G
+33.747 move (80.79, 5.20)
+33.969 visible 3 (79.56, 7.05) 0/5 pin=True flower=False wall=False lit=True stones=132 placed=0 floor=air
+35.144 jump (78.15, 6.75) 0/5 pin=True flower=False wall=False lit=True stones=132 placed=0 floor=Landing 3
+35.240 snap Fourth 0/5 pin=True flower=False wall=False lit=True stones=132 placed=0 floor=Landing 3  at=(78.15, 6.75)
+36.230 move (74.79, 6.75)
+36.609 visible -1 (72.79, 9.04) 0/5 pin=True flower=False wall=False lit=True stones=132 placed=0 floor=air
+37.625 jump (72.14, 8.30) 0/5 pin=True flower=False wall=False lit=True stones=132 placed=0 floor=Landing 4
+37.721 snap Top 0/5 pin=True flower=False wall=False lit=True stones=132 placed=0 floor=Landing 4  at=(72.14, 8.30)
+38.690 move (68.89, 8.30)
+38.785 snap Closed 0/5 pin=True flower=False wall=False lit=True stones=132 placed=0 floor=Landing 4  at=(68.89, 8.30)
+38.786 key E
+39.632 snap Door 0/5 pin=True flower=False wall=False lit=True stones=132 placed=0 floor=Landing 4  at=(68.89, 8.30)
+39.632 key E
+39.954 snap Missing 0/5 pin=True flower=False wall=False lit=True stones=132 placed=0 floor=Landing 4  at=(68.89, 8.30)
+39.955 key Escape
+41.360 visible 3 (73.03, 8.20) 0/5 pin=True flower=False wall=False lit=True stones=132 placed=0 floor=air
+41.699 visible -1 (73.37, 4.53) 0/5 pin=True flower=False wall=False lit=True stones=132 placed=0 floor=air
+42.767 move (73.37, 0.01)
+42.856 snap Drop 0/5 pin=True flower=False wall=False lit=True stones=132 placed=0 floor=Flowers in the corridor  at=(73.37, 0.01)
+43.817 move (70.23, -0.27)
+43.902 snap Ground 0/5 pin=True flower=False wall=False lit=True stones=132 placed=0 floor=Flowers in the corridor  at=(70.23, -0.27)
+43.903 key E
+45.097 snap Flower 0/5 pin=True flower=True wall=False lit=True stones=132 placed=0 floor=Flowers in the corridor  at=(70.23, -0.27)
+45.097 key Space
+46.385 snap Meadow 0/5 pin=True flower=True wall=False lit=True stones=132 placed=0 floor=Flowers in the corridor  at=(70.23, -0.27)
+46.385 key Space
+50.064 move (83.56, 0.01)
+50.153 snap Wall 0/5 pin=True flower=True wall=False lit=True stones=132 placed=0 floor=Flowers in the corridor  at=(83.56, 0.01)
+50.153 key E
+51.478 snap Close 0/5 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Flowers in the corridor  at=(83.56, 0.01)
+51.967 snap Beat 0/5 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Flowers in the corridor  at=(83.56, 0.01)
+52.908 snap Ring 0/5 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Flowers in the corridor  at=(83.56, 0.01)
+54.833 snap White 0/5 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Flowers in the corridor  at=(83.56, 0.01)
+55.269 snap Dot 0/5 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Flowers in the corridor  at=(83.56, 0.01)
+56.051 snap Pulse 0/5 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Flowers in the corridor  at=(83.56, 0.01)
+56.427 snap Blue 0/5 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Flowers in the corridor  at=(83.56, 0.01)
+58.029 snap Legend 0/5 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Flowers in the corridor  at=(83.56, 0.01)
+58.536 snap Clean 0/5 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Flowers in the corridor  at=(83.56, 0.01)
+59.161 snap Fade 0/5 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Flowers in the corridor  at=(83.56, 0.01)
+60.153 snap Return 0/5 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Flowers in the corridor  at=(83.56, 0.01)
+60.154 key E
+60.913 key Escape
+61.712 snap Skipped 0/5 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Flowers in the corridor  at=(83.56, 0.01)
+61.712 key E
+62.573 key Space
+64.431 snap Rewatch 0/5 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Flowers in the corridor  at=(83.56, 0.01)
+64.431 key Enter
+65.786 snap Back 0/5 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Flowers in the corridor  at=(83.56, 0.01)
+67.112 visible 0 (91.06, 0.59) 0/5 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Flowers in the corridor
+68.530 move (96.77, 0.59)
+69.925 jump (94.14, 2.11) 0/5 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Landing 0
+70.572 move (92.80, 2.11)
+70.792 visible 1 (91.57, 3.96) 0/5 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=air
+71.969 jump (90.15, 3.65) 0/5 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Landing 1
+72.971 move (86.79, 3.65)
+73.191 visible 2 (85.56, 5.50) 0/5 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=air
+74.366 jump (84.14, 5.20) 0/5 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Landing 2
+75.373 move (80.78, 5.20)
+75.591 visible 3 (79.55, 7.05) 0/5 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=air
+76.770 jump (78.13, 6.75) 0/5 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Landing 3
+76.869 snap Fourth 0/5 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Landing 3  at=(78.13, 6.75)
+77.872 move (74.77, 6.75)
+78.232 visible -1 (72.82, 9.02) 0/5 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=air
+79.268 jump (72.12, 8.30) 0/5 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Landing 4
+79.375 snap Top 0/5 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Landing 4  at=(72.12, 8.30)
+80.331 move (68.99, 8.30)
+80.427 snap Closed 0/5 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Landing 4  at=(68.99, 8.30)
+80.428 key E
+81.272 snap Door 0/5 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Landing 4  at=(68.99, 8.30)
+81.273 key E
+81.975 snap Wrong 0/5 pin=True flower=True wall=True lit=True stones=132 placed=0 floor=Landing 4  at=(68.99, 8.30)
+81.975 key LeftArrow
+82.232 key E
+82.878 snap Placed 0/5 pin=True flower=True wall=True lit=True stones=132 placed=1 floor=Landing 4  at=(68.99, 8.30)
+82.879 key Escape
+83.636 key E
+84.316 snap Resumed 0/5 pin=True flower=True wall=True lit=True stones=132 placed=1 floor=Landing 4  at=(68.99, 8.30)
+84.317 key E
+85.075 key E
+85.747 snap Half 0/5 pin=True flower=True wall=True lit=True stones=132 placed=3 floor=Landing 4  at=(68.99, 8.30)
+85.748 door mid (1.65, 8.30, 0.00) barrier=True
+86.734 snap Open 0/5 pin=True flower=True wall=True lit=True stones=132 placed=3 floor=Landing 4  at=(68.99, 8.30)
+86.735 door end (-0.07, 8.30, 0.00) barrier=False
+87.222 EVENT 1
+87.624 move (66.19, 8.30)
+88.469 snap Beyond 0/5 pin=True flower=True wall=True lit=True stones=132 placed=3 floor=Landing 4  at=(66.19, 8.30)
+88.469 key E
+89.466 snap Returned 0/5 pin=True flower=True wall=True lit=True stones=132 placed=3 floor=Landing 4  at=(69.50, 8.31)
+90.453 move (66.14, 8.31)
+90.538 snap Reentry 0/5 pin=True flower=True wall=True lit=True stones=132 placed=3 floor=Landing 4  at=(66.14, 8.31)
+90.539 key E
+90.796 total events=1
+91.398 end 0/5 pin=True flower=True wall=True lit=True stones=132 placed=3 floor=Landing 4 paused=False
+91.399 FINISHED

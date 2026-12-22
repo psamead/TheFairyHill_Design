@@ -1,0 +1,68 @@
+{
+  "Prologue.mp4": {
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "avg_frame_rate": "30/1",
+        "duration": "20.433333",
+        "nb_frames": "613"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "duration": "20.433000",
+        "nb_frames": "959"
+      }
+    ],
+    "sourceSamples": 434,
+    "maxSampleGapSeconds": 0.513
+  },
+  "Forest.mp4": {
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "avg_frame_rate": "30/1",
+        "duration": "31.033333",
+        "nb_frames": "931"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "duration": "31.033000",
+        "nb_frames": "1456"
+      }
+    ],
+    "sourceSamples": 721,
+    "maxSampleGapSeconds": 0.225
+  },
+  "Hairpin.mp4": {
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "avg_frame_rate": "30/1",
+        "duration": "14.266667",
+        "nb_frames": "428"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "duration": "14.266000",
+        "nb_frames": "670"
+      }
+    ],
+    "sourceSamples": 308,
+    "maxSampleGapSeconds": 0.295
+  }
+}

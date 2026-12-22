@@ -1,5 +1,68 @@
 # Midjourney prompting — lessons from Lantern Keeper and Fairy Hills
 
+<!-- N17-review -->
+## 2026-12-22　只差眼色时，先核对游戏读到了哪张图
+
+[石刻双镜早期尝试](MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R10/README.md) 分别用人物图限定年龄、侧面图限定视线、序章插画限定笔触。角色或构图已合适、差别只剩一个小区域时，继续整张试画会让几个因素一起变化。先留住原画。
+
+[N17 局部试色与原词](MJ_ref/Slideshow/2026-12-22_SilverEyes_N17/README.md)　章卡与正文先共用同一图，再把“灰白太亮”拆成中间调、下沿反光和必须保留的高光。用小裁片向 ImageGen 试色，按原分层调曲线。验收时对比远景、章卡稳定帧、首播与背包。此次没有新增 MJ 作业，不能把试色词写进 MJ 实发记录。
+<!-- /N17-review -->
+
+<!-- R10-N15 -->
+**2026-12-22　[石刻双镜选定与提示词证据](MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R10/README.md)**　后续收到两组 MJ 笔触四格，均未选。保留 R08 的绿发带近景与背影合成，放弃 R09 花饰。门扇 U2 取轮廓，花海 R05 v2 为主。[R10 定稿与人读版](StoryDesign/S3_SECTION2_N15_2026-12-22.md)。先单独检查人物视线、十字光源和四板间隙，再看笔触。回图不证明完整投喂参数，试词与实际记录分列。以下为历史。
+<!-- /R10-N15 -->
+
+
+## 2026-12-22　从四格取局部，再分开检查光源与笔触
+
+[双镜 R08](MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R08/README.md)。单人参考改善了头身比，但让妮芙转向正面。新图取造型，旧图取侧向视线。全景即使明写圆心也会让星光悬空。按负责人圈注分别取人物、石刻与空间关系。第一稿有五块板且金线接到领扣，分开修正后才试笔触。全景将浅金弧光与细环合用。两条 MJ 试词未提交。
+
+## 2026-12-22　石刻回应的两处偏差
+
+[四格与修订词](MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R07/index.html)。近景回图把妮芙画成熟了，还把金光画进眼睛。新稿用单人设定管比例、OP01 管笔触，将发光位置限于两个十字。全景回图将脉冲画成光河。下一轮只描述一帧里的圆心、细线和空心范围，另备无光底图给程序合成。以上办法待实图验证。
+
+<!-- S3-R05-review -->
+## 2026-12-21　花海追跑与心形腰扣
+
+OP01 管形象与光线，OP03 的跟跑和领跑分别检查鞋色、披风和目光。奥伊芯领跑回望，花环戴在头上。妮芙落后半步，手指和披肩留一段空隙。沿用先祖试拍的分角思路，角色串色时分开出两张单人和一张空景。银簪制作中保留原部件的办法也适用于已选中的旧花。
+
+人物参考可能带有被容忍的旧偏差。奥伊芯腰扣以 [HEART_BUCKLE_REF](MJ_ref/HEART_BUCKLE_REF.png) 和 OP02 服饰试验为准，腰前一颗带结纹的铜色心，胸前三叶草另保留。不要照抄 OP01 的两个果实。本轮先生成追跑画面，再取 384 像素方形腰部区域对照心形扣修正，套回局部蒙版。只在故事镜头尺寸与局部放大都确认后定稿。[ImageGen 记录和备用 MJ 提示](MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R05/index.html) · [心形扣细节](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R05/heart_check.png)。
+<!-- /S3-R05-review -->
+
+<!-- N14-current -->
+**2026-12-21　N14 双人画面的分工**　先用单人身份图固定脸和服装，走廊特写只借笔触与光。两边反向描述视线、手、光源。左 U4 右 U2 四格裁片进入 ImageGen，三张 MJ 放大原件另存。黑白备选词未提交。十字、色层、光和字分工。
+
+[选图与原词](MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R04/N14_prompt_review.md) · [眼色对照](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R04/Eyes/index.html) · [实机来源](ForDesignScreenShot/2026-12-21_for-s3-section2-n14/References/S3_Section2_N14/Resources.csv)
+<!-- /N14-current -->
+
+**2026-12-21 先祖**　[单人生成与合成对照](MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R04/README.md)。角色分开生，手势和朝向镜像安排。提线先试保留放大图原笔画，边缘检测易把单线变双。黑白稿单独指定鞋面留白。负责人选用 ImageGen 重绘。
+
+**2026-12-21　[石廊第二节 R03](MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R03/README.md) 出图计划，待回图验证**　有状态的物件先取无光石面，刻线和金框独立合成，场内、背包和门槽共用同一套字形。图腾的检查金闪与胸前十字的蓝光分层。花海与先祖各自指定人物参考，避免两代人的发色、发长和头饰串用。
+
+**2026-12-20　[强笔触第二轮回图与合成](MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/README.md)**　保持近景墨线参考，让画笔在转弯处按重，抬笔收细。石刻 E 取左下双人线条，另补鞋底，透出原墙。I 改成单株 1∶3 后得到连续藤茎，但部分顶端依旧出框，挑卷梢完整的，起点藏入门楣。横版留作短枝。F 详细墙面留中景，H 大面墨线石板负责落脚。以下保留试验过程。
+
+**2026-12-20　[前景石、长藤与石刻](MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/README.md)**　沿用 12 月 12 日 R03 的形态图与近景墨线局部。H 强调转角加重、沿石脊收细，负责人认为各格都有可用板。I 横幅把藤茎截断，保留叶组拼接，下一组改 1∶3 单根。石刻强调石粒和凹槽时画面过写实，下一轮以一笔暗线与断续亮边示意刻痕。F 密集细节留给中景。
+
+**2026-12-20　[两代人物试稿](MJ_ref\Scenes\S3_TombCorridor_v1\Section2_R01/README.md)**　炭画画的是当代两人，左长金发、右短红卷发。触墙后换成原作者的古代两人，左为短金发、两侧留长卷发的第一代媒介，右为长红发、白头巾配玫瑰的朋友。两代人的手在同一处相接。 原设定角色，开场 OP01 定笔触。分别看单人轮廓，再查双人手部接点。旧 D 停用。两组现已回图，参数待核。
+
+## 2026-12-20　让玩家能走过的墙和能触摸的石头分层
+
+[四条英文准备稿](MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/README.md)中先试 A。沿用原画 v7 的线色，限定正看侧墙、两端连地、中部略抬顶、右中一块空石。缩小看是否形成向远处走的隧道。若异速远墙适用、主石纹理却遮挡牵手处，才补 B。C 儿童炭线不带石墙风格参考，D 往事身影单独看牵手交点，避免让同一张图同时解决远景视差和互动对齐。以上是本轮待验证的写法。A 四格已收到。左上 U1 横缝偏低，优先检查缝上方能否完整容纳两张脸和牵手点。提交实参未核。
+
+## 2026-12-20　动笔前先分清参考的用途
+
+[图 10 与图 11](ForDesignScreenShot/2026-12-20_for-s3-corridor-r10-feedback/README.md)分别给出字色与摆放位置。图 12 指出要换的对象，真正提供形状的是[独立银簪](TechArtAsset/Scenes/S3_TombCorridor/2026-12-18_hairpin_r06/S3_Oisin_hairpin_r06_composite_v1.png)。先写下每张图能提供什么，把排字、光晕、交互尺寸留给后续步骤。已有单体足够时直接复用，避免人物和短花瓣特征漂移。[原片验证](ForDesignScreenShot/2026-12-20_for-s3-corridor-playtest-r11/README.md)。
+
+参见[环境蓝本与 Discord 交接](TechnicalArt/LEVEL_DESIGN_WORKFLOW.md)。给下一轮环境图的写作顺序建议为场所与叙事线索、镜头方向、前中后景、光源、必须留空的区域。先写一张图只需验证的一个问题。收到四格后再记返回编号和选择理由。此处是写法经验，R11 无新增 MJ 提交、模型参数或返回图。
+
+**R10 实机补记**　v2 透明图已接入。若同一 PNG 只在引擎里出现蓝色硬边，先检查透明度与线性混合。工作站本次用火卡专用材质收边，保留原 PNG。参数和时序见[回传](ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r10/README.md)。
+
+## 2026-12-19　里火获得卡：先给两张原画分工
+
+先问缺的是哪一部分。试排中的火形太规整，已有两组原画正好能补足轮廓。完整单焰、白芯、青边与深色底固定，只改焰尖。B 用 “two unequal tips”，C 用 “a long curling tip”。以前的准备词把实机图当比例参考。对照两组左下 U3，C 提供主要白芯与回卷，B 镜像后补后方蓝尖。光晕和亮度分层处理，弹卡、滚动与火星由界面或引擎处理。相同做法适用于已有可分离主体、想保留笔触的道具；若缺少所需视角，先重新判断参考是否足够。
+
+[第 5 节原准备稿](TechnicalArt/S3_Corridor_Playtest_R03_MJ_2026-12-14.md) · [四格及 U3 原图](MJ_ref/Scenes/S3_TombCorridor_v1/Playtest_R03/README.md) · [第 7 章补记、制作与版本依据](TechnicalArt/S3_CORRIDOR_DESIGN_R10_2026-12-19.md) · [六层合成](TechArtAsset/UI/Satchel/OtherworldFire_R01/README.md)。R10 没有新 MJ 提交。旧准备参数与实际提交证据分列，不能借用下载文件名补齐参数。
+
 **2026-12-19　R09 工作站已回传，待负责人试玩。** 先给参考分工。幸运草决定槽位、数字与光晕范围，石廊火决定形、色与动。修 FP02 先定位独立卡片和合成整图，再用原物件等比旋转、挖孔与叶缘遮挡。R09 没有新 MJ 投递。 第 4 节示例是交接用语。 [设计与开发记录](TechnicalArt/S3_CORRIDOR_DESIGN_R09_2026-12-19.md) · [影片时间与数据](ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r09/README.md) · [当前任务](STORYBOARD_RESUME.md) 以下按日期留档。
 
 **2026-12-18　R08 已回传，待负责人验收。**　只需可动石面时，先约束单件、正视、直边、平底，再用入口第二镜 v7 借线色。U1 留作厚度对照，U3 的内部石纹已用在移动面。排除项仍可能留下底座，按实际裁区选格。 见第 7 节及[英文准备稿](MJ_ref/Scenes/S3_TombCorridor_v1/S3_gate_slab_r01_discord.txt)。截图仅能核实局部，勿记成完整提交。　[制作记录与提示词](TechnicalArt/S3_CORRIDOR_DESIGN_R08_2026-12-18.md)　[录像与实测](ForDesignScreenShot/2026-12-18_for-s3-corridor-playtest-r08/README.md)　[当前任务](STORYBOARD_RESUME.md) 下方保留各阶段记录。

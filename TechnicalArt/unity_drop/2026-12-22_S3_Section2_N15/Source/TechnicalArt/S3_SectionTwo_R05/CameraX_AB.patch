@@ -1,0 +1,13 @@
+--- a/Assets/_Project/Scripts/Gameplay/SectionTwo.cs
++++ b/Assets/_Project/Scripts/Gameplay/SectionTwo.cs
+@@ -49,7 +49,9 @@
+             if (world == null) return;
+             float dt = Time.deltaTime;
+             eye = Mathf.Lerp(eye, Mathf.Min(player.Body.position.y, 8.3f), 1 - Mathf.Exp(-dt * (player.IsGrounded ? 8 : 2.7f)));
+-            float x = Mathf.Lerp(Mathf.Clamp(world.X, 9.6f, 28.8f), 21.8f, survey);
++            // Render at the interpolated pose. Physics and pickups still read world.X.
++            float renderX = player.Body.transform.position.x - SectionTwoWorld.Origin;
++            float x = Mathf.Lerp(Mathf.Clamp(renderX, 9.6f, 28.8f), 21.8f, survey);
+             float y = Mathf.Lerp(2.832f + eye, 4.42f, survey);
+             // Register the carved cross at (800,321.96) in the 1600 x 900 insert.
+             float zoom = 1 + .56f * push;

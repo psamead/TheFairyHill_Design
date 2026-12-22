@@ -1,6 +1,32 @@
 # Agent 任务单索引与写法
 
-**2026-12-19　R10 已投递工作站，待接单。** [首次拾取、获得卡与遗物背包](2026-12-19_S3_Corridor_Playtest_R10_Unity.md) · [认可预览](../ForDesignScreenShot/2026-12-19_for-s3-corridor-r09-feedback/fire_v2.html) · [输入清单](../TechnicalArt/unity_drop/2026-12-19_S3_Corridor_Playtest_R10/transfer_manifest.json)。
+<!-- N17-review -->
+**2026-12-22　N15–N17 三轮已回传。** [N15 发布](../ForDesignScreenShot/2026-12-22_for-s3-section2-n15/02_Publish.md) · [N16 交付](../ForDesignScreenShot/2026-12-22_for-s3-section2-n16/01_Delivery.md) · [N17 交付](../ForDesignScreenShot/2026-12-22_for-niamh-silver-eyes-n17/01_Delivery.md) · [复核](../TechnicalArt/N17_UNITY_REVIEW_2026-12-22.md)。N15 的发布授权限当轮，后两轮留原工程。此三单供追溯，不重发。
+<!-- /N17-review -->
+
+**2026-12-22　[N17 妮芙银灰瞳](2026-12-22_Niamh_SilverEyes_N17_Unity.md)**　R12 五图六处，设计已确认。[输入](../TechnicalArt/unity_drop/2026-12-22_Niamh_SilverEyes_N17/README.md) · [回传](../ForDesignScreenShot/2026-12-22_for-niamh-silver-eyes-n17/README.md) · [上轮 N16 已交](../ForDesignScreenShot/2026-12-22_for-s3-section2-n16/01_Delivery.md)。已登记工作站 06，按回执确认进度。本轮无推送授权。SHA-256 3192B7B1810F8F5323F8990D04C0E16571A44A9CFCA93984B7778000C9770B25。
+
+**2026-12-22　[N16 章卡、补光与返回主菜单](2026-12-22_S3_Section2_N16_Unity.md)**　[四张实机反馈](../ForDesignScreenShot/2026-12-22_for-s3-section2-n15-feedback/README.md) · [20 秒合成](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R11/FairyHills_N16_preview.mp4) · [工作站输入](../TechnicalArt/unity_drop/2026-12-22_S3_Section2_N16/README.md) · [回传区](../ForDesignScreenShot/2026-12-22_for-s3-section2-n16/README.md)。工作站 06 已登记，按回执确认进展。[N15 已交付发布](../ForDesignScreenShot/2026-12-22_for-s3-section2-n15/02_Publish.md)。N16 无提交和推送授权，设计端 17 号尾声独立继续。 SHA-256 `AFFDB7A0018B37493394925B2F9E55E1BF7AD2827FCE1BF1027FBB7E526DFE5F`。
+
+**2026-12-22　石廊第二节 [N15 · R10 返修](2026-12-22_S3_Section2_N15_Unity.md)**　[工作站已接单，勿重发](../ForDesignScreenShot/2026-12-22_for-s3-section2-n15/00_Received.md)。[输入](../TechnicalArt/unity_drop/2026-12-22_S3_Section2_N15/README.md) · [接单、报告、发布](../ForDesignScreenShot/2026-12-22_for-s3-section2-n15/README.md)。唯一任务单 SHA-256 `B1008F681F8A0DF266459AE5CE8993857D7F7C02FEC5CAF9D219FA7EE2FBBABA`。仅 Unity 仓在交付核验后推 Git 与 LFS。以下为历史。
+
+<!-- N14-current -->
+**2026-12-21　石廊第二节《花落石廊》N14**　第一节 R11 与第二节 HTML 已确认。工作站已交付原工程 Play Mode，待负责人试玩和听音。本单已收、已交付，以交付报告更新派发时的待实施状态。保留派发原文及校验值。无需重复执行。
+
+[分段回看实机](../ForDesignScreenShot/2026-12-21_for-s3-section2-n14/review.html) · [设计与试玩](../StoryDesign/石廊第二节_花落石廊_设计与试玩_N14_2026-12-21.pdf) · [开发与反馈](../TechnicalArt/石廊第二节_从手势到光环_开发与反馈_N14_2026-12-21.pdf) · [玩法依据](../StoryDesign/S3_SECTION2_N14_2026-12-21.md) · [工程与测试](../TechnicalArt/S3_SECTION2_PRODUCTION_N14_2026-12-21.md) · [提示词复盘](../MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R04/N14_prompt_review.md)
+
+[全程预览](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/wall_u2_r04.html) · [直达触墙](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/wall_u2_r04_n14.html) · [直达石字](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/wall_u2_r04_pickup_n14.html) · [32 张反馈](../ForDesignScreenShot/2026-12-21_for-s3-section2-r03-feedback/README.md) · [回传与待验项](../ForDesignScreenShot/2026-12-21_for-s3-section2-n14/README.md)
+
+[已执行单](2026-12-21_S3_Section2_N14_Unity.md) · [派发快照](../TechnicalArt/unity_drop/2026-12-21_S3_Section2_N14/README.md) · [收单](../ForDesignScreenShot/2026-12-21_for-s3-section2-n14/00_Received.md) · [交付校验](../ForDesignScreenShot/2026-12-21_for-s3-section2-n14/01_Delivery.md) · [原报告](../ForDesignScreenShot/2026-12-21_for-s3-section2-n14/S3_Section2_N14.md)。无本轮提交、推送或 LFS 授权。
+
+## 过往记录（按各版当时状态留档）
+<!-- /N14-current -->
+
+**2026-12-20　负责人确认 R11 五项无问题。** 石廊第二节正在[设计试排](../TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/README.md)，没有新的工作站任务，不重发 R11。
+
+**2026-12-20　R11 已执行并回传，勿重发。** [交付导读](../ForDesignScreenShot/2026-12-20_for-s3-corridor-playtest-r11/README.md) · [唯一执行单](2026-12-20_S3_Corridor_Playtest_R11_Unity.md) · [反馈图](../ForDesignScreenShot/2026-12-20_for-s3-corridor-r10-feedback/README.md) · [输入包](../TechnicalArt/unity_drop/2026-12-20_S3_Corridor_Playtest_R11/README.md)。石廊字幕、地面银簪和回忆选择。R10 已执行并收到反馈，留作历史，不重发。
+
+**2026-12-19　R10 已回传，待负责人试玩。** [R10 原单](2026-12-19_S3_Corridor_Playtest_R10_Unity.md)已执行，勿重发。[实测导读](../ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r10/README.md) · [正式交付](../ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r10/01_Delivery.md)。未提交、未推送。
 
 **2026-12-19　R09 工作站已回传，待负责人试玩。** [R09 原单已执行，勿重发](2026-12-19_S3_Corridor_Playtest_R09_Unity.md)。[设计与开发记录](../TechnicalArt/S3_CORRIDOR_DESIGN_R09_2026-12-19.md) · [影片时间与数据](../ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r09/README.md) · [当前任务](../STORYBOARD_RESUME.md) 下方为历史记录。
 

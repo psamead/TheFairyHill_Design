@@ -1,0 +1,57 @@
+0.001 start 1280x720 Ch2_S3_TombCorridor 0 0 grass True
+0.005 claim 0 0 grass (2.70, 0.01) ground=True
+0.006 hud hidden pause=False 0 0 grass (2.70, 0.01)
+1.621 RT count 17 backdrops 0 frame 1549
+1.622 same frame 1549 grass fire duplicateFire duplicateGrass True True False False
+1.623 claim 1 1 fire (2.70, 0.01) ground=True
+1.623 hud hidden pause=True 1 1 fire (2.70, 0.01)
+2.346 other pause scale=0 card=False
+2.346 hud hidden pause=False 1 1 fire (2.70, 0.01)
+2.829 hud hidden pause=True 1 1 fire (2.70, 0.01)
+3.595 snap First 1 1 fire hidden at=(2.70, 0.01)
+4.514 nested pause scale=0 card=False
+4.514 after nested scale=0.75
+4.908 card Second ResourceCard(Clone) 320x180 pause=True caption=Otherworld Fire/ANY KEY — NEXT · ESC — SKIP
+5.515 snap Second 1 1 fire hidden at=(2.70, 0.01)
+5.987 freeze Second dx=0 dt=0 held=False
+6.394 hud hidden pause=False 1 1 fire (2.70, 0.01)
+6.398 hud grass 1 c=True w=True pause=False 1 1 fire (2.70, 0.01)
+6.635 hud fire 1 c=True w=True pause=False 1 1 fire (2.70, 0.01)
+6.936 restored Second bg=False pos=(2.70, 0.01) clock=5.408234 fire 1 c=True w=True
+7.049 snap SecondAfter 1 1 fire fire 1 c=True w=True at=(2.70, 0.01)
+7.049 release 0.75 1 1 fire
+7.050 RT count 17 backdrops 0 frame 3278
+7.053 hud hidden pause=True 1 1 fire (2.70, 0.01)
+7.979 hud fire 1 c=True w=True pause=False 1 1 fire (2.70, 0.01)
+8.131 cycle 0 seconds=1.081 frames=360 scale=1
+8.133 RT count 17 backdrops 0 frame 3638
+8.134 hud hidden pause=True 1 1 fire (2.70, 0.01)
+9.066 hud fire 1 c=True w=True pause=False 1 1 fire (2.70, 0.01)
+9.217 cycle 1 seconds=1.084 frames=359 scale=1
+9.218 RT count 17 backdrops 0 frame 3997
+9.220 hud hidden pause=True 1 1 fire (2.70, 0.01)
+10.149 hud fire 1 c=True w=True pause=False 1 1 fire (2.70, 0.01)
+10.300 cycle 2 seconds=1.081 frames=353 scale=1
+10.301 RT count 17 backdrops 0 frame 4350
+10.303 hud hidden pause=True 1 1 fire (2.70, 0.01)
+11.232 hud fire 1 c=True w=True pause=False 1 1 fire (2.70, 0.01)
+11.383 cycle 3 seconds=1.082 frames=360 scale=1
+11.384 RT count 17 backdrops 0 frame 4710
+11.386 hud hidden pause=True 1 1 fire (2.70, 0.01)
+12.315 hud fire 1 c=True w=True pause=False 1 1 fire (2.70, 0.01)
+12.467 cycle 4 seconds=1.082 frames=416 scale=1
+12.467 RT count 17 backdrops 0 frame 5126
+12.469 hud hidden pause=True 1 1 fire (2.70, 0.01)
+13.400 hud fire 1 c=True w=True pause=False 1 1 fire (2.70, 0.01)
+13.550 cycle 5 seconds=1.083 frames=394 scale=1
+13.551 RT count 17 backdrops 0 frame 5520
+13.553 hud hidden pause=True 1 1 fire (2.70, 0.01)
+14.483 hud fire 1 c=True w=True pause=False 1 1 fire (2.70, 0.01)
+14.633 cycle 6 seconds=1.081 frames=396 scale=1
+14.634 RT count 17 backdrops 0 frame 5916
+14.635 hud hidden pause=True 1 1 fire (2.70, 0.01)
+15.566 hud fire 1 c=True w=True pause=False 1 1 fire (2.70, 0.01)
+15.719 cycle 7 seconds=1.084 frames=422 scale=1
+15.719 RT count 17 backdrops 0 frame 6338
+16.283 end 1 1 fire pause=False bound=False
+16.283 FINISHED

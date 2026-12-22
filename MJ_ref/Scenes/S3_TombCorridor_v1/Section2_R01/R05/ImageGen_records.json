@@ -1,0 +1,30 @@
+[
+  {
+    "prompt": "Create a brand new 16:9 wide landscape full-bleed storybook illustration in exactly this inked cel art style, same two little best friends, matching original character designs, compact proportions, garments, hair and brushwork. New scene, new playful action, golden late summer: a sea of red poppy flowers, ivory daisies, little yellow buttercups and soft grasses covering the Irish hillside, a few loose petals flying. They play chase, running to the RIGHT, both laughing, separated by a small gap. On left Niamh with very long golden blonde hair streaming out behind, tiny silver leaf band, PALE PEARL GREY-WHITE IRIS eyes with pupils and catchlights, deep green embroidered cloak, cream dress with vertical green gold knotwork front band and green boots. She skips forward reaching for her friend. On right Oisín running ahead toward right with head turned back smiling at Niamh, dark brown eyes, short copper curly bob with a large clearly visible lush flower crown of red roses and white daisies on her HEAD, embroidered red cape flying behind, ivory dress, brown boots. Full body joyful mid-stride, natural arms and legs with distinct anatomical hands, no hand contact. Pull camera back a bit so both children fit with breathing room and hair flows, filling central 72 percent height. Amber rim light, pale honey sky, broad flat muted distant rolling hills, hand inked cel shapes, dark painterly wild grasses at very bottom leave bottom center calm for future subtitle. NO writing, text, symbols, UI or borders.",
+    "refs": [
+      "R04/Eyes/OP01_meadow_eye_v1.png"
+    ],
+    "output": "Meadow_source.png",
+    "model": "ImageGen",
+    "id": "371c18b4-9286-4ce0-b0ba-4fadd4a0d7ce"
+  },
+  {
+    "prompt": "Create one isolated transparent 2D side-scroller game sprite in the inky hand-painted graphic style of the dark teal tomb stonework visible around the UI of the reference. ONLY one solid vertical ancient stone sliding door LEAF: single natural monumental slab, width about 65% of height, portrait. Direct front orthographic view. Distinct irregular silhouette, big angled broken corners, hand-chiseled uneven chunky edges flaking in places, subtle slope top, flat base. Very dark petrol blue slate-green face with broad quiet unmarked central area for later gameplay symbols. Rough asymmetrical bevels, cool muted grey teal top highlights, charcoal-black expressive fine tapered ink crevices branching near edges and broad flat cel-shaded facets. A few small flecks of olive lichen cling to fractured corners. Harmonize with the ancient rock platform in reference. No writing, symbols, panels, UI, characters, arch, pillars, frame, steps, ground, cast shadow, aperture or backdrop. One solid stone only, fully visible with narrow transparent padding around it.",
+    "refs": [
+      "ForDesignScreenShot/2026-12-21_for-s3-section2-n14/References/S3_Section2_N14/Door.jpg"
+    ],
+    "output": "Slab_source.png",
+    "model": "ImageGen",
+    "id": "e69b980c-92e7-4972-a2bb-1776e0552036"
+  },
+  {
+    "prompt": "Precise local retouch of image 1, square crop, same framing, same drawing. Replace ONLY the two dangling green acorns and their short hanging strings at the waist with ONE small, clearly HEART-SHAPED bronze belt ornament hanging immediately below the knot of the gold waist cord. Exactly one symmetrical HEART with two rounded lobes, clear V notch and one pointed bottom, pale enamel face, warm bronze double contour with tiny interlace motif as in reference image 2, dark warm tapered ink outlines to match image 1. The new heart is centered at 53% across and 51% down the picture, width about 14% of the image, i.e. similar size to both acorns together. Preserve exact pose, folds, belt, arms, cloak, green clover at chest, lighting, style, palette, angle and background exactly, including all edges. Remove both acorns. No text. Return edited first image only.",
+    "refs": [
+      "Meadow_source.png (1030,338,384,384)",
+      "MJ_ref/HEART_BUCKLE_REF.png"
+    ],
+    "output": "Heart_source.png",
+    "model": "ImageGen",
+    "id": "e0ab68e7-8f84-4091-9864-2401b70431e8"
+  }
+]

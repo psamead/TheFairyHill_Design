@@ -1,0 +1,19 @@
+@font-face{font-family:Uncial;src:url('../../../../../TechnicalArt/fonts/UncialAntiqua-Regular.ttf')}
+#satchel{position:fixed;inset:auto;margin:0;padding:0;background:transparent;border:0;color:#efe7d2;max-width:none;max-height:none;container-type:inline-size;overflow:visible}
+#satchel::backdrop{background:#04100bbd;backdrop-filter:blur(3px)}
+.case{font:2.2cqw/1.25 Fondamento,serif;background:linear-gradient(#23150c49,#1a0e08a6),url('../../../../UI/Satchel/Satchel_Leather_U3_tile_v1.png') center/53%;border:.32cqw solid #261407;border-radius:2.4cqw;box-shadow:inset 0 0 4cqw #210f0999,0 2cqw 5cqw #0007;padding:2.7cqw 4.3cqw 2.2cqw}
+.case header{font:4.3cqw/1.2 Uncial,Fondamento,serif}.case button{color:#f8ecd6;font:2cqw Fondamento;background:#30281e;border:1px solid #bdac84;border-radius:0;padding:.35cqw 1.7cqw}.case button:hover,.case button:focus-visible{background:#54452b;outline-color:#f0d38d}
+.case .tabs{display:flex;gap:4.8cqw;color:#cdbfa7;align-items:center;border-bottom:1px solid #a08c62;margin:1.6cqw 0 2cqw;padding-left:1cqw}
+.tabs span{padding:.65cqw 0}.tabs strong{font-weight:normal;color:#f4d989;border-bottom:.23cqw solid;margin-bottom:-1px;padding:.65cqw 0}
+.pouch{border:.28cqw double #bca66e;position:relative;box-shadow:inset 0 0 3cqw #020c0dbd;background:linear-gradient(#05191342,#0717118a),url('../../../../UI/Satchel/Satchel_Linen_U4_tile_v1.png') center/50%;padding:1.4cqw 2.3cqw 1.9cqw}
+.pouch:before,.pouch:after{content:'◆';color:#edd293;position:absolute;font:1.4cqw serif;top:-.95cqw;left:-.75cqw}
+.pouch:after{inset:auto -.75cqw -.95cqw auto}
+#pockets{display:grid;grid-template-columns:repeat(3,1fr);padding:.4cqw 0 1.6cqw}
+#pockets div{text-align:center;border-left:1px solid #e9daaf3d}#pockets div:first-child{border:0}
+#pockets svg{display:block;height:11.5cqw;margin:.4cqw auto .8cqw;overflow:visible}
+#pockets .held svg{filter:drop-shadow(0 .3cqw .4cqw #050703) drop-shadow(0 0 .6cqw #c894383d)}
+#pockets .held{color:#ffdd91}#pockets .lost{color:#b5bcaa}#pockets .used{color:#a0d2c5}
+#summary{font:1.92cqw Fondamento;display:flex;justify-content:space-between;border-top:1px solid #e9daaf4a;padding:.95cqw .7cqw 0;color:#e5d8bd}
+.case footer{font:1.85cqw Fondamento;color:#dbcbac;margin-top:1.5cqw}
+#bagButton{border-color:#aa9164;color:#f7dca5}#bagButton:disabled{opacity:.45}
+

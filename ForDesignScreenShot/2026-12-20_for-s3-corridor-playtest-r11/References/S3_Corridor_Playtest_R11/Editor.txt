@@ -1,0 +1,29 @@
+Command	Success	Result	Parameters
+eval	true	{"output":null,"diagnostics":[],"success":true,"result":"10 => 3"}	{"code":"var v=UnityEditor.EditorWindow.GetWindow(System.Type.GetType(\"UnityEditor.GameView,UnityEditor\"));var a=v.GetType().GetProperty(\"selectedSizeIndex\",System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Public|System.Reflection.BindingFlags.Instance);var b=a.GetValue(v);a.SetValue(v,3);v.Focus();return b+\" => \"+a.GetValue(v);"}
+
+Command	Success	Result	Parameters
+eval	true	{"output":null,"diagnostics":[],"success":true,"result":"MainMenu"}	{"code":"var s=UnityEngine.SceneManagement.SceneManager.GetActiveScene(); if(!s.isDirty&&!UnityEditor.EditorApplication.isPlaying&&UnityEngine.SceneManagement.SceneManager.sceneCount==1)UnityEditor.SceneManagement.EditorSceneManager.OpenScene(\"Assets/Scenes/MainMenu.unity\");return UnityEngine.SceneManagement.SceneManager.GetActiveScene().name;"}
+
+Command	Success	Result	Parameters
+eval	true	{"output":null,"diagnostics":[],"success":true,"result":"scenes=1 active=MainMenu dirty=False play=False pin=(x:0.00, y:0.00, width:1200.00, height:1840.00) guid=769bc314568dda6438e6a0df58c0d148 Replay page count=2"}	{"code":"var s=UnityEngine.SceneManagement.SceneManager.GetActiveScene();var path=\"Assets/_Project/Art/Backgrounds/S3_TombCorridor/S3_Oisin_hairpin_r06_composite_v1.png\";var a=UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.Sprite>(path);var r=UnityEditor.AssetDatabase.LoadAssetAtPath<TheFairyHills.Gameplay.OpeningSequenceData>(\"Assets/_Project/Data/Storyboards/S3_HairpinReplay.asset\");return \"scenes=\"+UnityEngine.SceneManagement.SceneManager.sceneCount+\" active=\"+s.name+\" dirty=\"+s.isDirty+\" play=\"+UnityEditor.EditorApplication.isPlaying+\" pin=\"+a.rect+\" guid=\"+UnityEditor.AssetDatabase.AssetPathToGUID(path)+\" Replay page count=\"+r.frames.Length;"}
+
+8
+
+sampledUtc        : 12/20/2026 3:43:36 AM
+ageMs             : 148
+compilationFailed : False
+compiling         : False
+consoleErrors     : 0
+consoleWarnings   : 7
+consoleLogs       : 0
+seeded            : True
+
+
+Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus.
+Failed to collect Windows signature for C:\Users\Administrator\.unity\relay\relay_win.exe: Input data cannot be coded as a valid certificate.
+Failed to collect Windows signature for C:\Users\Administrator\.unity\relay\relay_win.exe: Input data cannot be coded as a valid certificate.
+Failed to collect Windows signature for C:\Users\Administrator\AppData\Local\OpenAI\Codex\bin\6345be12207e4cb0\codex.exe: Input data cannot be coded as a valid certificate.
+Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus.
+Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus.
+Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus.
+Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus.

@@ -1,0 +1,14 @@
+0.000 start 1280x720 MainMenu
+0.805 key Enter
+3.244 key Space
+4.853 key Space
+6.263 OP01 OP01_meadow_eye_v2
+6.291 mark OP01 ch1_S0_prologue pos=- pause=False
+7.532 key Space
+9.030 key Space
+10.528 key Space
+11.986 title ASTRAY image=OP01_meadow_eye_v2 dim=0.64
+12.012 mark Astray ch1_S0_prologue pos=- pause=False
+17.674 village lighting=Niamh_Light enabled=False intensity=1.20, Global Light 2D enabled=True intensity=1.00 visible player=8
+17.700 mark Village Ch1_S1_Village pos=(3.50, 0.00) pause=False
+18.201 FINISHED

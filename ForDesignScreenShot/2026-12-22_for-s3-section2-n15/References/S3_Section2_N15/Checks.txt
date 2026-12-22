@@ -1,0 +1,2 @@
+Command	Success	Result	Parameters
+eval	true	{"output":null,"diagnostics":[],"success":true,"result":"21 section two checks passed"}	{"code":"var t=System.Type.GetType(\"TheFairyHills.Editor.SectionTwoChecks, Assembly-CSharp-Editor\");try{return t.GetMethod(\"Run\").Invoke(null,null);}catch(System.Exception ex){return ex.ToString();}"}

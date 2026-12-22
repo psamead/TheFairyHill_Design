@@ -1,0 +1,15 @@
+0.000 start 1920x1080 MainMenu
+0.006 audio 48000 Stereo
+0.809 key Enter
+3.280 key Space
+4.891 key Space
+6.343 OP01 OP01_meadow_eye_v2
+6.402 mark OP01 ch1_S0_prologue pos=- pause=False
+7.644 key Space
+9.142 key Space
+10.644 key Space
+12.104 title ASTRAY image=OP01_meadow_eye_v2 dim=0.64
+12.149 mark Astray ch1_S0_prologue pos=- pause=False
+17.913 mark Village Ch1_S1_Village pos=(3.50, 0.00) pause=False
+18.517 saved 487 failures 0 time 18.4111266999971 mixBytes 7110360
+18.521 FINISHED

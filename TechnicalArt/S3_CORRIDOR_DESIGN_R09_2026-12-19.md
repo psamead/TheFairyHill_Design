@@ -1,5 +1,7 @@
 # 森林铁十字与石廊里火｜设计与开发记录 R09
 
+**后续修订**　[试玩反馈已进入 R10](S3_CORRIDOR_DESIGN_R10_2026-12-19.md)。黑底获得卡、紧凑双件和未收火的后排图标现有新要求。本篇实测仅描述 R09。
+
 2026-12-19 · 《妖精丘陵》第一章森林和第二章 S3。供负责人、美术、开发、教学和接手 Agent 使用。对应[人读 Word](森林铁十字与石廊里火_设计与开发图解_R09_2026-12-19.docx)与[PDF](森林铁十字与石廊里火_设计与开发图解_R09_2026-12-19.pdf)。工作站已交付，负责人确认了设计预览，原工程的最终观感、听感和实际手感仍待反馈。
 
 [本轮反馈与预览](../ForDesignScreenShot/2026-12-19_for-s3-corridor-r08-feedback/README.md) · [上版设计](S3_CORRIDOR_DESIGN_R08_2026-12-18.md) · [原执行单](../CommandForAgentToInitialRun/2026-12-19_S3_Corridor_Playtest_R09_Unity.md) · [实录导读](../ForDesignScreenShot/2026-12-19_for-s3-corridor-playtest-r09/README.md) · [接续入口](../STORYBOARD_RESUME.md)

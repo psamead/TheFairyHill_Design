@@ -1,0 +1,27 @@
+Command	Success	Result	Parameters
+eval	true	{"output":null,"diagnostics":[],"success":true,"result":"10 => 3"}	{"code":"var v=UnityEditor.EditorWindow.GetWindow(System.Type.GetType(\"UnityEditor.GameView,UnityEditor\"));var a=v.GetType().GetProperty(\"selectedSizeIndex\",System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Public|System.Reflection.BindingFlags.Instance);var b=a.GetValue(v);a.SetValue(v,3);v.Focus();return b+\" => \"+a.GetValue(v);"}
+
+Command	Success	Result	Parameters
+eval	true	{"output":null,"diagnostics":[],"success":true,"result":"MainMenu"}	{"code":"var s=UnityEngine.SceneManagement.SceneManager.GetActiveScene(); if(!s.isDirty&&!UnityEditor.EditorApplication.isPlaying&&UnityEngine.SceneManagement.SceneManager.sceneCount==1)UnityEditor.SceneManagement.EditorSceneManager.OpenScene(\"Assets/Scenes/MainMenu.unity\");return UnityEngine.SceneManagement.SceneManager.GetActiveScene().name;"}
+
+Command	Success	Result	Parameters
+eval	true	{"output":null,"diagnostics":[],"success":true,"result":"scenes=1 active=MainMenu dirty=False play=False sprites=24 shaderErrors=False"}	{"code":"var s=UnityEngine.SceneManagement.SceneManager.GetActiveScene();var path=\"Assets/_Project/Resources/S3Section2\";var err=UnityEditor.ShaderUtil.ShaderHasError(UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.Shader>(path+\"/WallSweep.shader\"));var count=UnityEditor.AssetDatabase.FindAssets(\"t:Sprite\",new[]{path}).Length;return \"scenes=\"+UnityEngine.SceneManagement.SceneManager.sceneCount+\" active=\"+s.name+\" dirty=\"+s.isDirty+\" play=\"+UnityEditor.EditorApplication.isPlaying+\" sprites=\"+count+\" shaderErrors=\"+err;"}
+
+15
+
+sampledUtc        : 12/20/2026 10:38:44 PM
+ageMs             : 215
+compilationFailed : False
+compiling         : False
+consoleErrors     : 0
+consoleWarnings   : 5
+consoleLogs       : 1
+seeded            : True
+
+New entries only, after receipt cursor 9
+Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus.
+Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus.
+Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus.
+Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus.
+Iron Cross revealed at (48.50, 0.53) (distance 2.93).
+Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus.

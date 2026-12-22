@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "seq": 46,
+      "timestampUtc": "2026-12-22T00:05:23.9176987Z",
+      "level": "log",
+      "logType": "Log",
+      "message": "Iron Cross revealed at (48.50, 0.53) (distance 2.93).",
+      "stackTrace": "UnityEngine.Debug:Log (object,UnityEngine.Object)\nTheFairyHills.Gameplay.IronCrossPickup:Update () (at Assets/_Project/Scripts/Gameplay/IronCrossPickup.cs:154)\n",
+      "seeded": false
+    },
+    {
+      "seq": 47,
+      "timestampUtc": "2026-12-22T00:05:53.5122104Z",
+      "level": "log",
+      "logType": "Log",
+      "message": "Iron Cross revealed at (48.50, 0.53) (distance 2.93).",
+      "stackTrace": "UnityEngine.Debug:Log (object,UnityEngine.Object)\nTheFairyHills.Gameplay.IronCrossPickup:Update () (at Assets/_Project/Scripts/Gameplay/IronCrossPickup.cs:154)\n",
+      "seeded": false
+    }
+  ],
+  "cursor": 47,
+  "session": "51c91c0bf9f64b73b3096d5bfbc6ce87",
+  "returned": 2,
+  "dropped": false,
+  "reset": false,
+  "counts": {
+    "error": 2,
+    "warn": 23,
+    "log": 22
+  },
+  "groundTruth": {
+    "sampledUtc": "2026-12-22T00:07:23.207509Z",
+    "ageMs": 164,
+    "compilationFailed": false,
+    "compiling": false,
+    "consoleErrors": 0,
+    "consoleWarnings": 0,
+    "consoleLogs": 5,
+    "seeded": true
+  }
+}
