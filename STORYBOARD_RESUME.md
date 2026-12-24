@@ -1,10 +1,10 @@
 # 妖精丘陵：新对话接续入口
 
-## 2026-12-24　当前任务 · 工作站 06 发布 Unity 剩余内容
+## 2026-12-24　当前任务 · 设计与 Unity 两仓发布复核
 
-设计 17 → 工作站 06。[N21 任务单](CommandForAgentToInitialRun/2026-12-24_Git_LFS_Publish_N21_Unity.md) · [接单、交付与发布回执](ForDesignScreenShot/2026-12-24_for-git-lfs-publish-n21/README.md)。06 已回传 00 接单及 01 发布前清单，远端结果查 02。负责人授权本轮 Unity main 提交、Git 与 LFS 推送，并要求工作站补记规则及突发事件。派单前工程 HEAD 与本地跟踪引用均为 947d1fd，真实远端由 06 核对。旧稿和证据按用途审查，动态字体沿用原规则，保留本地版本。共享知识库见 Workstation Publishing and Incident Recovery N21 2026-12-24。
+设计 17 → 工作站 06。[N21 任务单](CommandForAgentToInitialRun/2026-12-24_Git_LFS_Publish_N21_Unity.md) · [接单、交付与发布回执](ForDesignScreenShot/2026-12-24_for-git-lfs-publish-n21/README.md)。06 已回传[最终发布记录](ForDesignScreenShot/2026-12-24_for-git-lfs-publish-n21/02_Publish.md)。Unity main 已到 e3ecb2f，工作站回读 1,267 个独立对象，长度与 SHA-256 全部吻合。负责人授权本轮 Unity main 提交、Git 与 LFS 推送，并要求工作站补记规则及突发事件。派单前工程 HEAD 与本地跟踪引用均为 947d1fd，真实远端由 06 核对。旧稿和证据按用途审查，动态字体沿用原规则，保留本地版本。共享知识库见 Workstation Publishing and Incident Recovery N21 2026-12-24。
 
-N21 由工作站单独执行。负责人另行授权设计端发布 ShareWorkFolder，按普通 Git、LFS 分批核对。设计端不操作 Unity 仓，不改 Psamead 提交包。下次先查 00、01、02 及知识页，分别记录接单、发布前检查和远端回读。下方暂停状态按当日历史查阅。
+N21 由工作站单独执行。负责人另行授权设计端发布 ShareWorkFolder，按普通 Git、LFS 分批核对。设计端不操作 Unity 仓，不改 Psamead 提交包。设计仓普通文件 8f1ac51、媒体 91fb120 已推送。复查旧版至 N17 的 2,583 个对象，LFS 均返回下载入口。新一批 730 条路径共用 608 个对象，其中新增 567 个。本地文件与 LFS 对象已核对哈希，远端按 OID、长度及下载入口复核，未逐个重新下载。作品集系统字体、字体索引与含字体 ZIP 仅留本地，见[作品集说明](ForDesignPortfolio/README.md)。今后接续先看两仓实际状态和新反馈。下方暂停状态按当日历史查阅。
 
 <!-- N20-story25 -->
 ## 2026-12-24　历史任务 · 设计 16–17 已整理至 N20
