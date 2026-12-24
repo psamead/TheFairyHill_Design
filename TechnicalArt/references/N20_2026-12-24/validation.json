@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-24",
+  "export": "Word ExportAsFixedFormat",
+  "alternate": "LibreOffice headless",
+  "word_lo_fields": "text length per PDF page",
+  "check": "A4 rendered both, compared all 18 pages per export, heading, caption, picture and table placement. Word COM font samples.",
+  "N18_verified": 48,
+  "N19_verified": 69,
+  "N20_report_hash_match": [
+    "ZIP",
+    "MP4"
+  ],
+  "books": [
+    {
+      "name": "妖精丘陵_概念设计说明_故事v2.5_2026-12-24",
+      "tables": 4,
+      "pictures": 8,
+      "font": "Microsoft YaHei (Word NameFarEast 微软雅黑)",
+      "docx": "A045141B9E193B9253E771350908B3341345E524DC8C1F9CD19D8AFF7A652A80",
+      "word": [
+        406,
+        486,
+        449,
+        467,
+        661
+      ],
+      "pdf": "DDB326F5F755157B0E27F649825C9802BB7E33DA68FBD86022CE5E7DBC78F8B6",
+      "lo": [
+        391,
+        472,
+        436,
+        455,
+        646
+      ]
+    },
+    {
+      "name": "石门之后_设计与试玩_N20_2026-12-24",
+      "tables": 1,
+      "pictures": 11,
+      "font": "Microsoft YaHei (Word NameFarEast 微软雅黑)",
+      "docx": "F76E5891E79C7EE8CD708B474A4BE475B8E22CFABB938D074369F3A2EC352194",
+      "word": [
+        346,
+        412,
+        432
+      ],
+      "pdf": "A717A14ED5DE4A7E270B46BEE1FB9BAD3BE73107C67FCECCC0E5F3F6267DC679",
+      "lo": [
+        334,
+        400,
+        418
+      ]
+    },
+    {
+      "name": "妖精丘陵_Demo设计与开发实施说明_v2.5_2026-12-24",
+      "tables": 4,
+      "pictures": 12,
+      "font": "Microsoft YaHei (Word NameFarEast 微软雅黑)",
+      "docx": "18913D52C48B98BBF3395E0D9E70E01D0C9D2D8F4DE6C60F8A5763D10C207722",
+      "word": [
+        620,
+        480,
+        374,
+        627,
+        796
+      ],
+      "pdf": "8A8DFEFB1831B7555DFE9594BF7AF433E7C255BF7B18C7429B81AA49E69D1BB6",
+      "lo": [
+        604,
+        464,
+        362,
+        612,
+        781
+      ]
+    },
+    {
+      "name": "尾声与雾中巨石阵_提示词与选图_N20_2026-12-24",
+      "tables": 0,
+      "pictures": 21,
+      "font": "Microsoft YaHei (Word NameFarEast 微软雅黑)",
+      "docx": "04529CF80A20FB61965D5D8F93B1D509253676AE5DE374F5E9B63CF438EE949B",
+      "word": [
+        721,
+        311,
+        350,
+        447,
+        541
+      ],
+      "pdf": "535CFE2769B5ADDF79A56FFEE0BE5BFA055E2127E533E45ADAF35AE54DC0EC92",
+      "lo": [
+        708,
+        300,
+        338,
+        436,
+        526
+      ]
+    }
+  ]
+}

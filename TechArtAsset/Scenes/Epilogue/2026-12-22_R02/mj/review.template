@@ -1,0 +1,56 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>妖精丘陵 · 钢笔线稿试拍</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101c1f;color:#eee3c7;font:16px/1.7 "Microsoft YaHei",sans-serif}main{width:min(93%,1320px);margin:3em auto}header,small,a{color:#e5c38c}h1,h2,h3{font-weight:500;margin:.3em 0}h1{font-size:clamp(26px,3.2vw,44px)}article,.pair{display:grid;grid-template-columns:1fr 1fr;gap:3%;align-items:start}article{border-top:1px solid #455451;padding:2em 0}img{width:100%;display:block;object-fit:contain;max-height:475px;background:#243738}p,figcaption{color:#c1d1c8}figcaption{margin:.5em 0}a{text-underline-offset:5px}figure{margin:0}textarea,input{margin:.4em 0;width:100%;border:1px solid #637773;color:#f4eaca;background:#0b1518;padding:12px;font:15px/1.46 Georgia}textarea{height:13em}button{background:#e6c489;color:#1f2826;cursor:pointer;padding:.77em 1.2em;border:0;margin:.35em .8em .35em 0}button.secondary{color:#e6c489;border:1px solid #786e59;background:none}nav{display:flex;gap:1.5em;flex-wrap:wrap;margin:1em 0 2em}summary{cursor:pointer}details{margin-top:1.5em}label{color:#c1d1c8}output{display:block;color:#f4d095;min-height:1.6em}.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}#evidence{margin:3em 0} @media(max-width:800px){article,.pair,.strip{grid-template-columns:1fr;gap:1em}main{margin:1.3em auto}nav{gap:1em}button{font-size:14px}}
+</style>
+<main>
+<header>THE FAIRY HILLS　 /　 17　 ·　 2026.12.22</header>
+<h1>门后的石阶与假贵族</h1>
+<nav><a href="#A">A　石阶</a><a href="#B">B　伸手</a><a href="#C">C　缩手</a><a href="#evidence">后果与预告</a><a href="index.html">播放至问句</a></nav>
+<article>
+<figure><a href="checks/OP01_clean.png"><img src="checks/OP01_clean.png"></a><figcaption>OP01 无字图　·　三条词已附同一张风格参考</figcaption></figure>
+<div><small>MJ　 /　 石阶已回图，人物待回图</small><h2>先固定构图，再看笔锋</h2>
+<p>石阶用第一轮左下 U3。贵族两张只借姿势、服饰与表情。检查 OP01 的发梢、袖口、草叶和暗面排线。转弯有重墨，末端收细，留得下断笔。</p>
+<p>把每张左图发到 Discord 私聊，复制图片链接粘到右侧。若已有 U3 单图，优先用原图链接。点「复制完整词」后粘入 /imagine。也可以先在 Discord 贴图链，留一个空格，再贴「正文和风格词」。</p>
+<a href="checks/OP01.png">对照原始标注里的实机画面</a></div>
+</article>
+<article><figure><a href="checks/A3_discord_0500.png"><img src="checks/A3_discord_0500.png" alt="05:00 石阶四格"></a><figcaption>05:00　·　石阶第三轮，点击查看原图。尚未选格。</figcaption></figure><div><small>制作经验　/　A3</small><h2>让钢笔线跟着石头转面</h2><p>第一轮 U3 管构图，OP01 管笔触。先缩小看台阶是否连续，再放大看左上踏步的排线和右下阶沿的重墨。负责人认为这轮明显改善。</p><a href="MJ_A3_LESSON.md">三轮对照与英文原词</a></div></article><div id="cards"></div>
+<div id="evidence">
+<h2>两种后果与共用预告</h2>
+<p>审片时并列比较。单条叙事只接本次后果和红花。问句版不进入这三页。</p>
+<div class="strip">
+<figure><a href="plates/1920-give.jpg"><img src="plates/1280-give.jpg"></a><figcaption><a href="outcomes.html#give">交名 → 红花</a>　名字消失，右路亮起。</figcaption></figure>
+<figure><a href="plates/1920-refuse.jpg"><img src="plates/1280-refuse.jpg"></a><figcaption><a href="outcomes.html#refuse">拒绝 → 红花</a>　名字保留，独自找路。</figcaption></figure>
+<figure><a href="plates/1920-flower.jpg"><img src="plates/1280-flower.jpg"></a><figcaption>只有观众看见巨石间的红花。</figcaption></figure>
+</div>
+<nav><a href="outcomes.html">连续审片 · 两种结果再到红花</a><a href="handoff.md">交接</a></nav>
+<details><summary>试排与未采用的笔触</summary>
+<p>以下用来检查叙事、站位和节奏。待钢笔线稿试拍后再选画。</p>
+<div class="strip" id="old"></div>
+<nav><a href="checks/A1_discord_0422.png">A1 · 取 U3 构图</a><a href="checks/A2_discord_0431.png">A2 · 内容偏离</a><a href="art/U3_ink.png">重绘 · 线条过软</a><a href="studies/noble_r01.png">初稿 · 太友善</a></nav>
+</details></div>
+</main>
+<script>
+const jobs=__JOBS__
+const data=[
+ ['U3 石阶','checks/U3.png','以左侧螺旋立石、右侧窄缝和七级踏步定位。先看石阶底面能否压出一笔实黑，亮边能否收成断线。'],
+ ['贵族伸手','art/noble_r02.png','低帽檐下眼睛斜向左下，嘴角露一点牙。掌心向左上。只借这一稿的动作和神态，检查头发与手套关节上的钢笔线。'],
+ ['贵族缩手','art/noble_r02_back.png','两只手都藏进披风。检查脸、帽沿、轮形肩扣能否接回上一张。若脸漂移，优先取这一张的袖口。']
+]
+jobs.forEach(([file,prompt],i)=>{
+ const [name,img,note]=data[i],a=document.createElement('article')
+ a.id=file[0]
+ a.innerHTML='<figure><a href="'+img+'"><img src="'+img+'" alt="'+name+'"></a><figcaption><a href="'+img+'" download>保存图像参考</a>　·　<a href="mj/'+file+'">英文原词</a></figcaption></figure><div><small>IMAGE PROMPT　/　'+a.id+'</small><h2>'+name+'</h2><p>'+note+'</p><label>本张图片链接<input type="url" placeholder="https://cdn.discordapp.com/…"></label><textarea readonly aria-label="MJ"></textarea><button>复制完整词</button><button class="secondary">复制正文和风格词</button><output></output></div>'
+ document.getElementById('cards').append(a)
+ const input=a.querySelector('input'),ta=a.querySelector('textarea'),status=a.querySelector('output')
+ input.oninput=()=>{ta.value=[input.value.trim(),prompt].filter(Boolean).join(' ');status.textContent=''}
+ input.oninput()
+ a.querySelectorAll('button').forEach((btn,k)=>btn.onclick=async()=>{
+  if(!k&&(!input.checkValidity()||!/^https:\/\/\S+$/i.test(input.value.trim()))){status.textContent='请先粘贴本张图片的 HTTPS 链接。';input.focus();return}
+  const s=k?prompt:ta.value
+  try{await navigator.clipboard.writeText(s);status.textContent=k?'已复制正文，记得在前面放图链。':'已复制，含图像参考和 OP01。'}
+  catch{ta.focus();ta.setSelectionRange(ta.value.length-s.length,ta.value.length);status.textContent='文字已选中，按 Ctrl+C 复制。'}
+ })
+})
+for(const n of ['01','02','03a','03b','04'])document.querySelector('#old').innerHTML+='<a href="checks/1920-'+n+'.jpg"><img src="checks/1280-'+n+'.jpg"></a>'
+</script>

@@ -1,5 +1,19 @@
 # Agent 任务单索引与写法
 
+**2026-12-24　工作站 06 · [N21 Unity Git 与 LFS 发布及经验归档](2026-12-24_Git_LFS_Publish_N21_Unity.md)**　[回执](../ForDesignScreenShot/2026-12-24_for-git-lfs-publish-n21/README.md)。仅 Unity 仓获本轮授权，接单与推送分别查 00 和 02。下方为过往派单。任务单 SHA-256 3626771C3BA2AF83CE8AF923E0E10D8A9D24ABBCA693ACDFADEF759D1BC27FF0。
+
+<!-- N20-story25 -->
+**2026-12-24 · 故事 v2.5**　N18 尾声、N19 转场与石阵、N20 Windows 构建录像均已有 06 接单及交付。不重复派发。　[执行单与回执对照](../TechnicalArt/N20_UNITY_REVIEW_2026-12-24.md)
+<!-- /N20-story25 -->
+
+**2026-12-23　当前执行 · [N20 Windows 构建与完整通关录像](2026-12-23_Windows_Build_Playthrough_N20_Unity.md)**　[接单与交付](../ForDesignScreenShot/2026-12-23_for-windows-build-playthrough-n20/README.md)。工作站 06 已登记，N19 [已交付](../ForDesignScreenShot/2026-12-23_for-epilogue-n19/01_Delivery.md)。任务单 SHA-256 88940224E5BE4CA899112F155F5C66E1E37590DCABEDD72D3FCB8AD910E45809 。
+
+**2026-12-23　当前执行 · [N19 尾声转场与中央背影](2026-12-23_Epilogue_N19_Unity.md)**　[输入包](../TechnicalArt/unity_drop/2026-12-23_Epilogue_N19/README.md) · [回执](../ForDesignScreenShot/2026-12-23_for-epilogue-n19/README.md)。工作站 06 已登记。N18 已交付，以下为先前派发记录。SHA-256 EF38A43909E706283C9157B7BC8186662F761E917103B661DDA40538881BFA3A 。
+
+<!-- Epilogue-N18 -->
+**2026-12-22　当前唯一执行入口 · [2026-12-22_Epilogue_N18_Unity.md](2026-12-22_Epilogue_N18_Unity.md)**　设计端 17 已按负责人确认的 [R06 有声预览](../TechArtAsset/Scenes/Epilogue/2026-12-22_R06/Epilogue_R06.mp4) 派单，工作站 06 接单待回执。[输入包](../TechnicalArt/unity_drop/2026-12-22_Epilogue_N18/README.md) 与本机 Docs/References/Epilogue_N18_Input 中 24 项逐一核对，工程 6 项基线匹配。已登记工作站 Docs/AI/UnityProjectContext.md。[回传目录](../ForDesignScreenShot/2026-12-22_for-epilogue-n18/README.md)。下面 N17 是此前状态，N16 的临时 E 返回页由本轮接替，勿重跑。
+<!-- /Epilogue-N18 -->
+
 <!-- N17-review -->
 **2026-12-22　N15–N17 三轮已回传。** [N15 发布](../ForDesignScreenShot/2026-12-22_for-s3-section2-n15/02_Publish.md) · [N16 交付](../ForDesignScreenShot/2026-12-22_for-s3-section2-n16/01_Delivery.md) · [N17 交付](../ForDesignScreenShot/2026-12-22_for-niamh-silver-eyes-n17/01_Delivery.md) · [复核](../TechnicalArt/N17_UNITY_REVIEW_2026-12-22.md)。N15 的发布授权限当轮，后两轮留原工程。此三单供追溯，不重发。
 <!-- /N17-review -->
@@ -165,6 +179,7 @@
 目标：本轮要达成的可观察结果
 输入：设计仓库相对路径、文件版本、参考图或 Prompt 记录
 改动范围：允许修改的文件、场景或排版输出；源文件与导出成品的位置
+本机归档（Unity 工作站）：工程内 Docs/References/<轮次_用途>/；填写本轮实际目录，与共享回传路径分别列出并核对。
 保护现场：已有人手调或未提交的值，以及重建场景前要同步的数据
 步骤：按依赖顺序，尽量只做一小批相互关联的工作
 验收：按任务选择编译 / 场景配置 / Play Mode / 人工画面或听感；资料与排版任务检查来源、版本、文字和图注，以及导出效果

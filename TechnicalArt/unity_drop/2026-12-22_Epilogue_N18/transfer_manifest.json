@@ -1,0 +1,180 @@
+{
+  "copied": [
+    {
+      "path": "Art/A_End.png",
+      "bytes": 2739392,
+      "sha256": "517EB0239655750E55418217D25C764B6DE4797244223725E2C5E8815A9E138D",
+      "source": "TechArtAsset/Scenes/Epilogue/2026-12-22_R06/composite/N18/A_End.png"
+    },
+    {
+      "path": "Art/A_EndBack.png",
+      "bytes": 2786739,
+      "sha256": "FC416CA5E698D6E7D780D02F9923D7AEF6E653C0C32051000C8431D066BFE0F4",
+      "source": "TechArtAsset/Scenes/Epilogue/2026-12-22_R06/composite/N18/A_EndBack.png"
+    },
+    {
+      "path": "Art/A_Overlay.png",
+      "bytes": 529559,
+      "sha256": "B05A5262553B2D9986F3886E412CD136738BF8645BB686EAD7A3267D3BACFCCE",
+      "source": "TechArtAsset/Scenes/Epilogue/2026-12-22_R06/composite/N18/A_Overlay.png"
+    },
+    {
+      "path": "Art/A_Spark.png",
+      "bytes": 351295,
+      "sha256": "0748EE82E6964D55C7D0247585570D35FD0E0DA92B8202956D4C07A0F10B44D8",
+      "source": "TechArtAsset/Scenes/Epilogue/2026-12-22_R06/composite/N18/A_Spark.png"
+    },
+    {
+      "path": "Art/A_Steps.png",
+      "bytes": 11759891,
+      "sha256": "5EB27E323906C44B104C48E831EE7F0F2D13D3770C4D9544DCA544ECF72545D5",
+      "source": "TechArtAsset/Scenes/Epilogue/2026-12-22_R06/composite/N18/A_Steps.png"
+    },
+    {
+      "path": "Art/A_Vines.png",
+      "bytes": 2460903,
+      "sha256": "6541B1D4175546D1327AC3C22397B45E56E01BADC882395BACCAD854C3EAC7F4",
+      "source": "TechArtAsset/Scenes/Epilogue/2026-12-22_R06/composite/N18/A_Vines.png"
+    },
+    {
+      "path": "Art/B_Glint.png",
+      "bytes": 2234329,
+      "sha256": "11D4DB8C3FE06872ED371D6ED1CB4C12EE2C991D2D33A370F28B7A620C6D549E",
+      "source": "TechArtAsset/Scenes/Epilogue/2026-12-22_R06/composite/N18/B_Glint.png"
+    },
+    {
+      "path": "Art/B_Offer.png",
+      "bytes": 2235128,
+      "sha256": "AF068A983CFAB203076D23329A911F54B6AC839141ACBD19E81BF1B305BB1124",
+      "source": "TechArtAsset/Scenes/Epilogue/2026-12-22_R06/composite/N18/B_Offer.png"
+    },
+    {
+      "path": "Art/B_Withdraw.png",
+      "bytes": 2170577,
+      "sha256": "7D541A10A5782551799DA2E8F29D46E192EC53E93F463F331A575782BEBBDAD0",
+      "source": "TechArtAsset/Scenes/Epilogue/2026-12-22_R06/composite/N18/B_Withdraw.png"
+    },
+    {
+      "path": "Art/C_Name.png",
+      "bytes": 2340412,
+      "sha256": "12F5DADF41511810544DA77E8E1897A84FDF8F8B3F983F8F1227223BC4647A6A",
+      "source": "TechArtAsset/Scenes/Epilogue/2026-12-22_R06/composite/N18/C_Name.png"
+    },
+    {
+      "path": "Art/D_Fork.png",
+      "bytes": 2753930,
+      "sha256": "58ED8258AE5FBD32B28AB588EADC182B2A1544F8398D36D0663C09FFCBA98E1D",
+      "source": "TechArtAsset/Scenes/Epilogue/2026-12-22_R06/composite/N18/D_Fork.png"
+    },
+    {
+      "path": "Art/E_Flower.png",
+      "bytes": 2220406,
+      "sha256": "EDCB07BCD137F66FADE59F68C0F36D7B25A8C29041042DE0275A29B1F7B8D6BE",
+      "source": "TechArtAsset/Scenes/Epilogue/2026-12-22_R06/composite/N18/E_Flower.png"
+    },
+    {
+      "path": "Music/Epilogue_At_the_Edge_of_the_Wood_cue_v1.ogg",
+      "bytes": 710872,
+      "sha256": "344EDE679F270BFE4D067A85832B3DE377D07943EDC9652CC18B539EAA8B7F75",
+      "source": "TechArtAsset/Audio/Chapter_II/Epilogue_At_the_Edge_of_the_Wood_cue_v1.ogg"
+    },
+    {
+      "path": "Review/SLIDESHOW_PRODUCTION_RULES.md",
+      "bytes": 6322,
+      "sha256": "8A7AD102BE9D0380B3CD63E078D29DD4ADBF41DBD5FFAE2F475313800F90548D",
+      "source": "TechnicalArt/SLIDESHOW_PRODUCTION_RULES.md"
+    },
+    {
+      "path": "Review/Epilogue_R06.mp4",
+      "bytes": 5630271,
+      "sha256": "86C4A605E4990847FFAE3CA65CB436264D309B800BB22FEF092ADF144852EB0A",
+      "source": "TechArtAsset/Scenes/Epilogue/2026-12-22_R06/Epilogue_R06.mp4"
+    },
+    {
+      "path": "Review/Noble_R06.mp4",
+      "bytes": 1505937,
+      "sha256": "2AF266DF11D54CDFB8621AF0977B6DDAB1D019C68B99F6776227D5B7185B039A",
+      "source": "TechArtAsset/Scenes/Epilogue/2026-12-22_R06/Noble_R06.mp4"
+    },
+    {
+      "path": "Review/vines.jpg",
+      "bytes": 521004,
+      "sha256": "74FA3AEB06CAE2F92230311A76436282C265477B777D483C7D059C9334950AD1",
+      "source": "TechArtAsset/Scenes/Epilogue/2026-12-22_R06/checks/vines.jpg"
+    },
+    {
+      "path": "Review/steps.jpg",
+      "bytes": 617221,
+      "sha256": "5CBF529D29F015DA34C9BB8249E52120C43EA5E8E2B0A687948FB8F7B5C08386",
+      "source": "TechArtAsset/Scenes/Epilogue/2026-12-22_R06/checks/steps.jpg"
+    },
+    {
+      "path": "Review/welcome.jpg",
+      "bytes": 487387,
+      "sha256": "28717EF7972F62D1852B7030788613F6199744C762206D7A02EB5FD375EA76E1",
+      "source": "TechArtAsset/Scenes/Epilogue/2026-12-22_R06/checks/welcome.jpg"
+    },
+    {
+      "path": "Review/iron.jpg",
+      "bytes": 477224,
+      "sha256": "83C145BB5DAC679A0F34590762535AB55CB86BFA46DBC19FCD40D98220B8B5BA",
+      "source": "TechArtAsset/Scenes/Epilogue/2026-12-22_R06/checks/iron.jpg"
+    },
+    {
+      "path": "Review/question.jpg",
+      "bytes": 522347,
+      "sha256": "6FB3386A486B7CFFCF7EAFCBB4AD139A0F1258BFBF6AD52520E4C8E66DF1DD7F",
+      "source": "TechArtAsset/Scenes/Epilogue/2026-12-22_R06/checks/question.jpg"
+    },
+    {
+      "path": "Review/fork.jpg",
+      "bytes": 542142,
+      "sha256": "43A8ECF594304BB6BC19EABAFE4184288D7C713C37432B380EB69ED2BB901FA9",
+      "source": "TechArtAsset/Scenes/Epilogue/2026-12-22_R06/checks/fork.jpg"
+    },
+    {
+      "path": "Review/flower-2.jpg",
+      "bytes": 437590,
+      "sha256": "7D00C8AC0FCAFA74FAC29716D104C8FAB782E4C843AFF8464EFA0B637C0094AA",
+      "source": "TechArtAsset/Scenes/Epilogue/2026-12-22_R06/checks/flower-2.jpg"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1160,
+      "sha256": "07B1356467C2EC58B05B6E15E088062BB8252EFD49FB6A32489D450D02ABC641",
+      "source": "TechnicalArt/unity_drop/2026-12-22_Epilogue_N18/README.md"
+    }
+  ],
+  "existing": [
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/SectionTwo.cs",
+      "bytes": 10271,
+      "sha256": "38F8DB8ECDC3F3C67A4555C00248F4813938D6EC986DD0AF8E20833597D6AEB8"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/SectionTwoPages.cs",
+      "bytes": 19657,
+      "sha256": "92D182D05A96F8760135745F18AE146991E44A1E58A83C649794A2DC0AC3D73B"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/ChapterSceneLoader.cs",
+      "bytes": 12735,
+      "sha256": "9837C6987738ED5E7FD8235A3AAA22D27C40B37574A498943CD691ABA781BE58"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/OpeningSequencePlayer.cs",
+      "bytes": 35164,
+      "sha256": "BBC45BAAF7F52FFC6C42C595265B4EEDBB4947F0689A58A0E4861A433CD24B28"
+    },
+    {
+      "path": "Assets/Scenes/Ch2_S3_TombCorridor.unity",
+      "bytes": 329262,
+      "sha256": "3E3EC21A81BAED6A5C54489CD5002F0363FF0FDA74017A7054E64FA79EFEDADB"
+    },
+    {
+      "path": "ProjectSettings/EditorBuildSettings.asset",
+      "bytes": 1682,
+      "sha256": "B4589AE078A9028DDC7EC9DC6CB47990B3204FE6ADF9BE14A54733CA58925AF0"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+<!doctype html><meta charset="utf-8"><title>B2</title>
+<style>body{margin:0;background:#37606a}canvas{position:absolute;inset:0}</style>
+<body><script>
+const body=`M337 857 L374 756 L399 670 Q403 656 419 650 L459 634 Q448 610 460 601 L486 578 Q414 556 386 530 Q378 523 382 511 L393 461 Q381 452 395 440 L400 390 Q398 383 369 369 Q336 351 341 326 Q344 289 368 249 Q373 230 364 209 Q338 150 336 103 Q335 83 350 80 Q456 79 538 60 Q608 40 639 40 Q679 36 786 87 Q794 91 796 104 L813 177 Q820 204 858 255 Q894 310 1021 402 Q1038 414 1015 467 Q1007 485 992 497 Q1005 509 1003 525 Q1062 566 1010 610 Q1036 641 1007 697 L1012 793 L1016 802 L1012 818 Q1046 881 1018 917 Q1032 951 1041 1032 L244 1032 Z`
+const arm=`M370 753 Q362 757 350 739 Q327 706 313 694 C303 687 279 692 270 683 Q271 668 250 664 Q241 660 233 623 Q215 616 203 632 Q196 641 198 652 L206 679 L225 694 Q226 704 249 712 L216 720 Q194 696 184 703 L186 716 L162 710 Q158 691 147 685 Q130 655 109 655 L103 663 L107 699 Q75 663 55 679 Q43 678 57 697 Q36 710 43 724 L69 726 Q86 734 113 770 Q121 784 162 786 Q170 812 206 816 L219 822 Q302 811 319 817 Q315 826 327 827 L336 856 Q354 908 363 987 Q367 1008 408 997 L448 960 L545 1031 L750 1031 Q803 1001 822 927 L866 795 Q791 760 722 747 L707 796 Q671 846 629 869 Q607 881 614 925 L508 883 Q519 864 516 843 Q434 825 378 779Z`
+const bottom='M367 744 Q406 805 474 779 Q504 807 537 799 L545 713 Q584 737 625 715 Q628 772 650 768 Q685 764 692 731 Q755 728 855 777 Q936 816 956 855 L999 1065 L200 1065 Z'
+const layers=['shirt','mantle','portrait','jacket','forearm']
+async function generate(){
+ const orig=new Image,fix=new Image,coat=new Image;coat.src='source/cover.png'
+ orig.src='../../../../MJ_ref/Slideshow/Epilogue_v1/Epilogue_B_noble_r03_U2_download_v1.png';fix.src='source/repair.png'
+ await Promise.all([orig.decode(),fix.decode(),coat.decode()])
+ for(const id of layers){
+  const a=document.createElement('canvas');a.width=2160;a.height=2120;a.id=id;document.body.append(a)
+  const c=a.getContext('2d');c.scale(2,2);c.imageSmoothingQuality='high'
+  if(id==='jacket'){
+   // The front lapels meet at the owner's blue V. Keep the original facing on both sides.
+   c.save()
+   c.clip(new Path2D('M484 770 L526 681 L650 688 L668 764 L630 854 L612 920 L580 909 L515 879 L527 840 L489 788 L478 778 Z'))
+   c.drawImage(orig,30,22,1032,1032)
+   c.restore()
+   function detail(d,f,s,w=2){
+    const p=new Path2D(d)
+    if(f){c.fillStyle=f;c.fill(p)}
+    if(s){c.lineWidth=w;c.strokeStyle=s;c.stroke(p)}
+   }
+   const ink='#1b110d'
+   c.lineJoin='round'
+   detail('M478 785L529 795Q537 889 558 959L578 1031H466L473 893Z','#27231a')
+   detail('M481 785L526 798L501 1030L461 1030Z','#302a1e')
+   detail('M516 810Q508 892 510 1031L488 1031Z','#181711')
+   detail('M616 777L655 764L636 899L620 1031H533L556 950Z','#231e16')
+   detail('M616 805L635 796L605 1030H575Z','#383026')
+   detail('M539 867Q550 906 562 894L595 845L565 938L553 960L543 920Z','#a87146')
+   detail('M543 868L561 907L577 872L556 937Z','#87512f')
+   detail('M521 808L552 948L608 828L590 1030H519Z','#252115',ink,3)
+   detail('M527 880L552 954L591 891L578 1029L532 1029Z','#2b2618')
+   detail('M527 934L551 967L569 946L534 1002Z','#211d11')
+   detail('M585 932L575 1029L587 1029Z','#3d3525')
+   detail('M526 794Q534 892 551 965L557 953Q536 874 535 786Z','#645039',ink,3)
+   detail('M619 783Q594 889 548 957L554 968Q601 892 623 784Z','#be8954',ink,3)
+   detail('M548 954Q567 928 587 884Q570 916 550 940L542 910Z','#342619')
+   detail('M565 987L558 1013M569 980L565 999',null,ink,2)
+   detail('M487 827L480 939M635 802L615 990M506 825L498 919',null,'#140f0d',2)
+   for(let j=0;j<14;j++)detail('M'+(522+j*.85)+' '+(837+j*6)+'l-8 12',null,'#0e0e0b',1.1)
+   detail('M454 1030H623',null,ink,4)
+   continue
+  }
+  if(id==='forearm'){
+    c.clip(new Path2D(arm.split(' L336 856')[0]+' L336 856 L244 1032 L1041 1032 L976 840 L815 717 L722 700 L388 716 L374 757 L370 753 Z'))
+    c.clip(new Path2D('M0 592H373L376 736L404 717H530Q591 742 651 718H765L955 831L995 1040H0Z'))
+  }else{
+    c.clip(new Path2D(body))
+    if(id==='portrait')c.clip(new Path2D('M0 0H1080V1060H0Z '+bottom),'evenodd')
+    else c.clip(new Path2D('M331 709H991V1040H193Z'))
+  }
+  if(id==='mantle'){
+   c.clip(new Path2D('M639 709L625 1032H1007V701Z'))
+   c.drawImage(coat,-23,54,1090,997)
+  }else if(id==='shirt'){
+    c.drawImage(fix,-23,54,1090,997)
+    c.lineJoin='round'
+    for(const [d,color,w] of [
+     ['M375 759L339 858L248 1030','#170f10',8],
+     ['M385 738L344 863L275 982','#c08954',5],
+     ['M394 746Q440 787 487 770 Q503 777 521 775','#191511',24],
+     ['M367 743Q390 798 474 779 Q501 807 539 799','#120f0c',8],
+
+
+    ]){
+     const p=new Path2D(d)
+     if(d.endsWith('Z')){c.fillStyle=color;c.fill(p)}
+     else{c.lineWidth=w;c.strokeStyle=color;c.stroke(p)}
+    }
+   }
+  else c.drawImage(orig,30,22,1032,1032)
+ }
+ document.title='ready'
+}
+generate()
+</script>
+
+
+
+
+
+
+
+
+

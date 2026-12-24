@@ -1,0 +1,73 @@
+const {createCanvas,loadImage,Path2D}=require('@napi-rs/canvas'),fs=require('fs')
+;(async()=>{
+const W=1140,H=1010,base=await loadImage('checks/master.png'),cross=await loadImage('source/F_prop_cross_full.png')
+const files={},newLayer=n=>{const a=files[n]=createCanvas(W,H);return a.getContext('2d')}
+let c=newLayer('01-OP01')
+const p=(d,fill,stroke,w=2)=>{const path=new Path2D(d);if(fill){c.fillStyle=fill;c.fill(path)}if(stroke){c.lineWidth=w;c.lineJoin='round';c.lineCap='round';c.strokeStyle=stroke;c.stroke(path)}}
+const g=(x,y,u,v,...cols)=>{const gr=c.createLinearGradient(x,y,u,v);cols.forEach((col,i)=>gr.addColorStop(i/(cols.length-1),col));return gr}
+const silhouette=new Path2D('M22 786 C65 806 104 738 166 696 Q104 676 117 593 Q125 563 151 551 Q157 549 155 555 C143 591 190 662 300 584 L313 570 Q256 580 243 513 Q212 482 222 449 Q230 429 235 452 L251 469 Q250 420 287 399 Q297 394 293 404 C257 466 385 482 448 405 Q415 411 409 390 Q410 387 415 391 Q422 398 437 395 Q415 365 433 322 Q389 298 398 254 Q400 249 404 258 C408 272 464 293 503 219 C557 117 561 78 633 54 Q672 12 751 36 Q792 8 810 32 Q833 11 874 43 C936 26 972 109 996 180 Q1013 225 1049 213 Q1055 220 1037 234 Q1028 239 1016 234 Q1042 328 1064 302 Q1067 317 1047 325 Q1028 344 1013 339 Q1015 414 957 396 Q953 431 905 459 Q967 549 998 490 Q1007 515 979 541 Q978 563 958 571 L981 602 Q1030 619 1009 661 Q1028 683 1007 692 L1057 770 Q1095 790 1090 805 Q1113 887 1088 925 L1137 1010 H59 Q39 969 54 953 Q66 990 112 978 Q137 968 151 923 Q49 827 80 812 Q46 821 22 786 Z M444 330 Q433 362 449 381 L485 332 Q464 339 444 330 Z M435 570 L436 570 Z')
+c.save();c.clip(silhouette,'evenodd');c.drawImage(base,0,0);c.restore()
+c=newLayer('02-silver')
+const iris='M852 360 C850 343 856 319 864 314 Q877 304 880 322 Q882 344 871 363 Q858 378 852 360Z M935 361 Q936 332 948 315 Q957 315 948 341 Q943 355 936 366Z'
+p(iris,g(860,314,870,372,'#18202da8','#28334085','#434d5b78'))
+p('M855 331 Q862 312 873 316 Q881 318 879 332 Q874 324 869 326 Q863 324 855 331','#29364445')
+p('M856 339 L857 342','', '#e8e4d8aa',2)
+function acting(layer,brow,mouth){
+ c=newLayer(layer)
+ c.save()
+ const repair=new Path2D('M896 400 Q910 398 938 401 L936 419 Q916 422 895 418Z')
+ c.clip(repair);c.drawImage(base,895,417,44,6,895,398,44,25);c.restore()
+ p('M897 405 Q912 401 936 403 L935 417 L898 417Z',g(897,412,937,412,'#dfa98e65','#e3af95e0','#e6b29851'))
+ c.save();c.clip(new Path2D('M830 287 L840 246 L881 272 L890 286 Q873 283 862 281Z'));c.drawImage(base,837,269,44,10,835,251,50,31);c.restore()
+ p(brow,'#4d2317','#4a1f12',.8)
+ p(mouth,'#693024','#612514',.85)
+}
+acting('03-listening','M837 264 Q857 248 879 268 Q856 255 837 271Z','M906 409 Q917 404 926 407 Q923 414 906 409Z')
+acting('04-alert','M836 257 Q857 258 879 275 Q856 264 836 264Z','M902 411 Q916 405 929 408 Q921 408 902 413Z')
+acting('05-question','M837 269 Q852 250 879 257 Q858 255 837 276Z','M901 413 Q914 404 928 409 Q922 408 901 415Z')
+const edge='#341e0d',fold='#9b7742',shade='#a1854e',light='#f9cc9f'
+c=newLayer('06-sleeve')
+p('M838 698 Q852 684 869 685 Q890 710 927 724 Q913 731 897 769 L836 728 Q827 717 838 698Z',g(858,692,877,760,'#ffdbaf','#ecc197','#caaa72','#836b39'),edge,3.2)
+p('M836 710 Q848 727 881 730 L866 733 L898 757 L897 768 L835 727Z','#9e804ba0')
+p('M850 699 Q861 713 878 715 Q859 709 854 700Z','#9c6d3e99')
+p('M891 764 Q902 741 923 724 L929 726 Q908 742 897 769Z','#b99d65','#674a25',1)
+p('M894 764 Q905 742 926 725',null,'#e9c78f',1)
+c=newLayer('07-iron-sleeve')
+// Reconnect the diagonal bag strap and the folds of the original skirt under the forearm.
+p('M817 700 L864 671 L926 686 L1004 768 L1001 794 L945 816 L912 803 L872 760 L820 724Z',g(926,705,926,813,'#ba914e','#d7b17b','#dfb489','#edbf9e'))
+p('M876 731 L918 714 L971 778 L1017 839 L994 838 L1022 896 L966 816 L934 885 L900 826Z',g(960,739,954,872,'#c09c65','#dcad82','#edc09f','#edbf9c00'))
+p('M928 785 L965 884 Q948 817 948 805 L970 831 L943 776Z','#af8e5388')
+p('M877 725 L930 824 Q911 768 901 741 L940 807 L907 718Z','#b59559')
+p('M978 786 L1031 895 L978 795 L999 835 L944 753Z','#ba9866')
+c.save()
+c.clip(new Path2D('M818 720 L876 703 L889 827 L828 815Z'))
+c.drawImage(base,819,801,82,105,808,707,82,113);c.restore()
+p('M871 709 Q884 760 887 820 L878 772 Z','#382408')
+p('M885 745 Q919 827 948 909 L909 785 L910 811Z','#ad86537a')
+p('M927 686 L990 748 L1049 860 L1011 809 L987 780 L967 739Z','#805325','#351902',2.2)
+p('M950 719 L984 749 L1019 814 L998 790 L977 752Z','#ca8741')
+p('M976 744 L1002 781 M967 743 L986 773',null,'#e4a95c',1.3)
+// Short folded sleeve. Reconnect it directly at the end of the inherited OP01 puff.
+p('M813 704 Q816 688 849 674 L873 646 Q892 642 908 662 Q913 681 899 702 Q882 728 852 732 Q823 733 813 720 Q809 713 813 704Z',g(850,665,884,724,'#f9d1a7','#edc49e','#ecc29a','#b59b63'),edge,2.5)
+p('M815 709 Q832 729 860 717 Q852 715 850 713 Q888 711 905 672 Q900 715 868 726 Q824 740 815 718Z','#aa8c52')
+p('M824 701 Q835 680 858 666 L850 680 Q837 687 824 701 M829 718 Q844 709 855 686 Q851 707 829 718 M887 688 Q888 668 883 664 L888 686','#986737')
+p('M835 703 Q836 696 850 687 M863 675 Q867 667 876 666',null,'#ffdfb8',1.4)
+p('M860 663 Q884 650 902 678 L910 663 Q893 639 871 647Z','#e2bd8f','#8c6436',1.7)
+p('M867 655 Q890 648 905 671',null,'#fff0ca',1.15)
+c=newLayer('08-cross')
+// Crop off suspension ring, keep the clean flared top in front of the bodice.
+c.imageSmoothingQuality='high'
+c.save();c.translate(906,584);c.rotate(-.039)
+c.clip(new Path2D('M-68 -25 L-20 -51 Q-16 -58 0 -61.5 Q16 -58 20 -51 L68 -25 L68 25 L10 47 L-15 41 L-68 25 Z'))
+c.drawImage(cross,-55,-74,110,152);c.restore()
+c=newLayer('09-grip')
+// Gentle knuckle arc and outside of hand seen, with other fingers curling behind the iron.
+p('M874 647 Q878 638 878 624 Q879 616 886 611 Q889 605 894 605 L901 609 L916 602 Q922 600 924 606 Q930 608 929 614 Q934 617 930 624 Q932 631 927 636 Q923 652 915 657 L905 667 Q893 648 874 647Z',g(896,616,920,651,'#f3bda3','#efb69a','#e9af92','#c67f5b'),'#602e17',2.15)
+p('M877 645 Q895 645 906 661 Q923 649 927 633 Q921 652 905 668 Q896 654 877 648Z','#c67c5b')
+p('M894 606 Q900 599 905 603 L913 611 L899 618Z','#36312a')
+p('M890 615 Q894 611 899 615 Q910 605 916 606 Q921 607 923 613 Q927 614 927 622 L917 638 L889 637Z','#f2bba0')
+p('M886 621 Q890 615 897 615 Q906 607 912 607 Q919 610 922 615 M924 606 Q920 603 915 605 M929 615 Q926 610 921 610 M930 624 Q929 619 926 618',null,'#8d4f36',1.45)
+p('M885 623 Q890 616 895 617 Q889 620 885 623 M915 646 Q923 636 925 625 Q925 636 915 646','#c57e5e')
+p('M872 648 Q890 647 905 667',null,'#3c2311',2)
+for(const [name,a] of Object.entries(files))fs.writeFileSync('character/layers/'+name+'.png',a.toBuffer('image/png'))
+})()

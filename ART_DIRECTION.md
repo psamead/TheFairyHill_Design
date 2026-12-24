@@ -2,6 +2,10 @@
 
 # 《妖精丘陵》美术方向：关键场景 · 标题 · 字体
 
+<!-- N20-story25 -->
+**2026-12-24 · 故事 v2.5**　K3 重在伸手又收回的反差。S5 以中长镜头和冷雾拉开空间。早期概念图只参考布局。　[逐轮选片](MJ_ref/Slideshow/Epilogue_v1/PROMPT_REVIEW_N20.md)
+<!-- /N20-story25 -->
+
 > 用于宣传海报、作品集封面、开始菜单背景动图、宣传短片
 
 > 原作者：YiChun Jiang　|　2026-10-11　|　v1.2（标题与游戏内只用英文）
@@ -123,7 +127,11 @@ wide establishing shot for a game title screen, Irish countryside at dusk, an an
 a very tall faceless shadow silhouette faintly visible inside the glowing teal doorway, soft mist, mysterious --v 8.2
 ```
 
-### K3 藤蔓门厅 · 名字交易
+### K3 藤蔓门厅 · 见铁缩手与问名（v2.5）
+
+现行用 [N18 画面](StoryDesign/N20_REVIEW_2026-12-24.md)。妮芙的神情分三拍，收手的人是贵族。K3 不放交易卡、选择光迹、遮脸光晕。
+
+**以下为原宣传图提案，保留原词。**
 
 参考图：SKETCH_2 放进 Image Prompts（--iw 0.7）。妮芙较小，如需更像，可在编辑器中局部重画，或后期把 NIAMH_REF_v2 合成进去。
 

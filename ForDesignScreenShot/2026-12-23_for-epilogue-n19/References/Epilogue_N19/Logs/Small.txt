@@ -1,0 +1,48 @@
+0.000 start 1280x720 Ch2_S3_TombCorridor loadable=True
+0.003 key Escape
+0.261 positioned at first exit with forest and hairpin prerequisites
+2.013 positioned at wall 0/0 pin=True flower=True wall=False lit=False stones= placed=0 floor=Flowers in the corridor
+2.015 audio 48000 Stereo
+2.366 key E
+6.852 memory begins 0/0 pin=True flower=True wall=True lit=False stones= placed=0 floor=Flowers in the corridor
+8.926 mark Palm Ch2_S3_TombCorridor pos=(83.50, 0.01) pause=True
+12.700 mark Returned Ch2_S3_TombCorridor pos=(83.50, 0.01) pause=False
+13.052 end memory clip
+14.455 positioned on gallery with three unplaced stones
+15.220 move (69.13, 8.30)
+15.221 start recording at open-door puzzle
+15.221 key E
+15.883 key LeftArrow
+16.140 key E
+16.399 key E
+16.659 key E
+18.367 camera at gallery (71.70, 11.13, -10.00) ortho=5.4
+18.391 mark DoorOpen Ch2_S3_TombCorridor pos=(69.13, 8.30) pause=False
+18.902 BeyondDoor 1 velocity=(0.00, 0.00)
+18.903 crossed 0/0 pin=True flower=True wall=True lit=True stones=132 placed=3 floor=Landing 4
+19.541 first cue=0 cover=1 listeners=1 eventsystems=1 scale=0 pause=True playing=Epilogue_At_the_Edge_of_the_Wood_cue_v1@0.00
+20.535 entry page=0 cue=1.002653 listeners=1 eventsystems=1 scale=0 pause=True playing=Epilogue_At_the_Edge_of_the_Wood_cue_v1@1.00 held=True visible=0 fill=False hud=False
+21.053 Vines cue=1.515 samples=66796 dsp=8782.507 page=0 scale=1 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=0.00,0.00,0.00,0.00,0.00,0.00,0.00
+21.079 mark Vines Ch2_S3_TombCorridor pos=(66.21, 8.30) pause=True
+31.918 Glint cue=12.373 samples=545663 dsp=8793.365 page=2 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,1.00,0.00,0.00,0.00,0.00,0.00
+31.942 mark Glint Ch2_S3_TombCorridor pos=(66.21, 8.30) pause=True
+33.412 Withdraw cue=13.867 samples=611519 dsp=8794.859 page=2 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,1.00,1.00,1.00,0.00,0.00,0.00
+33.436 mark Withdraw Ch2_S3_TombCorridor pos=(66.21, 8.30) pause=True
+37.985 Question cue=18.453 samples=813791 dsp=8799.445 page=3 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,1.00,1.00,0.00,0.00,0.00,0.00
+38.009 mark Question Ch2_S3_TombCorridor pos=(66.21, 8.30) pause=True
+52.537 Flower cue=33.003 samples=1455417 dsp=8813.995 page=5 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,1.00,1.00,0.00,0.00,0.00,1.00
+52.561 mark Flower Ch2_S3_TombCorridor pos=(66.21, 8.30) pause=True
+54.804 FlowerFade cue=35.264 samples=1555142 dsp=8816.256 page=5 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,1.00,1.00,0.00,0.00,0.00,1.00
+54.827 mark FlowerFade Ch2_S3_TombCorridor pos=(66.21, 8.30) pause=True
+55.262 stopped at 35.69284 cover=0.9920502
+55.473 first title
+56.209 title To be continued… size=73.5 music=False listeners=1 eventsystems=1 scale=0 pause=True playing=
+56.227 mark Title Ch2_S3_TombCorridor pos=(66.21, 8.30) pause=True
+57.974 first stones
+58.961 teaser alpha=1 held=False listeners=1 eventsystems=1 scale=0 pause=True playing=
+58.985 mark Stones Ch2_S3_TombCorridor pos=(66.21, 8.30) pause=True
+61.600 menu loaded 1
+62.551 menu returns=1 BeyondDoor=1 listeners=1 eventsystems=1 scale=1 pause=False playing=MENU_BGM_v1_loop@0.60 epilogue remaining=False
+62.576 mark Menu MainMenu pos=- pause=False
+62.637 saved 1444 failures 0 time 62.5785120000073 mixBytes 24049008
+62.643 FINISHED

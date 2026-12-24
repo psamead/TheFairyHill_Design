@@ -1,5 +1,36 @@
 # 经验库：2D 横版场景从出图到 Unity（《妖精丘陵》第一章，2026-10-26 ~ 10-30）
 
+## 2026-12-24　发布中断后如何续作
+
+先核对[上一轮发布记录](../ForDesignScreenShot/2026-12-22_for-s3-section2-n15/02_Publish.md)与真实远端。N15 的 140 条 LFS 路径共用 137 个对象。首次回读 130 个后，剩余 7 个遇到 unexpected EOF。保留已核验对象，降并发到 2 后复验全部大小与 SHA-256。客户端报错时也先查原单和接单回执，避免重复派发。
+
+[工作站经验库](<//Haoxi-RTX/D/MyObsidian/NoteBookmark/TheFairyHill2D/Workstation Publishing and Incident Recovery N21 2026-12-24.md>)另收录 N20 音频补齐卡住后的封装复验及归档规则。N21 实际结果见[本轮回执](../ForDesignScreenShot/2026-12-24_for-git-lfs-publish-n21/README.md)。
+
+<!-- N20-story25 -->
+**2026-12-24 · 故事 v2.5**　N19 用门光同色层贯穿异步加载。区分自然完成、快进、长按与跳过，逐次检查只回一次菜单。N20 单机录像不证明多机表现。　[N18–N20 案例](N20_UNITY_REVIEW_2026-12-24.md)
+<!-- /N20-story25 -->
+
+## TMP 动态字体与 Git
+
+**2026-12-24 · 负责人确认**　保留本机可用字体。已核实仅由 TextMesh Pro（TMP）自动生成的动态字形、字符表和图集差异，留在工作区，提交时跳过。继续跟踪字体资产及其 .meta。遇到人工改动或实际显示异常时单独检查。
+
+### 为什么预览后会有大段差异
+
+本项目的 `MainMenuSceneBuilder.cs` 用 `AtlasPopulationMode.Dynamic` 创建 Fondamento SDF。显示新字符时，TMP 可以从源字体补出字形并写入图集。本例还启用了 `Clear Dynamic Data On Build`，TMP 在构建前可清空字符表和字形表。因此即使文案与字体选择没变，编辑器保存的 .asset 也可能差很多行。具体哪次操作触发 N18 写入，现有证据无法确定。
+
+### 接手和提交时怎样判断
+
+1. 打开 Unity 前先看 `git status --short`。记录已改字体、源文件和 .meta 的 SHA-256。已有本地改动时，先把实际文件备份到本轮工程的 `Docs/References/<轮次_用途>/`。哈希只能识别版本，无法还原文件。
+2. 用接手副本判断本轮变动，用 Git HEAD 判断累计差异。逐项比较源字体及 GUID、静态或动态模式、图集尺寸与采样、回退链、材质、人工预置字形。静态图集、人工改动或来源不明的混合差异均需保留并单独审阅。
+3. 只有确认可以按需重建且显示正常的动态缓存才跳过。按路径暂存本轮需要的文件，用 `git diff --cached --name-only` 核对。保留 TTF/OTF、配置和人工调整的版本记录。避免整文件回滚、全量暂存或用 .gitignore、skip-worktree、assume-unchanged 隐藏已跟踪字体。
+4. 遇到方框、缺字警告、字形或换行异常时，记录出现问题的页面和字符。在编辑器与构建版对照菜单、背包、字幕中的 `Oisín`、`…`、弯引号、方向箭头与数字，复查源字库、回退和打包依赖。
+
+### 本次判断的依据
+
+Git `947d1fd` 与工作站当前的 `Fondamento-Regular.ttf` 逐字节一致。两版 Fondamento SDF 的源 GUID、动态模式和 1024 × 1024 图集设置相同，字符表分别有 40 和 68 项。这组数字反映累计差异，不能据此推算 N18 一轮新增了多少字符。
+
+[接手及交还哈希](../ForDesignScreenShot/2026-12-22_for-epilogue-n18/References/Epilogue_N18/FontPreservation.md)显示，Opening_Fondamento 和 Liberation 回退字体已恢复到接手版本。Fondamento SDF 保留编辑器写入版 `F2739F00…`，接手版 `0D89E2F3…` 未找回。负责人同意结束旧缓存追查。[N19 复测](../ForDesignScreenShot/2026-12-23_for-epilogue-n19/Epilogue_N19.md)和 [N20 通关](../ForDesignScreenShot/2026-12-23_for-windows-build-playthrough-n20/N20_Report.md)覆盖已走过的流程，未逐字验证所有文本。后续从[接续入口](../STORYBOARD_RESUME.md)查看最新决定。
+
 <!-- N17-review -->
 **2026-12-22　截至 N17　墙与浮板不受灯光影响时，先看角色材质。里火可收、余光保留、领口灯随人。重进核对触发数和灯数，穿门时关闭角色附属光。固定机位的帧间隔只描述该处静止样本。**
 

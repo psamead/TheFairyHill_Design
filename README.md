@@ -1,5 +1,13 @@
 # The Fairy Hills · Design Repository
 
+**2026-12-24 · N21**　[Workstation 06 handoff](STORYBOARD_RESUME.md) · [Unity Git and LFS task](CommandForAgentToInitialRun/2026-12-24_Git_LFS_Publish_N21_Unity.md) · [Receipts](ForDesignScreenShot/2026-12-24_for-git-lfs-publish-n21/README.md). Only the Unity repository is in scope. Check 02 for remote verification.
+
+<!-- N20-story25 -->
+**2026-12-24 · 故事 v2.5**　Niamh need not answer the gatekeeper. The story can continue with her search. N18–N20 delivered. Review player feedback separately.　[Story, playthrough and four illustrated guides](StoryDesign/N20_REVIEW_2026-12-24.md)
+<!-- /N20-story25 -->
+
+**2026-12-24**　[Current handoff and N20 delivery](STORYBOARD_RESUME.md) · [Reviewing TextMesh Pro font changes before staging](TechnicalArt/LESSONS_SCENE_PIPELINE.md#tmp-动态字体与-git).
+
 <!-- N17-review -->
 **截至 N17 回传 · 2026-12-22　[设计与试玩、开发与反馈、提示词图解](StoryDesign/N17_REVIEW_2026-12-22.md)**　每册有 Word 与 PDF。[Agent 接续](STORYBOARD_RESUME.md) · [实测与发布边界](TechnicalArt/N17_UNITY_REVIEW_2026-12-22.md) · [试色和 MJ 复盘](MJ_ref/Slideshow/2026-12-22_SilverEyes_N17/README.md)。工作站 N15 已发布，N16 与 N17 在原工程完成模拟复测，负责人已认可 N17 银灰瞳实机效果。
 <!-- /N17-review -->

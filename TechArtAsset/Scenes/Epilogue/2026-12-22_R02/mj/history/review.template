@@ -1,0 +1,25 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>藤蔓门厅 · 补图与分镜</title>
+<style>
+*{box-sizing:border-box}body{background:#101f23;color:#f1e7cf;font:16px/1.65 "Microsoft YaHei",sans-serif;margin:4% auto;padding:0 4%;max-width:1350px}h1,h2{font-weight:500}header,a,em{color:#d4b47b}em{font:18px Georgia}a{text-underline-offset:4px}article{display:grid;grid-template-columns:1fr 1fr;gap:24px;border-top:1px solid #436061;padding:2em 0}img{display:block;width:100%}h2{margin:0 0 .5em}p{color:#c0d0c7}textarea{display:block;background:#081518;color:#cadbd8;border:1px solid #45615c;padding:12px;width:100%;height:13em;resize:vertical;font:15px/1.45 Georgia}button{padding:.7em 1.4em;background:#e4c48d;color:#10211f;border:none;cursor:pointer;margin:1em 1em 0 0}figure{margin:0}figcaption{margin:8px 0 15px;color:#acbfb5} @media(max-width:800px){article{grid-template-columns:1fr}}
+</style>
+<header>THE FAIRY HILLS　 /　 EPILOGUE　 02</header>
+<h1>藤蔓门厅 · 先看路，再看手</h1>
+<a href="index.html">播放至问句</a>　 ·　 <a href="art/S04_VINE_HALL_REF.png">门厅原画</a>　 ·　 <a href="art/NOBLE_DARK_REF.png">贵族设定</a>
+<p>左边为本地试排，右边是准备词。先试 A，选好一幅共用底图后再决定是否需要 B 和 C。在 Discord 输入 /imagine 后粘贴整段。均未代投。</p>
+<div id="cards"></div>
+<script>
+const jobs=__JOBS__
+const info=[
+ ['A　显路空景 · 先试这一条','同一块刻纹石、同一处缺口。先看缩图里能否沿石板走过去，再看笔触。门厅原画只借色彩与笔触。人物、银光和遮路藤蔓单独叠加。',['01','02'],['藤蔓落地，视线被挡住。','同机位显出缺口，妮芙已经到了另一侧。']],
+ ['B　贵族的手 · 需要时再补','贵族设定只借衣袖材质，门厅原画管光色。挑从右往左、掌心向上、五指自然的一格。若整个人跟着出现，先删掉正文前的设定图链接和 --iw 0.45。',['03a','03b'],['伸手相迎。当前手袖为程序绘制的试排。','铁十字露出后缩手，保留原贵族的脸与身形。']],
+ ['C　遮路藤蔓 · 备用','若现有藤蔓边缘太齐，再只补这一层。看轮廓上有没有可拆的卷须，能否遮严底部。问句镜继续用门厅原图，不把英文交给 MJ。',['04'],['最后一镜停在问句，无按钮。']]
+]
+jobs.forEach(([file,prompt],i)=>{
+const [title,note,shots,captions]=info[i],a=document.createElement('article')
+a.innerHTML='<div>'+shots.map((s,k)=>'<figure><a href="checks/1920-'+s+'.jpg"><img src="checks/1280-'+s+'.jpg"></a><figcaption>'+captions[k]+'</figcaption></figure>').join('')+'</div><div><h2>'+title+'</h2><p>'+note+'</p><textarea readonly aria-label="Discord prompt"></textarea><button>复制英文提示词</button><a href="mj/'+file+'">纯文本</a></div>'
+const box=a.querySelector('textarea'),b=a.querySelector('button');box.value=prompt
+b.onclick=async()=>{box.focus();box.select();try{await navigator.clipboard.writeText(prompt);b.textContent='已复制'}catch{b.textContent='已选中，按 Ctrl+C'}}
+document.querySelector('#cards').append(a)
+})
+</script></html>

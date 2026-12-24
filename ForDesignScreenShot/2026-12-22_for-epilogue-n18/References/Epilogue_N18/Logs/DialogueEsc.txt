@@ -1,0 +1,25 @@
+0.000 start 1280x720 Ch2_S3_TombCorridor loadable=True
+0.003 key Escape
+0.259 positioned at first exit with forest and hairpin prerequisites
+2.510 positioned on gallery with three unplaced stones
+3.268 move (69.17, 8.30)
+3.270 audio 48000 Stereo
+3.271 start recording at open-door puzzle
+3.271 key E
+3.932 key LeftArrow
+4.189 key E
+4.448 key E
+4.706 key E
+6.430 camera at gallery (71.70, 11.13, -10.00) ortho=5.4
+6.453 mark DoorOpen Ch2_S3_TombCorridor pos=(69.17, 8.30) pause=False
+6.985 BeyondDoor 1 velocity=(0.00, 0.00)
+6.986 crossed 0/0 pin=True flower=True wall=True lit=True stones=132 placed=3 floor=Landing 4
+8.470 entry page=0 cue=1.002653 listeners=1 eventsystems=1 scale=0 pause=True playing=Epilogue_At_the_Edge_of_the_Wood_cue_v1@1.00 held=True visible=0 fill=False hud=False
+19.869 Skip cue=12.395 samples=546604 dsp=6851.456 page=2 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,1.00,0.00,0.00,0.00,0.00,0.00
+19.902 mark Skip Ch2_S3_TombCorridor pos=(66.15, 8.30) pause=True
+19.902 key Escape
+20.336 menu loaded 1
+21.288 menu returns=1 BeyondDoor=1 listeners=1 eventsystems=1 scale=1 pause=False playing=MENU_BGM_v1_loop@0.60 epilogue remaining=False
+21.313 mark Menu MainMenu pos=- pause=False
+21.323 saved 430 failures 0 time 21.2776159999776 mixBytes 8188504
+21.324 FINISHED

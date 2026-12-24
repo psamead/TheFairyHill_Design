@@ -1,0 +1,50 @@
+0.000 start 1280x720 Ch2_S3_TombCorridor loadable=True
+0.004 key Escape
+0.263 positioned at first exit with forest and hairpin prerequisites
+2.524 positioned on gallery with three unplaced stones
+3.286 move (69.17, 8.30)
+3.290 audio 48000 Stereo
+3.291 start recording at open-door puzzle
+3.291 key E
+3.950 key LeftArrow
+4.210 key E
+4.468 key E
+4.727 key E
+6.471 camera at gallery (71.70, 11.13, -10.00) ortho=5.4
+6.503 mark DoorOpen Ch2_S3_TombCorridor pos=(69.17, 8.30) pause=False
+7.056 BeyondDoor 1 velocity=(0.00, 0.00)
+7.057 crossed 0/0 pin=True flower=True wall=True lit=True stones=132 placed=3 floor=Landing 4
+7.740 first cue=0 cover=1 listeners=1 eventsystems=1 scale=0 pause=True playing=Epilogue_At_the_Edge_of_the_Wood_cue_v1@0.00
+8.741 entry page=0 cue=1.002653 listeners=1 eventsystems=1 scale=0 pause=True playing=Epilogue_At_the_Edge_of_the_Wood_cue_v1@1.00 held=True visible=0 fill=False hud=False
+8.896 key Space
+9.534 key E
+9.798 Back cue=7.223 samples=318548 dsp=8700.736 page=1 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,0.00,0.00,0.00,0.00,0.00,0.00
+9.831 mark Back Ch2_S3_TombCorridor pos=(66.15, 8.30) pause=True
+9.831 key Space
+10.095 key Space
+10.352 key Space
+10.609 key Space
+10.871 key Space
+11.131 key Space
+11.392 key Space
+11.657 key Space
+11.914 key Space
+12.172 key Space
+12.429 key Space
+14.240 Flower cue=32.428 samples=1430074 dsp=8705.173 page=5 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,1.00,1.00,0.00,0.00,0.00,1.00
+14.269 mark Flower Ch2_S3_TombCorridor pos=(66.15, 8.30) pause=True
+14.270 key Space
+15.172 stopped at 32.47066 cover=1
+15.373 first title
+16.110 title To be continued… size=73.5 music=False listeners=1 eventsystems=1 scale=0 pause=True playing=
+16.129 mark Title Ch2_S3_TombCorridor pos=(66.15, 8.30) pause=True
+16.129 held through title
+16.535 first stones
+17.525 teaser alpha=1 held=True listeners=1 eventsystems=1 scale=0 pause=True playing=
+17.556 mark Stones Ch2_S3_TombCorridor pos=(66.15, 8.30) pause=True
+17.777 key Space
+18.215 menu loaded 1
+19.168 menu returns=1 BeyondDoor=1 listeners=1 eventsystems=1 scale=1 pause=False playing=MENU_BGM_v1_loop@0.60 epilogue remaining=False
+19.196 mark Menu MainMenu pos=- pause=False
+19.233 saved 374 failures 0 time 19.1994933999958 mixBytes 7388280
+19.235 FINISHED

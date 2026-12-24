@@ -1,0 +1,72 @@
+<!doctype html><html lang="en"><meta charset=utf-8><meta name="viewport" content="width=device-width"><title>The Fairy Hills · A Name for a Way</title>
+<style>
+@font-face{font-family:F;src:url(Fondamento-Regular.ttf)}
+body{margin:0;background:#050d11;display:grid;place-items:center;height:100dvh;color:#efe3c2}
+main{width:min(100vw,177.777vh);aspect-ratio:16/9;position:relative;overflow:hidden;container-type:inline-size;font:2.34vw F}
+article,svg,footer{position:absolute;inset:0;width:100%;height:100%}
+article{background:linear-gradient(#09223286,#16273733 49%,#04121bf5 96%),url(FOREST_KEY_01.png) center/cover;animation:in .4s both}
+footer{background:linear-gradient(transparent 64%,#04101dc9);text-align:center;font:2.34cqw/1.24 F;text-shadow:0 3px 5px #020709,0 0 12px black;animation:in .2s .2s both}
+p{position:absolute;bottom:10%;width:100%;margin:0}
+small{position:absolute;bottom:3%;right:2.8%;font-size:1.042cqw;opacity:.875}
+button{font:2cqw F;background:#0b2426eb;color:inherit;border:1px solid #cfb987;padding:.55em 1em;margin:.8em .45em 0;cursor:pointer;min-width:12em}
+button:hover,button:focus{background:#31554c;outline:2px solid #ffe4a6;outline-offset:4px}
+img{position:absolute;filter:drop-shadow(0 10px 9px #06161b)}
+.lord{position:absolute;inset:0;background:radial-gradient(ellipse at 68% 35%,#fff2cf 5%,#c1baa1 26%,#23383b 55%,#091821 85%)}
+.lord div{position:absolute;left:51%;top:1%;width:34%;height:92%;background:url(NOBLE_DARK_REF.png) left top/205% auto no-repeat;mix-blend-mode:multiply;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,0 51%,21% 34%,19% 24%,31% 20%,0 18%)}
+@keyframes in{from{opacity:0}to{opacity:1}}
+@keyframes through{from{transform:translate(-18cqw,17cqw) scale(2.4)}}
+@keyframes recoil{to{transform:translate(245px,-65px);opacity:0}}
+@keyframes lose{to{opacity:0;letter-spacing:24px}}
+</style>
+<main></main>
+<script>
+const box=document.querySelector('main'), held=new Set()
+let page=-1,busy=false,timer,give=false
+const lines=['Beyond the stone door, the vines grew too thick to pass.',
+'In the silver light, I saw a gap.<br>I slipped through.',
+'“Welcome,” he said. Then my iron cross slipped out.<br>His hand drew back, just as the thorns had.',
+'“Give me your name,<br>and I’ll show you where to find Oisín.”','','','The Fairy Hills']
+const svg=s=>'<svg viewBox="0 0 1920 1080">'+s+'</svg>'
+const girl=(x,y,h,anim='')=>`<img src="back.png" alt="" style="left:${x}%;top:${y}%;height:${h}%;animation:${anim}">`
+const repeat=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('')
+function vines(){
+return repeat(28,i=>`<g transform="translate(${i*74} -40) rotate(${Math.sin(i)*14})"><path d="M0 0 Q-160 270 0 470 T0 1000" fill="none" stroke="#101f22" stroke-width="22"/>${repeat(13,j=>`<path transform="translate(${(j<7?-1:1)*80*Math.sin(j*Math.PI/7)} ${j*75}) rotate(${j%2?43:-50})" fill="${['#28433b','#162e2c','#395347'][j%3]}" stroke="#102527" stroke-width="4" d="M0 0 Q-80 56 0 134 Q60 55 0 0 M0 0V97"/>`)}</g>`)
+}
+function art(i){
+if(i<2)return svg((i?'<rect width="1920" height="1080" fill="#90eaff" opacity=".34"/><path fill="#d4ffff" opacity=".68" d="M420 900L1070 553L1180 553L960 900Z"/>':'')+`<g ${i?'clip-path="url(#gap)"':''}>${vines()}</g><defs><clipPath id="gap"><path d="M0 0H1920V1080H1430Q1110 180 980 390L680 1080H0Z"/></clipPath></defs>`)+(i?girl(54,36,23,'through 1.8s ease both'):girl(26,24,57))
+if(i<4)return '<div class="lord"><div></div></div>'+girl(14,19,93)+svg(`<g style="animation:recoil .55s 1.55s both;opacity:${i===3?0:1}"><path fill="#262331" d="M1190 330L813 504L886 667L1230 499Z"/><path fill="#ae9e87" stroke="#483733" stroke-width="6" d="M840 535L759 516L705 460Q675 456 691 501L719 539L584 505Q557 520 590 545L716 602L859 588Z"/></g><g style="animation:in .35s .95s both"><path d="M515 405L607 585L570 404" fill="none" stroke="#e5d2a5" stroke-width="4"/><path d="M607 570V700M562 610H652" stroke="#232738" stroke-width="26"/><path d="M607 570V700M562 610H652" stroke="#b7c6cd" stroke-width="13"/></g>`)
+if(i===4)return svg(`<path d="M205 514L950 754L1680 514M950 754V1100" stroke="#514b42" stroke-width="116" fill="none"/>${give?'<path d="M950 754L1680 514" stroke="#fff4ad" stroke-width="65" style="filter:drop-shadow(0 0 35px gold);animation:in 2s both"/>':''}<text x="960" y="252" text-anchor="middle" fill="#fff2ca" style="font:94px F;filter:drop-shadow(0 4px 5px black);animation:${give?'lose 2s .65s forwards':'none'}">Niamh</text>`)+girl(44,34,36)
+if(i===5)return svg(`<rect width="1920" height="1080" fill="#071d30" opacity=".76"/>${repeat(2,j=>`<g transform="translate(${j*1920} ${j*67}) scale(${j?-1:1} 1)"><path fill="#233541" d="M0 390L352 145L731 209L861 808L0 1000Z"/><path fill="#42525a" d="M0 390L352 145L731 209L495 290Z"/><path fill="#132632" d="M495 290L731 209L861 808L370 922Z"/></g>`)}<path fill="#0a1920" d="M0 754L967 791L1920 710V1080H0Z"/><path stroke="#849767" stroke-width="8" fill="none" d="M962 801Q930 714 966 644M950 754L1005 713"/><g transform="translate(966 644)" style="filter:drop-shadow(0 0 23px #ff4422)">${repeat(7,j=>`<ellipse cy="-27" rx="23" ry="35" transform="rotate(${j*51})" fill="#ce2535" stroke="#ff7350" stroke-width="3"/>`)}<circle r="13" fill="#ffc166"/></g>`)
+return ''
+}
+function unlock(){if(page===3&&!busy&&!held.size)box.querySelectorAll('button').forEach(b=>b.disabled=false)}
+function show(i){
+clearTimeout(timer);busy=true;page=i
+const old=box.querySelector('article'),prev=box.querySelector('footer')
+if(prev)prev.animate([{opacity:1},{opacity:0}],{duration:200,fill:'forwards'})
+let a=document.createElement('article'),f=document.createElement('footer')
+a.innerHTML=art(i)
+let line=i===4?(give?'The path to Oisín lit up. My name faded away.':'I kept my name. I’d have to find my own way.'):lines[i]
+f.innerHTML='<p>'+line+(i===3?'<br><button disabled>Give my name</button><button disabled>Refuse</button>':i===6?'<br><button>Replay epilogue</button>':'')+'</p>'+(i===3?'<small>CLICK TO CHOOSE · TAB THEN ENTER</small>':i===6?'':'<small>ANY KEY — NEXT · ESC — SKIP</small>')
+box.append(a,f);if(prev)box.insertBefore(a,prev)
+f.querySelectorAll('button').forEach((b,k)=>b.onclick=e=>{e.stopPropagation();if(busy||held.size)return;give=i===3&&k===0;show(i===3?4:0)})
+setTimeout(()=>{old?.remove();prev?.remove();busy=false;unlock()
+if(i!==3&&i!==6)timer=setTimeout(()=>show(i+1),[4500,4800,6900,0,6000,4500][i])},400)
+}
+function advance(skip){if(!busy&&page!==3&&page!==6)show(skip?(page<3?3:6):page+1)}
+box.onclick=()=>advance(false)
+onkeydown=e=>{
+if(e.ctrlKey||e.metaKey||e.altKey||['Shift','Control','Alt','Meta'].includes(e.key))return
+if(e.repeat||busy){e.preventDefault();return}
+if(page===3||page===6){
+if(e.key==='Tab')return
+e.preventDefault()
+if(e.key==='Enter'&&document.activeElement.matches('button'))document.activeElement.click()
+return}
+e.preventDefault();held.add(e.code);advance(e.key==='Escape')
+}
+onkeyup=e=>{held.delete(e.code);unlock()}
+onblur=()=>{held.clear();unlock()}
+show(0)
+</script></html>
+

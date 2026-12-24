@@ -1,0 +1,30 @@
+0.000 start 1280x720 Ch2_S3_Epilogue loadable=True
+0.002 entry page=0 cue=1.407982 listeners=1 eventsystems=0 scale=0 pause=True playing=Epilogue_At_the_Edge_of_the_Wood_cue_v1@1.00 held=False visible=-1 fill=False hud=
+0.146 Vines cue=1.728 samples=76204 dsp=7157.440 page=0 scale=1 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=0.00,0.00,0.00,0.00,0.00,0.00,0.00
+0.172 mark Vines Ch2_S3_Epilogue pos=- pause=True
+3.266 Approach cue=4.864 samples=214502 dsp=7160.576 page=1 scale=1.385236 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=0.00,0.00,0.00,0.00,0.00,0.00,0.00
+3.293 mark Approach Ch2_S3_Epilogue pos=- pause=True
+4.658 End cue=6.251 samples=275654 dsp=7161.963 page=1 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=0.00,0.00,0.00,0.00,0.00,0.00,0.00
+4.683 mark End Ch2_S3_Epilogue pos=- pause=True
+6.058 Back cue=7.659 samples=337747 dsp=7163.371 page=1 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,0.00,0.00,0.00,0.00,0.00,0.00
+6.084 mark Back Ch2_S3_Epilogue pos=- pause=True
+9.419 Offer cue=11.008 samples=485452 dsp=7166.720 page=2 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,0.00,0.00,0.00,0.00,0.00,0.00
+9.440 mark Offer Ch2_S3_Epilogue pos=- pause=True
+10.776 Glint cue=12.373 samples=545663 dsp=7168.085 page=2 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,1.00,0.00,0.00,0.00,0.00,0.00
+10.801 mark Glint Ch2_S3_Epilogue pos=- pause=True
+12.206 Withdraw cue=13.803 samples=608697 dsp=7169.515 page=2 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,1.00,1.00,1.00,0.00,0.00,0.00
+12.230 mark Withdraw Ch2_S3_Epilogue pos=- pause=True
+17.067 Question cue=18.667 samples=823199 dsp=7174.379 page=3 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,1.00,1.00,0.00,0.00,0.00,0.00
+17.090 mark Question Ch2_S3_Epilogue pos=- pause=True
+22.499 FirstThought cue=24.107 samples=1063103 dsp=7179.819 page=4 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,1.00,1.00,0.00,1.00,0.00,0.00
+22.522 mark FirstThought Ch2_S3_Epilogue pos=- pause=True
+24.960 Fork cue=26.560 samples=1171295 dsp=7182.272 page=4 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,1.00,1.00,0.00,1.00,1.00,0.00
+24.984 mark Fork Ch2_S3_Epilogue pos=- pause=True
+29.854 FlowerHold cue=31.467 samples=1387679 dsp=7187.179 page=5 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,1.00,1.00,0.00,0.00,0.00,0.00
+29.877 mark FlowerHold Ch2_S3_Epilogue pos=- pause=True
+31.511 Flower cue=33.109 samples=1460121 dsp=7188.821 page=5 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,1.00,1.00,0.00,0.00,0.00,1.00
+31.536 mark Flower Ch2_S3_Epilogue pos=- pause=True
+34.658 menu loaded 1
+35.611 menu returns=1 BeyondDoor=0 listeners=1 eventsystems=1 scale=1 pause=False playing=MENU_BGM_v1_loop@0.60 epilogue remaining=False
+35.639 mark Menu MainMenu pos=- pause=False
+35.639 FINISHED

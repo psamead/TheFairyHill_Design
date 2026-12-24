@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Fairy Hills · A Name</title>
+<style>
+@font-face{font-family:F;src:url(art/Fondamento-Regular.ttf)}
+*{box-sizing:border-box}
+body{background:#02080b;margin:0;display:grid;place-items:center;height:100dvh;overflow:hidden}
+main{position:relative;width:min(100vw,177.77778dvh);aspect-ratio:16/9;overflow:hidden;container-type:inline-size;color:#efe3c2;font:2.34vw F;text-shadow:0 2px 4px #050d11,0 1px 10px #050d11;user-select:none;touch-action:manipulation}
+canvas,section{position:absolute;inset:0;width:100%;height:100%}
+section{font:2.344cqw/1.22 F;text-align:center}
+p{position:absolute;bottom:10%;margin:0;width:100%}
+small{position:absolute;bottom:3.2%;right:2.8%;font-size:1.042cqw;opacity:.875}
+#welcome p{bottom:6.8%;font-size:2.18cqw}#question p{font-size:2.76cqw;bottom:12%}
+#thoughts p{width:40%;top:48%;bottom:auto;transform:translateY(-50%)}
+#thoughts p:first-child{left:4%}
+#thoughts p:nth-child(2){right:4%}
+#end{display:grid;place-content:center;gap:2cqw;background:#061418;font-size:4cqw}
+button{font:1.6cqw F;color:inherit;background:transparent;border:1px solid #a89868;padding:.65em;cursor:pointer}
+button:hover,button:focus{background:#203c3b}
+</style>
+<main aria-live="polite"></main>
+<script src="scene.js"></script><script src="woodland.js"></script>
+<script>
+const imgs={}
+for(const [key,file] of Object.entries({wood:'Forest_Entrance_MJ_r03_U1_upscale_candidate_v1',dusk:'Forest_Entrance_MJ_r02_U2_upscale_candidate_v1',stone:'Slab_v1',flower:'Flower_v2'})){
+ const img=imgs[key]=new Image();img.src='art/'+file+'.png'
+}
+const main=document.querySelector('main')
+const pages=[
+ ['The vines reached all the way to the ground.',2850],
+ ['In the silver light, I saw a gap.<br>I slipped through.',6300],
+ ['“Welcome.” He held out his hand.',6900],
+ ['“If I show you the way to Oisín,<br>will you give me your name?”',0]
+]
+let page=-1,locked=true,next,raf,land
+function approach(plate,caption){
+ const p=caption.querySelector('p')
+ p.innerHTML='In the silver light, I saw a gap.<br><span>I slipped through.</span>'
+ const line=p.querySelector('span')
+ line.style.opacity=0
+ const ease=t=>t*t*(3-2*t)
+ let start=performance.now()
+ function finish(){
+  cancelAnimationFrame(raf)
+  paint(1,'',1,1,plate)
+  line.style.opacity=1;land=null
+ }
+ land=finish
+ function draw(now){
+  if(page!==1)return
+  const t=now-start
+  const zoom=ease(Math.min(1,Math.max(0,t/2550)))
+  const alpha=ease(Math.min(1,Math.max(0,(t-2800)/560)))
+  if(t>=3360){finish();return}
+  paint(1,'',zoom,alpha,plate)
+  line.style.opacity=alpha
+  raf=requestAnimationFrame(draw)
+ }
+ raf=requestAnimationFrame(draw)
+}
+function fade(el,from,to,duration,delay=0){
+ return el.animate([{opacity:from},{opacity:to}],{duration,delay,fill:'both',easing:'ease-in-out'})
+}
+function show(i){
+ if(i>6)return
+ clearTimeout(next);cancelAnimationFrame(raf);land=null;locked=true;page=i
+ const old=[...main.children],letter=main.querySelector('section')
+ if(letter)fade(letter,1,0,200)
+ if(i>=4){
+  const caption=document.createElement('section')
+  if(i===6){
+   caption.id='end'
+   caption.innerHTML='The Fairy Hills<button>Replay epilogue</button>'
+   caption.querySelector('button').onclick=e=>{e.stopPropagation();if(!locked)show(0)}
+  }else{
+   const plate=render(i===4?1:2)
+   main.insertBefore(plate,letter);fade(plate,0,1,400)
+   if(i===4){
+    caption.id='thoughts'
+    caption.innerHTML='<p>Oisín…<br>which way did you go?</p><p>If I give him my name…<br>what will you call me?</p>'
+    if(!caption.isConnected)main.append(caption);fade(caption.children[0],0,1,480,360)
+    fade(caption.children[1],0,1,600,2580)
+   }else caption.id='flower'
+  }
+  if(!caption.isConnected)main.append(caption)
+  if(i===6)fade(caption,0,1,400)
+  setTimeout(()=>{
+    old.forEach(el=>el.remove());locked=false
+    if(i<6)next=setTimeout(()=>show(i+1),i===4?7450:4600)
+  },400)
+  return
+ }
+ const plate=paint(i,i===2?'welcome':''),caption=document.createElement('section')
+ if(i===3)caption.id='question';if(i===2)caption.id='welcome'
+ caption.innerHTML='<p>'+(i===1?'In the silver light, I saw a gap.<br>&nbsp;':pages[i][0])+'</p>'+(i<3?'<small>ANY KEY — NEXT · ESC — SKIP</small>':'')
+ main.insertBefore(plate,letter); main.append(caption)
+ fade(plate,0,1,400);fade(caption,0,1,200,200)
+ setTimeout(()=>{
+  old.forEach(el=>el.remove());locked=false;if(i===1)approach(plate,caption)
+  if(i===2){
+   const reveal=paint(2,'iron'),withdraw=paint(2,'withdraw')
+   main.insertBefore(reveal,caption);main.insertBefore(withdraw,caption)
+   fade(reveal,0,1,330,1630)
+   fade(withdraw,0,1,230,2150)
+   const p=caption.querySelector('p')
+   p.animate([{opacity:1},{opacity:0},{opacity:1}],{duration:440,delay:1830})
+   setTimeout(()=>{p.innerHTML='At the sight of my iron cross, he drew back.<br>Just like the thorns in the woods.'},2050)
+  }
+  next=setTimeout(()=>show(i+1),i===3?5200:pages[i][1])
+ },400)
+}
+function step(skip){
+ if(locked||page<0||page===6)return
+ if(!skip&&land){
+  land();clearTimeout(next);next=setTimeout(()=>show(2),2950);return
+ }
+ show(skip?6:page+1)
+}
+main.onclick=()=>step(false)
+window.addEventListener('keydown',e=>{
+ if(page===6)return; if(e.ctrlKey||e.metaKey||e.altKey||['Control','Shift','Alt','Meta','Tab','F5','F11','F12'].includes(e.key))return
+ e.preventDefault()
+ if(!e.repeat)step(e.key==='Escape')
+})
+Promise.all([...Object.values({...assets,...imgs}).map(a=>a.decode()),document.fonts.load('45px F')]).then(()=>show(location.hash==='#fork'?3:0))
+</script></html>
+
+
+
+
+

@@ -1,0 +1,61 @@
+const fs=require('fs'),{chromium}=require('playwright'),{pathToFileURL}=require('url'),assert=require('node:assert/strict')
+;(async()=>{
+ const b=await chromium.launch({channel:'msedge'})
+ try{
+ const p=await b.newPage({viewport:{width:1200,height:1500}})
+ const url=pathToFileURL(process.cwd()+'/review.html').href
+ const jobs=['niamh_r02/N1.txt','niamh_r02/N2.txt','D_fork.txt'].map(f=>[f,fs.readFileSync('mj/'+f,'utf8').trim()])
+ const prev=fs.readFileSync('../2026-12-22_R02/mj/review.template','utf8')
+ let script=prev.slice(prev.indexOf('jobs.forEach'),prev.indexOf("for(const n of ['01'")).replace('a.id=file[0]',"a.id=file.split('_')[0]")
+ script=script.replace("a.id=file.split('_')[0]","a.id=i===2?'D':'N'+(i+1)").replace("input.oninput()",
+  "input.oninput(); if(i<2){a.querySelector('small').textContent='NIAMH　 /　 R02　 ·　 '+a.id;input.parentElement.hidden=true;a.querySelector('button.secondary').hidden=true;a.querySelector('button').textContent='复制完整词 · 已带两张图';a.querySelector('figcaption a').textContent='查看 OP01 角色裁图';}").replace("if(!k&&","if(i===2&&!k&&")
+ const variants=[4,3].map(u=>'<article><figure><a href="index.html?u='+u+'"><img loading="lazy" src="composite/U'+u+'/1-all.png"></a></figure><div><h2>U'+u+(u===4?'　窄缝 · 主预览':'　圆石 · 对照')+'</h2><p>'+(u===4?'藤蔓先挡住入口，镜头沿亮阶推近，妮芙在尽头出现。窄缝只够她穿过。':'左侧的圆形刻石更醒目，入口较宽。镜头与背影按这张图的位置另排。')+'</p><nav><a href="index.html?u='+u+'">播放这版</a><a href="composite/U'+u+'/Epilogue_U'+u+'_01_v1.psd">藤蔓 PSD</a><a href="composite/U'+u+'/Epilogue_U'+u+'_02_v1.psd">显路 PSD</a></nav></div></article>').join('')
+ const cards=[
+ ['妮芙 · 向右看','mj/niamh_r02/OP01_Niamh.png','先出全身，再裁近景。她仰视比自己高的陌生人，想听下去，又有一点戒心。检查眼睛、发梢和下颌的钢笔线。选定同一张脸后，再加举起铁十字的手。'],
+ ['妮芙 · 石阶尽头的背影','mj/niamh_r02/OP01_Niamh.png','背朝观众，脸藏在头发后，绿发带系在后脑，双脚落在同一级台阶。左图只定身份。检查短披风下能否看见裙摆、小腿和靴子，发梢长短要有变化。'],
+ ['无人岔路 · 妮芙的心声','mj/Fork_layout.png','两条路都消失在林间，光线一样暗。左右各留一片树影放内心话。文字由 HTML 叠加，MJ 只画树林与岔路。']]
+ const html=prev.slice(0,prev.indexOf('<main>')).replace('钢笔线稿试拍','门后的岔路 · R05')+
+ `<style>html{scroll-behavior:smooth}article{scroll-margin-top:1em}#N1 img,#N2 img{background:#fff6e5}#actors img{background:radial-gradient(#607975,#1c3136)}small,header{letter-spacing:.11em}nav a:first-child{font-weight:700}figure img{object-position:center}h2{font-size:clamp(21px,2.2vw,31px)}</style>
+ <main><header>THE FAIRY HILLS　 /　 EPILOGUE　 ·　 R05</header><h1>妮芙与林间岔路</h1>
+ <nav><a href="#N1">侧脸</a><a href="#N2">背影</a><a href="#D">无人岔路</a><a href="#actors">贵族合成</a><a href="index.html">播放尾声</a><a href="index.html#fork">从问句看起</a></nav>
+ <p><strong>妮芙两条直接复制到 /imagine。</strong> 已带 OP01 单人裁图与整幅原画。先试侧脸，选好比例再看背影。无人岔路仍需填写场景图链接。</p>
+ <details><summary>查看画风基准、OP03 旧例与本次退回的三组</summary>
+ <div class="pair"><figure><a href="mj/OP01_clean.png"><img src="mj/OP01_clean.png"></a><figcaption>OP01　·　看左侧妮芙的脸、发尾、短披风和露出的靴子。眼色按当前设定用灰白。</figcaption></figure><figure><a href="mj/niamh_r02/OP03_U1.png"><img src="mj/niamh_r02/OP03_U1.png"></a><figcaption>OP03　·　第二轮 U1，跑动中抬手叫停。参考当时的单人出图方法。</figcaption></figure></div>
+ <nav><a href="mj/niamh_r02/OP03_historical.txt">OP03 历史原词</a><a href="mj/niamh_r02/README.md">两轮记录</a></nav>
+ <div class="strip"><img src="mj/niamh_r02/r01_grid_1.png"><img src="mj/niamh_r02/r01_grid_2.png"><img src="mj/niamh_r02/r01_grid_3.png"></div><p>三组均退回。眼睛挤满侧脸，发梢绕成圆环，身体被长披风压短。</p></details>
+ <div id="cards"></div>
+ <div id="actors"><h2>假贵族 · 同一张脸，两种姿态</h2>
+ <div class="pair"><figure><a href="art/offer.png"><img src="art/offer.png"></a><figcaption>伸手　·　掌心朝上，像在等她交出什么。</figcaption></figure><figure><a href="art/withdraw.png"><img src="art/withdraw.png"></a><figcaption>见铁收手　·　披风垂下，遮住袖子，露出深色 V 领。</figcaption></figure></div>
+ <nav><a href="Noble_B_U2.psd">分层 PSD</a><a href="Noble_B_U2.pcraft">PhotoCraft 源文件</a><a href="checks/1920-03a.jpg">迎接</a><a href="checks/1920-03b.jpg">退缩</a><a href="checks/1920-04.jpg">问名</a></nav></div>
+ ${variants}
+ <h2>问句之后</h2><p>妮芙还没开口。两句心声依次浮现，只有观众看见最后的红花。人物与岔路仍用试排素材。</p>
+ <div class="pair"><a href="index.html#fork"><img src="checks/U4-fork.jpg"></a><a href="plates/1920-flower.jpg"><img src="plates/1280-flower.jpg"></a></div>
+ <nav><a href="index.html#fork">播放悬念版</a><a href="question.html">停在问句</a><a href="outcomes.html">旧方案 · 两种后果对照</a><a href="handoff.md">交接</a></nav>
+ </main><script>const jobs=${JSON.stringify(jobs)},data=${JSON.stringify(cards)}
+ ${script}</script>`
+ fs.writeFileSync('review.html',html)
+ await p.goto(url)
+ for(const path of await p.locator('a,img').evaluateAll(els=>els.map(e=>e.getAttribute('href')||e.getAttribute('src')))){
+  if(!path.startsWith('#'))assert(fs.existsSync(path.split(/[?#]/)[0]),path)
+ }
+ for(const [i,[f,t]] of jobs.entries()){
+  const card=p.locator('#cards article').nth(i)
+  if(i<2){
+   assert.equal(await card.locator('textarea').inputValue(),t)
+   assert.equal(await card.locator('input').isVisible(),false)
+   assert(t.includes('--cref https://media.')&&t.includes('--sref https://raw.')&&!t.includes('--iw'))
+   await p.evaluate(()=>{Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async s=>window.copied=s}})})
+   await card.locator('button').first().click()
+   assert.equal(await p.evaluate(()=>window.copied),t)
+   continue
+  }
+  await card.locator('input').fill('https://cdn.discordapp.com/ref'+i+'.png')
+  assert.equal(await card.locator('textarea').inputValue(),'https://cdn.discordapp.com/ref'+i+'.png '+t)
+ }
+ for(const width of [1280,390]){
+  await p.setViewportSize({width,height:880})
+  assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
+ }
+ console.log('references, links, three prompts and widths verified')
+ }finally{await b.close()}
+})()

@@ -1,0 +1,42 @@
+0.000 start 1280x720 Ch2_S3_TombCorridor loadable=True
+0.003 key Escape
+0.261 positioned at first exit with forest and hairpin prerequisites
+2.513 positioned on gallery with three unplaced stones
+3.276 move (69.17, 8.30)
+3.279 audio 48000 Stereo
+3.279 start recording at open-door puzzle
+3.280 key E
+3.937 key LeftArrow
+4.194 key E
+4.451 key E
+4.709 key E
+6.441 camera at gallery (71.70, 11.13, -10.00) ortho=5.4
+6.465 mark DoorOpen Ch2_S3_TombCorridor pos=(69.17, 8.30) pause=False
+7.007 BeyondDoor 1 velocity=(0.00, 0.00)
+7.008 crossed 0/0 pin=True flower=True wall=True lit=True stones=132 placed=3 floor=Landing 4
+8.511 entry page=0 cue=1.002653 listeners=1 eventsystems=1 scale=0 pause=True playing=Epilogue_At_the_Edge_of_the_Wood_cue_v1@1.00 held=True visible=0 fill=False hud=False
+8.652 key Space
+9.265 key E
+9.549 BackSeek cue=7.223 samples=318548 dsp=6866.411 page=1 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,0.00,0.00,0.00,0.00,0.00,0.00
+9.572 mark BackSeek Ch2_S3_TombCorridor pos=(66.15, 8.30) pause=True
+9.572 key Space
+9.828 key Space
+10.088 key Space
+10.345 ReadHold cue=8.013 samples=353358 dsp=6867.200 page=1 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,0.00,0.00,0.00,0.00,0.00,0.00
+10.368 mark ReadHold Ch2_S3_TombCorridor pos=(66.15, 8.30) pause=True
+10.368 key Space
+10.625 key Space
+10.885 key Space
+11.143 key Space
+11.399 key Space
+11.664 key Space
+11.924 key Space
+12.182 key Space
+13.990 Last cue=32.449 samples=1431015 dsp=6870.848 page=5 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,1.00,1.00,0.00,0.00,0.00,1.00
+14.014 mark Last Ch2_S3_TombCorridor pos=(66.15, 8.30) pause=True
+14.015 key Escape
+14.444 menu loaded 1
+15.395 menu returns=1 BeyondDoor=1 listeners=1 eventsystems=1 scale=1 pause=False playing=MENU_BGM_v1_loop@0.60 epilogue remaining=False
+15.417 mark Menu MainMenu pos=- pause=False
+15.425 saved 290 failures 0 time 15.3810358000046 mixBytes 5931776
+15.426 FINISHED

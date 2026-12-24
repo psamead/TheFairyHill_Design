@@ -1,3 +1,7 @@
+<!-- N20-story25 -->
+**2026-12-24 · 故事 v2.5**　以 N18 挂坠三态、发簪短瓣和 N19 中央背影为准。　[取样、构图与交付画面](MJ_ref/Slideshow/Epilogue_v1/PROMPT_REVIEW_N20.md)
+<!-- /N20-story25 -->
+
 <!-- 美术交接文件：给新对话（美术宣传 + 技术美术）、Codex 和日后追踪用。2026-10-12 由故事框架对话拆出。 -->
 
 <!-- N17-review -->
@@ -180,13 +184,13 @@ TechArtAsset/Characters/<Char>/<Char>_rig.psb, <Char>_parts.png
 TechArtAsset/FX/   TechArtAsset/UI/   TechArtAsset/Menu/
 ```
 
-## 4. 与美术有关的故事约束（v2.2 摘要）
+## 4. 与美术有关的故事约束（v2.5 更新）
 
 - **妮芙 Niamh**（玩家，「锁」，媒介后人）：金色长发、家传旧银冠（一颗绿石，冠圈刻欧甘字母）、森林绿短披风带兜帽、奶白裙、绿色绑带中筒靴（v3 定稿，2026-10-16）、小挎包、左半心扣、红绿友谊手绳。主色：奶白 + 森林绿 + 金。
 - **奥伊芯 Oisín**（「钥匙」）：短卷红发、玫瑰花冠、奶白钟袖裙、玫瑰红披肩、右半心扣、红绿手绳。主色玫瑰红。**不要**再画「腰间铁钉」（已删除的旧细节）；现有 `Oisin_v2.png` 先不改，下次生成时替换。
 - **铁十字**：神族圣物（女王→Ogma→第一代媒介→妮芙家族→妮芙交给奥伊芯保管）。原版造型 = `RELIC_CROSS_REF.png`；妮芙的版本是被代代装饰过的：**暗铁色**铁芯 + 三叶草圆章 + 红绿缠绳与流苏（奥伊芯编的）。第一章挂绳被普卡控制的荆棘扯断，结局两人重新系好 → 需要「断绳 / 新系」两种状态。
 - **妖精的两种反应**：被普卡控制（`Corrupted`）= 红眼 / 裂纹，见铁畏惧、冒黑烟退散；未被控制（`Loyal`）= 黄眼，见圣物低头让路。
-- **假 Ogma**（普卡假扮的守门贵族）：脸被光晕遮住，看不清；可用 `NOBLE_DARK_REF.png` 改成 Q 版绘本风。
+- **假 Ogma（v2.5）**　可见的银发尖耳、黑斗篷与胸针按第一组 U2。让手在披风下出现和退回。光晕遮脸和 Q 版化仅作旧稿。妮芙保持 OP01，胸前吊坠常在。
 - 三叶草 = 人间与家的象征（和欧甘字母、妖精无关）；四叶草 = 隐藏收集物。
 - 欧甘字母：MJ 画不出正确字母，一律在 Unity 里用贴图 / 粒子做。
 
@@ -253,7 +257,7 @@ TechArtAsset/FX/   TechArtAsset/UI/   TechArtAsset/Menu/
 - ☐ **Unity 修改 v2**（2026-10-30 用户试玩后 7 条：栅门拆三块、UI 边框、森林物件夸张放大 + 铁十字揭示、粒子材质、两处前景眩晕、森林草土边、常驻场景架构；另需把用户手动调的高石墙碰撞写进数据）：`TechnicalArt/CH1_UNITY_REVISION_v2.md`，Codex 指令 `CommandForAgentToInitialRun/2026-10-30_Ch1_Revision_v2.md`
 - ☐ **待 AI 出图（Nano Banana 2.1）**：~~UI 凯尔特结纹边框~~ 已完成（`TechArtAsset/UI/Frame/UI_frame_celtic.png` 透明版 + `_stone` 石底版）；~~荆棘墙两侧不规则枝条边~~ 已完成
 - ☐ S2 古墓入口、S3 古墓石廊（欧甘字谜墙）：出图与拆层（按 CH1_SCENE_PLAN §2–3；**2026-10-27 定：先用 Midjourney 试出图**）；S4 藤蔓门厅已有规划（§3.5），出图在 S1–S3 之后
-- ☐ 提灯小妖 Loyal / Corrupted 两套配色；假 Ogma Q 版化
+- ☐ 提灯小妖 Loyal / Corrupted 两套配色留作以后。假贵族造型见 N18。
 - ☐ 特效：IronPulse 冷光环、Corrupted 退散、Loyal 让路、幻象平台显形、存在值褪色
 - ☐ UI：对话框（手绘凯尔特结纹 9-slice）、按钮、图标
 - ☐ **背包界面（2026-10-26 新增）**：布挎包底图、分页标签 ×4、物品格三态、详情框、名字布签两态；物品图标（铁十字断绳 / 系好、石牌、发卡、涂鸦碎片、三叶草光点、四叶草）与 HUD 共用。清单见 `INVENTORY_SYSTEM_DESIGN.md` §6
@@ -281,6 +285,8 @@ TechArtAsset/FX/   TechArtAsset/UI/   TechArtAsset/Menu/
 - 每份 Word 交付前转 PDF 逐页检查。
 
 ## 9. 变更记录
+
+2026-12-24　[问名、短瓣和石阵](MJ_ref/Slideshow/Epilogue_v1/PROMPT_REVIEW_N20.md)。旧手持图、野花稿、森林占位只用于对照。
 
 - 2026-11-16（人读文档版式）：负责人提供《妖精丘陵_美术方向_关键场景标题字体.docx》作为 Word 版式参考。新增 `TechnicalArt/人读Word文档统一版式规范.md`，并在 Agent 指南与本 handoff 中记录复用规则；妮芙 v8 人读记录已按深绿标题、细横线与微软雅黑正文调整并渲染复核，原文件备份在 `deprecated/`。
 - 2026-11-14（本轮最新）：负责人单独试听后允许妮芙动作声音进游戏试装。23 条独立 OGG 已经共享网络复制至 Unity `Assets/_Project/Audio/SFX/Niamh_Motion_v1/` 并核验 SHA-256，尚未确认接入、编译或游戏内听感。任务见 `CommandForAgentToInitialRun/2026-11-14_Niamh_Surface_Audio_Unity_Trial.md`；设计端复制证据见 `TechnicalArt/references/Niamh_Surface_Audio_v1_transfer_manifest.json`。同一任务单已放入 Unity `Docs/References/Niamh_Surface_Audio_v1/`，未确认远端 Agent 已开始执行。

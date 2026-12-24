@@ -1,0 +1,28 @@
+Original Play Mode capture clocks in seconds. Door samples span crossing through cue +0.79 s. Luma proxy uses mean RGB on downsampled frame. Closing peak is absolute linear amplitude on both listener channels from cue stop +0.20 to menu load -0.14 s.
+
+Run | Samples | Cue | Stop | Menu | Door samples | Minimum mean RGB | Closing peak
+Natural | 1743 | 24.526 | 60.246 | 66.588 | 32 | 26.64 | 0.000
+Manual | 374 | 7.740 | 15.172 | 18.215 | 32 | 26.87 | 0.000
+TitleEsc | 332 | 7.612 | 15.036 | 16.418 | 33 | 26.87 | 0.000
+StoneEsc | 402 | 7.650 | 15.044 | 19.188 | 33 | 26.87 | 0.000
+Small | 1444 | 19.541 | 55.262 | 61.600 | 33 | 26.87 | 0.000
+
+Natural
+White at 11.960 RGB mean=[255. 255. 255.] sd=[0. 0. 0.]
+Olive at 24.441 RGB mean=[145. 146. 106.] sd=[0. 0. 0.]
+Door samples=38, minimum frame mean=26.61
+Closing peak from black +0.25 to menu -0.2 seconds = 0.0
+Cue start 24.526, silent close 60.246, title first visible 60.453, S5 first visible 62.957, menu 66.588
+
+Small
+White at 11.544 RGB mean=[255. 255. 255.] sd=[0. 0. 0.]
+Olive at 19.458 RGB mean=[145. 146. 106.] sd=[0. 0. 0.]
+Door samples=40, minimum frame mean=26.84
+Closing peak from black +0.25 to menu -0.2 seconds = 0.0
+Cue start 19.541, silent close 55.262, title first visible 55.473, S5 first visible 57.974, menu 61.600
+
+Source OGG against natural listener recording
+Cue 2.000 s -> capture clock 26.546 s, offset 24.546 s, mono normalized correlation 0.9966
+Cue 11.000 s -> capture clock 35.546 s, offset 24.546 s, mono normalized correlation 0.9980
+Cue 22.000 s -> capture clock 46.546 s, offset 24.546 s, mono normalized correlation 0.9991
+Cue 32.000 s -> capture clock 56.546 s, offset 24.546 s, mono normalized correlation 0.9996

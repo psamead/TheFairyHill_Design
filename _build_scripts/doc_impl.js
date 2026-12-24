@@ -1,3 +1,4 @@
+// 历史底稿。含旧版作答分支，仅供复原旧稿。现行 v2.5 见 TechnicalArt/references/N20_2026-12-24/build.py。
 const H = (t) => ['h1', t, false];
 module.exports = [
 ['title', '《妖精丘陵》Demo 设计与开发实施说明'],

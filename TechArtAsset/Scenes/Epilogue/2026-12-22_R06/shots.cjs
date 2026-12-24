@@ -1,0 +1,20 @@
+const {chromium}=require('playwright'),assert=require('node:assert/strict')
+;(async()=>{
+ const b=await chromium.launch({channel:'msedge'})
+ try{
+ const p=await b.newPage({viewport:{width:1920,height:1080}})
+ p.on('pageerror',e=>console.log(e.message));p.on('requestfailed',r=>console.log(r.url()))
+ await p.goto(require('url').pathToFileURL(process.cwd()+'/index.html').href+'#steps')
+ const ready=i=>p.waitForFunction(k=>page===k&&!locked,i,{timeout:9000})
+ const screen=async name=>p.screenshot({path:'checks/'+name+'.jpg',quality:94})
+ await ready(1)
+ await p.waitForFunction(()=>!land)
+ await screen('steps')
+ await p.keyboard.press('Space');await ready(2);await screen('welcome')
+ await p.waitForTimeout(2750);await screen('iron')
+ await p.keyboard.press('Space');await ready(3);await screen('question')
+ await p.keyboard.press('Space');await ready(4);await p.waitForTimeout(700);await screen('left')
+ await p.waitForTimeout(2400);await screen('fork')
+ await p.keyboard.press('Space');await ready(5);await p.waitForTimeout(1380);await screen('flower')
+ }finally{await b.close()}
+})()

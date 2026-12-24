@@ -1,0 +1,54 @@
+0.000 start 1920x1080 Ch2_S3_TombCorridor loadable=True
+0.090 key Escape
+0.401 key Escape
+0.660 positioned at first exit with forest and hairpin prerequisites
+2.934 positioned on gallery with three unplaced stones
+3.696 move (69.17, 8.30)
+3.700 audio 48000 Stereo
+3.701 start recording at open-door puzzle
+3.701 key E
+4.362 key LeftArrow
+4.620 key E
+4.876 key E
+5.147 key E
+6.856 camera at gallery (71.70, 11.13, -10.00) ortho=5.4
+6.907 mark DoorOpen Ch2_S3_TombCorridor pos=(69.17, 8.30) pause=False
+7.445 BeyondDoor 1 velocity=(0.00, 0.00)
+7.448 crossed 0/0 pin=True flower=True wall=True lit=True stones=132 placed=3 floor=Landing 4
+9.008 entry page=0 cue=1.002653 listeners=1 eventsystems=1 scale=0 pause=True playing=Epilogue_At_the_Edge_of_the_Wood_cue_v1@1.00 held=True visible=0 fill=False hud=False
+9.446 Vines cue=1.451 samples=63974 dsp=6740.075 page=0 scale=1 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=0.00,0.00,0.00,0.00,0.00,0.00,0.00
+9.492 mark Vines Ch2_S3_TombCorridor pos=(66.15, 8.30) pause=True
+12.859 Approach cue=4.864 samples=214502 dsp=6743.488 page=1 scale=1.385236 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=0.00,0.00,0.00,0.00,0.00,0.00,0.00
+12.903 mark Approach Ch2_S3_TombCorridor pos=(66.15, 8.30) pause=True
+14.250 End cue=6.251 samples=275654 dsp=6744.875 page=1 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=0.00,0.00,0.00,0.00,0.00,0.00,0.00
+14.298 mark End Ch2_S3_TombCorridor pos=(66.15, 8.30) pause=True
+15.660 Back cue=7.659 samples=337747 dsp=6746.283 page=1 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,0.00,0.00,0.00,0.00,0.00,0.00
+15.705 mark Back Ch2_S3_TombCorridor pos=(66.15, 8.30) pause=True
+19.032 Offer cue=11.029 samples=486393 dsp=6749.653 page=2 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,0.00,0.00,0.00,0.00,0.00,0.00
+19.098 mark Offer Ch2_S3_TombCorridor pos=(66.15, 8.30) pause=True
+20.363 Glint cue=12.373 samples=545663 dsp=6750.997 page=2 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,1.00,0.00,0.00,0.00,0.00,0.00
+20.407 mark Glint Ch2_S3_TombCorridor pos=(66.15, 8.30) pause=True
+21.813 Withdraw cue=13.803 samples=608697 dsp=6752.427 page=2 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,1.00,1.00,1.00,0.00,0.00,0.00
+21.858 mark Withdraw Ch2_S3_TombCorridor pos=(66.15, 8.30) pause=True
+26.656 Question cue=18.667 samples=823199 dsp=6757.291 page=3 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,1.00,1.00,0.00,0.00,0.00,0.00
+26.702 mark Question Ch2_S3_TombCorridor pos=(66.15, 8.30) pause=True
+32.112 FirstThought cue=24.107 samples=1063103 dsp=6762.731 page=4 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,1.00,1.00,0.00,1.00,0.00,0.00
+32.197 mark FirstThought Ch2_S3_TombCorridor pos=(66.15, 8.30) pause=True
+34.552 Fork cue=26.560 samples=1171295 dsp=6765.163 page=4 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,1.00,1.00,0.00,1.00,1.00,0.00
+34.604 mark Fork Ch2_S3_TombCorridor pos=(66.15, 8.30) pause=True
+39.456 FlowerHold cue=31.467 samples=1387679 dsp=6770.091 page=5 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,1.00,1.00,0.00,0.00,0.00,0.00
+39.504 mark FlowerHold Ch2_S3_TombCorridor pos=(66.15, 8.30) pause=True
+41.104 Flower cue=33.109 samples=1460121 dsp=6771.733 page=5 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,1.00,1.00,0.00,0.00,0.00,1.00
+41.148 mark Flower Ch2_S3_TombCorridor pos=(66.15, 8.30) pause=True
+43.750 menu loaded 1
+44.705 menu returns=1 BeyondDoor=1 listeners=1 eventsystems=1 scale=1 pause=False playing=MENU_BGM_v1_loop@0.60 epilogue remaining=False
+44.754 mark Menu MainMenu pos=- pause=False
+44.820 saved 957 failures 0 time 44.7569757999736 mixBytes 17210400
+44.823 key DownArrow
+45.080 menu focus=Settings
+45.080 key UpArrow
+45.339 key Enter
+48.271 key Escape
+55.372 restart delta=(1.79, 0.00) visible=8 corridor fill=False listeners=1 eventsystems=1 scale=1 pause=False playing=S1_VILLAGE_BGM_v1_loop@0.50
+55.420 mark Restart Ch1_S1_Village pos=(5.29, 0.00) pause=False
+55.420 FINISHED

@@ -1,5 +1,11 @@
 # ForDesignScreenShot · 设计核对截图
 
+**2026-12-24 · N21**　[Git 与 LFS 发布回执](2026-12-24_for-git-lfs-publish-n21/README.md) · [共享原单](../CommandForAgentToInitialRun/2026-12-24_Git_LFS_Publish_N21_Unity.md)。
+
+<!-- N20-story25 -->
+**2026-12-24 · 故事 v2.5**　1–6 见 [N16 反馈](2026-12-22_for-s3-section2-n16-feedback/README.md)，7–10 见 [N19 反馈](2026-12-23_for-epilogue-n19-feedback/README.md)。N20 录像与剪辑时间轴分开。　[三轮回传](../TechnicalArt/N20_UNITY_REVIEW_2026-12-24.md)
+<!-- /N20-story25 -->
+
 <!-- N17-review -->
 **2026-12-22　[N15–N17 三轮录像时间表](../StoryDesign/N17_REVIEW_2026-12-22.md)**　[N15 反馈四图](../ForDesignScreenShot/2026-12-22_for-s3-section2-n15-feedback/README.md) → [N16 补光与门后](../ForDesignScreenShot/2026-12-22_for-s3-section2-n16/S3_Section2_N16.md) → [N16 反馈六图及原名校验](../ForDesignScreenShot/2026-12-22_for-s3-section2-n16-feedback/README.md) → [N17 银灰瞳首播与回看](../ForDesignScreenShot/2026-12-22_for-niamh-silver-eyes-n17/References/Niamh_SilverEyes_N17/Feedback.md)。三批交付清单分别核对 116、30、28 份。六张编号归档保留原件。
 <!-- /N17-review -->

@@ -1,0 +1,174 @@
+{
+  "N19": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "duration": "52.566667"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "duration": "52.566000"
+      }
+    ],
+    "ranges": [
+      [
+        8.488,
+        13.488
+      ],
+      [
+        20.028,
+        67.594
+      ]
+    ],
+    "sourceFrames": 1743,
+    "peak": 0.6660748720169067,
+    "maxGapMsInClip": 128.12,
+    "maxGapMsEntireSourceRun": 566.02
+  },
+  "Carving": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "duration": "15.566667"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "duration": "15.566000"
+      }
+    ],
+    "ranges": [
+      [
+        2.419407,
+        17.995
+      ]
+    ],
+    "sourceFrames": 1743,
+    "peak": 0.6660748720169067,
+    "maxGapMsInClip": 117.19,
+    "maxGapMsEntireSourceRun": 566.02
+  },
+  "Restart": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "duration": "11.733333"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "duration": "11.733000"
+      }
+    ],
+    "ranges": [
+      [
+        66.588,
+        78.306577
+      ]
+    ],
+    "sourceFrames": 1743,
+    "peak": 0.6660748720169067,
+    "maxGapMsInClip": 566.02,
+    "maxGapMsEntireSourceRun": 566.02
+  },
+  "Manual": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "duration": "15.900000"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "duration": "15.900000"
+      }
+    ],
+    "ranges": [
+      [
+        3.294241,
+        19.199493
+      ]
+    ],
+    "sourceFrames": 374,
+    "peak": 0.6199473142623901,
+    "maxGapMsInClip": 109.58,
+    "maxGapMsEntireSourceRun": 109.58
+  },
+  "TitleEsc": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "duration": "14.066667"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "duration": "14.066000"
+      }
+    ],
+    "ranges": [
+      [
+        3.284508,
+        17.356142
+      ]
+    ],
+    "sourceFrames": 332,
+    "peak": 0.6406938433647156,
+    "maxGapMsInClip": 88.59,
+    "maxGapMsEntireSourceRun": 88.59
+  },
+  "StoneEsc": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "duration": "16.866667"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "duration": "16.866000"
+      }
+    ],
+    "ranges": [
+      [
+        3.279426,
+        20.141713
+      ]
+    ],
+    "sourceFrames": 402,
+    "peak": 0.6197934150695801,
+    "maxGapMsInClip": 85.02,
+    "maxGapMsEntireSourceRun": 85.02
+  }
+}

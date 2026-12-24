@@ -1,0 +1,33 @@
+<!doctype html><meta charset="utf-8"><title>R03 · C2 + B3</title><style>body{margin:0;background:#37606a}canvas{position:absolute;inset:0}</style>
+<body><script>
+const vector={
+ base:`M895 136 Q889 103 895 83 Q897 73 907 73 L990 83 Q1054 73 1079 99 Q1085 105 1090 122 L1157 248 Q1162 262 1132 277 L1115 285 Q1146 293 1159 315 L1174 337 L1169 329 L1182 370 L1179 360 L1184 395 L1180 417 L1201 529 L1195 533 Q1144 562 1065 558 L1052 551 L1048 557 L1038 537 L1033 561 L993 546 Q926 569 847 529 L862 441 L874 403 L879 392 L871 399 L885 374 L871 383 L896 359 L880 366 L902 347 L911 329 L908 326 L922 323 L919 314 L933 311 L947 313 L949 308 L892 295 Q875 289 878 281 L886 262 Q877 277 855 278 L869 271 Q887 252 861 222 Q844 204 868 149 Q850 155 844 133 Q847 147 872 136Z`,
+ glove:`M231 846 Q233 834 247 841 L265 852 Q278 849 292 863 L303 872 Q314 870 328 874 L316 858 Q306 846 314 831 Q316 818 326 825 L341 844 L365 853 Q375 858 380 876 L389 900 L397 903 L427 951 L416 1001 L389 993 Q374 980 367 941 L358 924 L326 915 L286 901 L267 892 L257 879 L250 876Z`,
+ sleeve:`M414 933 Q436 955 470 975 L522 1010 L554 1016 L591 1011 L623 1074 L410 1074 L411 1000 L420 971Z`
+}
+const sources={base:'source/C_hidden.png',glove:'source/B_offer.png',sleeve:'source/B_offer.png'}
+const layers=['base','join','sleeve','glove']
+function connector(c){
+ function shape(d,fill,stroke='#1e1412',w=2){const p=new Path2D(d);if(fill){c.fillStyle=fill;c.fill(p)}if(stroke){c.lineWidth=w;c.strokeStyle=stroke;c.stroke(p)}}
+ shape('M845 403 Q881 427 933 443 L986 451 Q1013 451 1049 469 L1112 510 L1115 554 L823 554 Q823 480 845 403Z','#28241d')
+ shape('M836 433 L895 459 L1035 510 L1056 544 L821 542Z','#433222')
+ shape('M874 434 Q920 454 1006 460 L1031 468 Q978 461 940 470 L1053 518 L880 518Z','#191914')
+ shape('M875 425 L923 445 Q968 454 1019 454 L1023 460 L949 458 L876 440Z','#b2814f')
+ shape('M888 443 Q946 476 1010 487 L1074 531 L1043 530Z','#594029')
+ for(let k=0;k<15;k++)shape('M'+(915+k*3)+' '+(446+k*.64)+'l-3 7',null,'#2d1c16',.8)
+}
+async function generate(){
+ for(const key of layers){
+  const a=document.createElement('canvas');a.width=1080;a.height=960;a.id=key
+  document.body.append(a)
+  const c=a.getContext('2d');c.scale(2,2);c.translate(-670,-54)
+  if(key==='join'){connector(c);continue}
+  const image=new Image;image.src=sources[key];await image.decode()
+  if(key!=='base')c.translate(463,-513)
+  c.clip(new Path2D(vector[key]));c.drawImage(image,0,0)
+ }
+ document.title='ready'
+}
+generate()
+</script>
+

@@ -1,0 +1,46 @@
+0.000 start 1280x720 Ch2_S3_TombCorridor loadable=True
+0.004 key Escape
+0.262 positioned at first exit with forest and hairpin prerequisites
+2.514 positioned on gallery with three unplaced stones
+3.279 move (69.17, 8.30)
+3.281 audio 48000 Stereo
+3.282 start recording at open-door puzzle
+3.282 key E
+3.944 key LeftArrow
+4.203 key E
+4.460 key E
+4.718 key E
+6.426 camera at gallery (71.70, 11.13, -10.00) ortho=5.4
+6.452 mark DoorOpen Ch2_S3_TombCorridor pos=(69.17, 8.30) pause=False
+6.978 BeyondDoor 1 velocity=(0.00, 0.00)
+6.979 crossed 0/0 pin=True flower=True wall=True lit=True stones=132 placed=3 floor=Landing 4
+7.612 first cue=0 cover=1 listeners=1 eventsystems=1 scale=0 pause=True playing=Epilogue_At_the_Edge_of_the_Wood_cue_v1@0.00
+8.625 entry page=0 cue=1.002653 listeners=1 eventsystems=1 scale=0 pause=True playing=Epilogue_At_the_Edge_of_the_Wood_cue_v1@1.00 held=True visible=0 fill=False hud=False
+8.778 key Space
+9.361 key E
+9.622 Back cue=7.223 samples=318548 dsp=8725.675 page=1 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,0.00,0.00,0.00,0.00,0.00,0.00
+9.649 mark Back Ch2_S3_TombCorridor pos=(66.15, 8.30) pause=True
+9.650 key Space
+9.907 key Space
+10.166 key Space
+10.423 key Space
+10.680 key Space
+10.937 key Space
+11.195 key Space
+11.457 key Space
+11.736 key Space
+11.997 key Space
+12.256 key Space
+14.107 Flower cue=32.492 samples=1432897 dsp=8730.155 page=5 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,1.00,1.00,0.00,0.00,0.00,1.00
+14.134 mark Flower Ch2_S3_TombCorridor pos=(66.15, 8.30) pause=True
+14.134 key Space
+15.036 stopped at 32.51331 cover=1
+15.238 first title
+15.968 title To be continued… size=73.5 music=False listeners=1 eventsystems=1 scale=0 pause=True playing=
+15.988 mark Title Ch2_S3_TombCorridor pos=(66.15, 8.30) pause=True
+15.988 key Escape
+16.418 menu loaded 1
+17.369 menu returns=1 BeyondDoor=1 listeners=1 eventsystems=1 scale=1 pause=False playing=MENU_BGM_v1_loop@0.60 epilogue remaining=False
+17.392 mark Menu MainMenu pos=- pause=False
+17.401 saved 332 failures 0 time 17.3561419000034 mixBytes 6681640
+17.402 FINISHED

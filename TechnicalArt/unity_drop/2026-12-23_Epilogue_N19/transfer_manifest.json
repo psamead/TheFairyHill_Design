@@ -1,0 +1,45 @@
+{
+  "round": "N19",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 267,
+      "sha256": "0578FDAB5C65556C59B5FF36280D8A67C334F54D0C3FEDDE38EA09DABCB3C332"
+    },
+    {
+      "path": "Art/S5_back_v3.png",
+      "bytes": 2649004,
+      "sha256": "80721F9290C25D26A1FBEF39DCE76B5CFC7042F51073F807D7A78CE7245CC6AA"
+    },
+    {
+      "path": "Review/10.PNG",
+      "bytes": 1326731,
+      "sha256": "E635A32DE85348BC695E791D5F10426B6EE7301858F7C60DB9AF2F923BCA91F3"
+    },
+    {
+      "path": "Review/7.PNG",
+      "bytes": 1430722,
+      "sha256": "01D0329FC33E18CBC2D6D406BFFDC1956D792E8CC5A024F2B51FB6C248FFA5C9"
+    },
+    {
+      "path": "Review/8.PNG",
+      "bytes": 1230988,
+      "sha256": "C9F9B3F0C033F15ACA4DC81091B7D5D366D53D3BF20A85A0D94D71CB2CBB0F6F"
+    },
+    {
+      "path": "Review/9.PNG",
+      "bytes": 353012,
+      "sha256": "6D61067CE33BB9B46A462910955050D554085FC876FBBA184AD6EACC2A2F1373"
+    },
+    {
+      "path": "Review/Epilogue_R07_S5_v3.mp4",
+      "bytes": 8399069,
+      "sha256": "BAA93C04869A3731F78E5CADADC03782FC3AF6DA9E7A8E37CF20284118AD4760"
+    },
+    {
+      "path": "Review/S5_ending_v3.mp4",
+      "bytes": 1142059,
+      "sha256": "A50BD33B34A3DD699C351E382AC2443F4427E177C735F039966D5A46B531554D"
+    }
+  ]
+}

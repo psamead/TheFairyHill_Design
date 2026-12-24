@@ -1,0 +1,49 @@
+0.000 start 1280x720 Ch2_S3_TombCorridor loadable=True
+0.006 key Escape
+0.264 positioned at first exit with forest and hairpin prerequisites
+2.517 positioned on gallery with three unplaced stones
+3.273 move (69.17, 8.30)
+3.276 audio 48000 Stereo
+3.276 start recording at open-door puzzle
+3.277 key E
+3.935 key LeftArrow
+4.195 key E
+4.452 key E
+4.710 key E
+6.457 camera at gallery (71.70, 11.13, -10.00) ortho=5.4
+6.481 mark DoorOpen Ch2_S3_TombCorridor pos=(69.17, 8.30) pause=False
+7.015 BeyondDoor 1 velocity=(0.00, 0.00)
+7.017 crossed 0/0 pin=True flower=True wall=True lit=True stones=132 placed=3 floor=Landing 4
+7.650 first cue=0 cover=1 listeners=1 eventsystems=1 scale=0 pause=True playing=Epilogue_At_the_Edge_of_the_Wood_cue_v1@0.00
+8.634 entry page=0 cue=1.002653 listeners=1 eventsystems=1 scale=0 pause=True playing=Epilogue_At_the_Edge_of_the_Wood_cue_v1@1.00 held=True visible=0 fill=False hud=False
+8.786 key Space
+9.390 key E
+9.651 Back cue=7.202 samples=317608 dsp=8746.688 page=1 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,0.00,0.00,0.00,0.00,0.00,0.00
+9.686 mark Back Ch2_S3_TombCorridor pos=(66.15, 8.30) pause=True
+9.687 key Space
+9.949 key Space
+10.205 key Space
+10.462 key Space
+10.719 key Space
+10.978 key Space
+11.236 key Space
+11.536 key Space
+11.795 key Space
+12.052 key Space
+12.309 key Space
+14.119 Flower cue=32.428 samples=1430074 dsp=8751.147 page=5 scale=1.83 hint=0.8745098 alpha/back/glint/withdraw/iron/left/right/endText=1.00,1.00,1.00,0.00,0.00,0.00,1.00
+14.142 mark Flower Ch2_S3_TombCorridor pos=(66.15, 8.30) pause=True
+14.143 key Space
+15.044 stopped at 32.47066 cover=1
+15.245 first title
+15.980 title To be continued… size=73.5 music=False listeners=1 eventsystems=1 scale=0 pause=True playing=
+15.997 mark Title Ch2_S3_TombCorridor pos=(66.15, 8.30) pause=True
+17.747 first stones
+18.734 teaser alpha=1 held=False listeners=1 eventsystems=1 scale=0 pause=True playing=
+18.758 mark Stones Ch2_S3_TombCorridor pos=(66.15, 8.30) pause=True
+18.759 key Escape
+19.188 menu loaded 1
+20.140 menu returns=1 BeyondDoor=1 listeners=1 eventsystems=1 scale=1 pause=False playing=MENU_BGM_v1_loop@0.60 epilogue remaining=False
+20.167 mark Menu MainMenu pos=- pause=False
+20.198 saved 402 failures 0 time 20.1417128999892 mixBytes 7764680
+20.200 FINISHED

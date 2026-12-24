@@ -1,5 +1,13 @@
 # 妖精丘陵 The Fairy Hills · 设计仓库
 
+**2026-12-24 · N21**　[工作站 06 发布与知识库交接](STORYBOARD_RESUME.md) · [N21 任务单](CommandForAgentToInitialRun/2026-12-24_Git_LFS_Publish_N21_Unity.md) · [接单、交付与发布回执](ForDesignScreenShot/2026-12-24_for-git-lfs-publish-n21/README.md)。仅授权 Unity 仓，发布结果查 02。
+
+<!-- N20-story25 -->
+**2026-12-24 · 故事 v2.5**　妮芙可以不回答，继续寻找奥伊芯。N20 已有 Windows 通关录像。　[四册、字幕与续写对照](StoryDesign/N20_REVIEW_2026-12-24.md)
+<!-- /N20-story25 -->
+
+**2026-12-24**　[最新交接与 N20 交付状态](STORYBOARD_RESUME.md) · [Unity 字体改动的提交判断](TechnicalArt/LESSONS_SCENE_PIPELINE.md#tmp-动态字体与-git)。
+
 <!-- N17-review -->
 **截至 N17 回传 · 2026-12-22　[设计与试玩、开发与反馈、提示词图解](StoryDesign/N17_REVIEW_2026-12-22.md)**　每册有 Word 与 PDF。[Agent 接续](STORYBOARD_RESUME.md) · [实测与发布边界](TechnicalArt/N17_UNITY_REVIEW_2026-12-22.md) · [试色和 MJ 复盘](MJ_ref/Slideshow/2026-12-22_SilverEyes_N17/README.md)。工作站 N15 已发布，N16 与 N17 在原工程完成模拟复测，负责人已认可 N17 银灰瞳实机效果。
 <!-- /N17-review -->

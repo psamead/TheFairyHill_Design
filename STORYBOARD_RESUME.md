@@ -1,5 +1,39 @@
 # 妖精丘陵：新对话接续入口
 
+## 2026-12-24　当前任务 · 工作站 06 发布 Unity 剩余内容
+
+设计 17 → 工作站 06。[N21 任务单](CommandForAgentToInitialRun/2026-12-24_Git_LFS_Publish_N21_Unity.md) · [接单、交付与发布回执](ForDesignScreenShot/2026-12-24_for-git-lfs-publish-n21/README.md)。06 已回传 00 接单及 01 发布前清单，远端结果查 02。负责人授权本轮 Unity main 提交、Git 与 LFS 推送，并要求工作站补记规则及突发事件。派单前工程 HEAD 与本地跟踪引用均为 947d1fd，真实远端由 06 核对。旧稿和证据按用途审查，动态字体沿用原规则，保留本地版本。共享知识库见 Workstation Publishing and Incident Recovery N21 2026-12-24。
+
+N21 由工作站单独执行。负责人另行授权设计端发布 ShareWorkFolder，按普通 Git、LFS 分批核对。设计端不操作 Unity 仓，不改 Psamead 提交包。下次先查 00、01、02 及知识页，分别记录接单、发布前检查和远端回读。下方暂停状态按当日历史查阅。
+
+<!-- N20-story25 -->
+## 2026-12-24　历史任务 · 设计 16–17 已整理至 N20
+
+[四册及证据](StoryDesign/N20_REVIEW_2026-12-24.md) · [故事 §8.14](STORY_BIBLE.md) · [实测与开放问题](TechnicalArt/N20_UNITY_REVIEW_2026-12-24.md) · [MJ 与合成](MJ_ref/Slideshow/Epilogue_v1/PROMPT_REVIEW_N20.md) · [作品集校对](ForDesignPortfolio/README.md)
+
+**从这里接。** 负责人确认妮芙无需回答。贵族收手、岔路内心话和短瓣红花留下暗示。黑幕后石阵采用中央背影 v3。以后可以直接写第三章，不要求重做选择，不把未答记成拒绝。
+
+**分工和状态。** 设计 16 已完成至 N17。设计 17 的 R06 有声稿、R07 中央构图已选。工作站 06 已交付 N18、N19、N20，整理时尚无 N21 派单。下一步如有试玩反馈，先收齐，按时码区分叙事误读、操作及设备问题。单次录像不代表负责人已验收整个游戏。动态字体按下条已确认规则。提交包和两仓发布状态分开核对，未授权不推送。后文为各日记录。
+
+**本次核对**　设计仓 HEAD 为 9e235fa，工作站工程 HEAD 为 947d1fd。两仓本地均有后续改动，暂存区为空。本次只整理文档，未重开字体排查，未启动发布。
+<!-- /N20-story25 -->
+
+## 2026-12-24　历史任务 · 动态字体处理规则已确认
+
+N20 [Windows 构建与通关录像](ForDesignScreenShot/2026-12-23_for-windows-build-playthrough-n20/N20_Report.md)已交付。负责人同意结束 N18 旧缓存追查，沿用工作站现有字体。仅跳过核实为自动缓存的差异，源字体和人工设置继续跟踪。[提交前判断与证据](TechnicalArt/LESSONS_SCENE_PIPELINE.md#tmp-动态字体与-git)。本次决定仅涉及字体处理。
+
+## 2026-12-23　历史任务 · N20 Windows 可运行包与完整通关录像
+
+[唯一执行单](CommandForAgentToInitialRun/2026-12-23_Windows_Build_Playthrough_N20_Unity.md) · [工作站回传](ForDesignScreenShot/2026-12-23_for-windows-build-playthrough-n20/README.md)。N19 已交付，负责人要求基于当前游戏导出 exe，在完整通关录像中展示书包、收集和工具。06 已登记，接单看 00_Received.md。
+
+## 2026-12-23　派单时记录 · 负责人已选中央背影，N19 已派工作站 06
+
+[执行单](CommandForAgentToInitialRun/2026-12-23_Epilogue_N19_Unity.md) · [确认的影片](TechArtAsset/Scenes/Epilogue/2026-12-23_R07/S5_final/Epilogue_R07_S5_v3.mp4) · [回执](ForDesignScreenShot/2026-12-23_for-epilogue-n19/README.md)。N18 已交付。N19 以中央背影 v3 实装三处转场及片尾，实测待回传。
+
+## 2026-12-22　派单时记录 · 设计端 17 已派 N18，等工作站 06 回执
+
+[执行单](CommandForAgentToInitialRun/2026-12-22_Epilogue_N18_Unity.md) · [R06 有声预览](TechArtAsset/Scenes/Epilogue/2026-12-22_R06/Epilogue_R06.mp4) · [制作记录](TechArtAsset/Scenes/Epilogue/2026-12-22_R06/handoff.md) · [输入包](TechnicalArt/unity_drop/2026-12-22_Epilogue_N18/README.md) · [回传](ForDesignScreenShot/2026-12-22_for-epilogue-n18/README.md)。负责人确认 35.70 秒设计预览。左门后自动进入尾声，贵族问名后是无人岔路、短瓣红花和两句疑问，回主菜单。无选择或明确结局。工作站已预置输入和登记入口。先查 00_Received.md、01_Delivery.md，勿重派。原工程实测与负责人验收另记，两仓均不提交、推送或上传 LFS。下文为历史记录。
+
 <!-- N17-review -->
 ## 2026-12-22　阶段记录 · 截至 N17 回传
 
@@ -16,7 +50,7 @@
 1. 妮芙穿过左门。藤蔓同景换视野显出窄道，用两幅交代通过。贵族伸手相迎，看见铁十字缩手，呼应荆棘怕铁。交易承诺的是奥伊芯的下落。只在这里停下，松开推进键后亲选 Give my name 或 Refuse。翻页和 Esc 不替选。
 2. 单次六个画面状态。交名得指引、名字消失，拒绝则保名独寻。结尾是观众独见的巨石间红花，然后回菜单。共用底图，先试读英文与节奏。暂缓可走 S4、实时切视野和后续完整剧情。
 3. 石廊 [R10 试玩](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/wall_u2_r10.html) · [关键画面](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R10/index.html)。设计认可。保留灰白眼妮芙、绿发带传光、背影显路、花海 v2 花环心扣，停 MJ。Unity N14 [已回传](ForDesignScreenShot/2026-12-21_for-s3-section2-n14/01_Delivery.md)。工作站 [N15 唯一任务单](CommandForAgentToInitialRun/2026-12-22_S3_Section2_N15_Unity.md) 与 [输入](TechnicalArt/unity_drop/2026-12-22_S3_Section2_N15/README.md) 已登记，按[回执](ForDesignScreenShot/2026-12-22_for-s3-section2-n15/README.md)确认接单、实测和发布。工作站于 04:10 [核对接单](ForDesignScreenShot/2026-12-22_for-s3-section2-n15/00_Received.md)，勿重派。[N15 已交付并发布](ForDesignScreenShot/2026-12-22_for-s3-section2-n15/02_Publish.md)，负责人试玩后提出三项返修。[N16 已登记](CommandForAgentToInitialRun/2026-12-22_S3_Section2_N16_Unity.md) · [合成预览](TechArtAsset/Scenes/S3_TombCorridor/2026-12-20_section2_r01/R11/FairyHills_N16_preview.mp4) · [新回传区](ForDesignScreenShot/2026-12-22_for-s3-section2-n16/README.md)。
-4. 16 已整理[设计与人读版](StoryDesign/S3_SECTION2_N15_2026-12-22.md)、[开发复核](TechnicalArt/S3_SECTION2_PRODUCTION_N15_2026-12-22.md)和[原词经验](MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R10/README.md)。
+4. 16 已整理[设计与人读版](StoryDesign/S3_SECTION2_N15_2026-12-22.md)、[开发复核](TechnicalArt/S3_SECTION2_PRODUCTION_N15_2026-12-22.md)和[原词经验](MJ_ref/Scenes/S3_TombCorridor_v1/Section2_R01/R10/README.md)。17 已在同项目启动[独立尾声试读](TechArtAsset/Scenes/Epilogue/2026-12-22_R02/index.html)。该版本由 17 继续制作，进度以新对话为准。设计仓本轮更改留本地，未提交，Git 和 LFS 均暂停，等负责人另行授权。工作站保留现场，N15 发布已结束，N16 无推送授权。下方为历史。
 
 ## 2026-12-22　R09 花落石廊 · HTML 试玩
 

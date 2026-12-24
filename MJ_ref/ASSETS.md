@@ -1,5 +1,9 @@
 # MJ_ref 图片资产清单（ASSETS）
 
+<!-- N20-story25 -->
+**2026-12-24 · 故事 v2.5**　本轮九张原始下载见 [清单](Slideshow/Epilogue_v1/downloads.csv)。石阶和垂藤 U4、贵族与巨石花 U2、岔路 U3、横幅 U2。格位须在各自轮次内读。　[原图到分层](Slideshow/Epilogue_v1/PROMPT_REVIEW_N20.md)
+<!-- /N20-story25 -->
+
 <!-- N17-review -->
 **2026-12-22　总表增补与变更记录**　[试色实发词、色样和曲线](../MJ_ref/Slideshow/2026-12-22_SilverEyes_N17/README.md) · [附录 B 与第 7 章](../TechnicalArt/妮芙的银灰瞳与局部试色_附录B与提示词第7章_N17_2026-12-22.docx)。
 

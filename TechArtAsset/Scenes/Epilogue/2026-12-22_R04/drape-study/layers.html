@@ -1,0 +1,28 @@
+<!doctype html><meta charset="utf-8"><title>R04</title><style>body{margin:0}canvas{position:absolute;inset:0}</style>
+<body><script>
+const layers=['mantle','jacket','portrait','forearm']
+const head='M0 0H1080V486L1000 494 Q958 512 874 518 Q715 535 701 581 Q689 612 748 646 L704 638 Q730 725 684 757 Q661 780 620 759 L607 748 L545 739 L537 798 Q477 797 461 746 Q452 714 475 678 L450 604 L463 587 L380 554 L0 550 Z'
+const outside='M463 581Q415 612 401 662 L375 756 L341 850 L252 1032 H1035 Q1017 813 1000 685 Q999 556 986 487 L897 442 L537 466Z'
+const jacket='M460 691 L747 685 L705 1033 H480Z'
+async function generate(){
+ const orig=new Image,cloth=new Image
+ orig.src='source/offer.png';cloth.src='source/rest.png'
+ await Promise.all([orig.decode(),cloth.decode()])
+ for(const id of layers){
+  const a=document.createElement('canvas');a.width=1080;a.height=1060;a.id=id;document.body.append(a)
+  const c=a.getContext('2d')
+  if(id==='portrait'||id==='forearm'){
+   if(id==='portrait') c.clip(new Path2D(head))
+   else c.clip(new Path2D('M0 478H1080V1060H0Z M510 575H645V727H510Z'),'evenodd')
+   c.drawImage(orig,0,0)
+  }else{
+   c.clip(new Path2D(outside))
+   if(id==='jacket')c.clip(new Path2D(jacket))
+   else c.clip(new Path2D('M0 0H1080V1060H0Z M466 701L741 695L699 1035H486Z'),'evenodd')
+   c.drawImage(cloth,-14,42,1077,1009)
+  }
+ }
+ document.title='ready'
+}
+generate()
+</script>
